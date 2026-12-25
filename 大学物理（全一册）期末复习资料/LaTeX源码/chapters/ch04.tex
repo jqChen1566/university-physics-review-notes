@@ -1,0 +1,1640 @@
+% 第 4 章 刚体转动
+\chapter{刚体转动}
+
+% ======================== 知识点 1 ========================
+\section{知识点 1：刚体的平动与转动\quad 定轴转动的角速度和角加速度}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 刚体：在外力作用下形状和大小都不发生变化的理想模型，即刚体内任意两点间的距离保持恒定。外力作用下形变甚微、可忽略不计的物体也可近似看作刚体。
+  \item 平动：刚体中所有点的运动轨迹都保持完全相同，或者说刚体内任意两点间的连线总是平行于它们的初始位置间的连线。
+  \item 转动：刚体中所有的点都绕同一直线作圆周运动，这条直线叫做转轴。转轴的位置或方向固定不变的转动叫做定轴转动；转轴位置或方向随时间改变的叫做非定轴转动（瞬时转轴）。
+  \item 角坐标：在刚体内取垂直于转轴 $Oz$ 的参考平面，以转轴与平面的交点 $O$ 为原点、参考线为 $Ox$ 轴，位矢 $\boldsymbol{r}$ 与 $Ox$ 轴的夹角 $\theta$ 称为角坐标，$\theta=\theta(t)$。
+  \item 角坐标的正负规定：$\boldsymbol{r}$ 从 $Ox$ 轴逆时针转向时 $\theta$ 为正，顺时针转向时 $\theta$ 为负；即规定逆时针转向为转动正方向。
+  \item 角速度：$\omega=\dfrac{\mathrm{d}\theta}{\mathrm{d}t}$（式 4-1），单位 $\mathrm{rad\cdot s^{-1}}$。$\omega>0$ 表示逆时针转动，$\omega<0$ 表示顺时针转动。
+  \item 角速度矢量：大小等于 $\left|\mathrm{d}\theta/\mathrm{d}t\right|$，方向沿转轴，由右手螺旋定则确定（右手四指沿转动方向弯曲，拇指指向即 $\boldsymbol{\omega}$ 的方向）。只有定轴转动时才能用 $\omega$ 的正负表示转动方向。
+  \item 角加速度：$\alpha=\lim\limits_{\Delta t\to0}\dfrac{\Delta\omega}{\Delta t}=\dfrac{\mathrm{d}\omega}{\mathrm{d}t}=\dfrac{\mathrm{d}^2\theta}{\mathrm{d}t^2}$（式 4-2），单位 $\mathrm{rad\cdot s^{-2}}$。$\alpha$ 与 $\omega$ 同号时刚体加速转动，异号时减速转动。
+  \item 转速与角速度：转速 $n$ 以 $\mathrm{r\cdot s^{-1}}$ 为单位时 $\omega=2\pi n$；$n$ 以 $\mathrm{r\cdot min^{-1}}$ 为单位时 $\omega=\dfrac{2\pi n}{60}=\dfrac{\pi n}{30}$。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{4.1}（教材 §4-1 例 1）在高速旋转的微型电动机里，一圆柱形转子可绕垂直其横截面并通过中心的转轴旋转。开始启动时，其角速度为零。启动后其转速 $n$ 随时间的变化关系为 $n=n_{\mathrm{m}}\left(1-\mathrm{e}^{-t/\tau}\right)$，式中 $n_{\mathrm{m}}$ 称为正常转速，其值为 $n_{\mathrm{m}}=540\,\mathrm{r\cdot s^{-1}}$，$\tau=2\,\mathrm{s}$。求：（1）$t=6\,\mathrm{s}$ 时电动机转子的转速；（2）启动后，电动机转子在 $t=6\,\mathrm{s}$ 时间内转过的圈数；（3）转子角加速度随时间变化的规律。
+
+\sol （1）将 $t=6\,\mathrm{s}$ 代入 $n=n_{\mathrm{m}}\left(1-\mathrm{e}^{-t/\tau}\right)$，得
+\[
+\begin{aligned}
+n&=n_{\mathrm{m}}\left(1-\mathrm{e}^{-6/2}\right)=540\times\left(1-\mathrm{e}^{-3}\right)\,\mathrm{r\cdot s^{-1}}\\
+&=540\times0.9502\,\mathrm{r\cdot s^{-1}}\approx513\,\mathrm{r\cdot s^{-1}}=0.95n_{\mathrm{m}}.
+\end{aligned}
+\]
+可见，此电动机转子只经过 $6\,\mathrm{s}$ 就达到了正常转速 $n_{\mathrm{m}}$ 的 $95\%$，即启动 $6\,\mathrm{s}$ 后可认为此高速微型电动机已正常运行。
+
+（2）在 $0\sim6\,\mathrm{s}$ 内转子转过的圈数等于转速对时间的积分：
+\[
+\begin{aligned}
+N&=\int_0^{6\,\mathrm{s}}n\,\mathrm{d}t=\int_0^{6\,\mathrm{s}}n_{\mathrm{m}}\left(1-\mathrm{e}^{-t/\tau}\right)\mathrm{d}t
+=n_{\mathrm{m}}\left[t+\tau\mathrm{e}^{-t/\tau}\right]_0^6\\
+&=540\times\left(6+2\mathrm{e}^{-3}-2\right)\,\mathrm{r}\approx2.21\times10^3\,\mathrm{r}.
+\end{aligned}
+\]
+（3）角速度与转速的关系为 $\omega=2\pi n$，故角加速度为
+\begin{equation*}
+\alpha=\frac{\mathrm{d}\omega}{\mathrm{d}t}=2\pi\frac{\mathrm{d}n}{\mathrm{d}t}
+=2\pi n_{\mathrm{m}}\frac{1}{\tau}\mathrm{e}^{-t/\tau}
+=540\pi\,\mathrm{e}^{-t/2}\,\mathrm{rad\cdot s^{-2}}. \tag{1}
+\end{equation*}
+$t=0$ 时 $\alpha=540\pi\,\mathrm{rad\cdot s^{-2}}\approx1.70\times10^3\,\mathrm{rad\cdot s^{-2}}$；随时间增加，角加速度按指数规律衰减，到 $t=6\,\mathrm{s}$ 时已减小到起始值的 $5\%$（$\mathrm{e}^{-3}\approx0.05$），电机趋于稳定运行状态。
+
+\exa{4.2}（教材 §4-1 例 2）高速旋转的电动机圆柱形转子可绕垂直其横截面且通过中心的轴转动。开始时，它的角速度 $\omega_0=0$，经 $300\,\mathrm{s}$ 后，其转速达到 $18\,000\,\mathrm{r\cdot min^{-1}}$。设转子的角加速度 $\alpha$ 与时间成正比。问在这段时间内，转子转过多少圈？
+
+\sol 由题意设 $\alpha=ct$，式中 $c$ 为比例常量。由角加速度的定义
+\[
+\frac{\mathrm{d}\omega}{\mathrm{d}t}=ct
+\quad\Longrightarrow\quad
+\int_0^\omega\mathrm{d}\omega=c\int_0^t t\,\mathrm{d}t,
+\]
+积分得
+\begin{equation*}
+\omega=\frac12ct^2. \tag{1}
+\end{equation*}
+$t=300\,\mathrm{s}$ 时转速 $n=18\,000\,\mathrm{r\cdot min^{-1}}=300\,\mathrm{r\cdot s^{-1}}$，相应的角速度
+\[
+\omega=2\pi n=600\pi\,\mathrm{rad\cdot s^{-1}}.
+\]
+代入式(1)，得
+\[
+c=\frac{2\omega}{t^2}=\frac{2\times600\pi}{300^2}\,\mathrm{rad\cdot s^{-3}}=\frac{\pi}{75}\,\mathrm{rad\cdot s^{-3}},
+\]
+于是式(1)可写为 $\omega=\dfrac{\pi}{150}t^2$。由角速度的定义，
+\[
+\int_0^\theta\mathrm{d}\theta=\frac{\pi}{150}\int_0^t t^2\,\mathrm{d}t
+\quad\Longrightarrow\quad
+\theta=\frac{\pi}{450}t^3.
+\]
+在 $300\,\mathrm{s}$ 内转子转过的圈数为
+\[
+N=\frac{\theta}{2\pi}=\frac{1}{2\pi}\times\frac{\pi}{450}\times300^3=3\times10^4.
+\]
+即这段时间内转子转过 $3\times10^4$ 圈。
+
+\subsection*{课件习题}
+
+\xitic{课4-1}（课件补充习题第 1 题）某种电动机启动后转速随时间变化的关系为 $\omega=\omega_0\left(1-\mathrm{e}^{-t/\tau}\right)$，式中 $\omega_0=9.0\,\mathrm{rad\cdot s^{-1}}$，$\tau=2.0\,\mathrm{s}$。求：（1）$t=6.0\,\mathrm{s}$ 时的转速；（2）角加速度随时间变化的规律；（3）启动后 $6.0\,\mathrm{s}$ 内转过的圈数。
+
+\sol \analysis 与教材例 4.1 属同一类启动过程：已知 $\omega(t)$ 求某时刻的转速、角加速度和累计转角，用求导得 $\alpha$、用积分得 $\theta$。注意本题给出的是角速度幅值 $\omega_0$（单位 $\mathrm{rad\cdot s^{-1}}$）而不是转速，换算转速用 $n=\omega/(2\pi)$。
+
+（1）$t=6.0\,\mathrm{s}$ 时
+\[
+\begin{aligned}
+\omega&=\omega_0\left(1-\mathrm{e}^{-6.0/2.0}\right)=9.0\times\left(1-\mathrm{e}^{-3}\right)\,\mathrm{rad\cdot s^{-1}}\\
+&=9.0\times0.9502\,\mathrm{rad\cdot s^{-1}}\approx8.55\,\mathrm{rad\cdot s^{-1}}.
+\end{aligned}
+\]
+相应的转速
+\[
+n=\frac{\omega}{2\pi}=\frac{8.55}{2\pi}\,\mathrm{r\cdot s^{-1}}\approx1.36\,\mathrm{r\cdot s^{-1}}\approx81.6\,\mathrm{r\cdot min^{-1}}.
+\]
+（2）由 $\alpha=\dfrac{\mathrm{d}\omega}{\mathrm{d}t}$ 得
+\begin{equation*}
+\alpha=\frac{\mathrm{d}}{\mathrm{d}t}\left[\omega_0\left(1-\mathrm{e}^{-t/\tau}\right)\right]=\frac{\omega_0}{\tau}\mathrm{e}^{-t/\tau}
+=\frac{9.0}{2.0}\mathrm{e}^{-t/2.0}\,\mathrm{rad\cdot s^{-2}}=4.5\mathrm{e}^{-t/2.0}\,\mathrm{rad\cdot s^{-2}}. \tag{1}
+\end{equation*}
+$\alpha$ 随时间按指数规律衰减：$t=0$ 时 $\alpha=4.5\,\mathrm{rad\cdot s^{-2}}$，$t=6.0\,\mathrm{s}$ 时 $\alpha=4.5\mathrm{e}^{-3}\approx0.224\,\mathrm{rad\cdot s^{-2}}$。因 $\alpha>0$、$\omega>0$，电动机加速转动。
+
+（3）$0\sim6.0\,\mathrm{s}$ 内的转角
+\begin{equation*}
+\begin{aligned}
+\theta&=\int_0^{6.0}\omega\,\mathrm{d}t=\int_0^{6.0}\omega_0\left(1-\mathrm{e}^{-t/\tau}\right)\mathrm{d}t
+=\omega_0\left[t+\tau\mathrm{e}^{-t/\tau}\right]_0^{6.0}\\
+&=\omega_0\left(6.0+2.0\mathrm{e}^{-3}-2.0\right).
+\end{aligned}\tag{2}
+\end{equation*}
+代入数值得 $\theta=9.0\times(4.0+0.0996)\,\mathrm{rad}=36.9\,\mathrm{rad}$，转过的圈数
+\[
+N=\frac{\theta}{2\pi}=\frac{36.9}{2\pi}\approx5.87\,\mathrm{r}\quad(\text{约 }5.9\text{ 圈}).
+\]
+
+关键结论：（1）$t=6.0\,\mathrm{s}$ 时 $\omega\approx8.55\,\mathrm{rad\cdot s^{-1}}$，$n\approx1.36\,\mathrm{r\cdot s^{-1}}$；（2）$\alpha=4.5\mathrm{e}^{-t/2.0}\,\mathrm{rad\cdot s^{-2}}$；（3）$N\approx5.87$ 圈。
+
+易错点：（1）求圈数必须用 $\mathrm{d}\theta=\omega\,\mathrm{d}t$ 积分，不能把角速度当作常量用 $\theta=\omega t$；（2）指数项 $\mathrm{e}^{-t/\tau}$ 在 $t=6.0\,\mathrm{s}$、$\tau=2.0\,\mathrm{s}$ 时为 $\mathrm{e}^{-3}\approx0.0498$，不可忽略；（3）转速与角速度相差 $2\pi$，末态结果须注明单位。
+
+\section{知识点 2：匀变速转动公式}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 匀变速转动：在任意相等时间间隔内角速度的增量都相等，即角加速度 $\alpha=$ 常量。
+  \item 匀变速转动的三个基本公式（与质点匀变速直线运动公式一一对应，见表 4-1）：
+    \[
+    \omega=\omega_0+\alpha t,\qquad
+    \theta=\theta_0+\omega_0t+\frac12\alpha t^2,\qquad
+    \omega^2=\omega_0^2+2\alpha(\theta-\theta_0).
+    \]
+  \item 公式对应关系：$v\leftrightarrow\omega$，$a\leftrightarrow\alpha$，$x\leftrightarrow\theta$，$v_0\leftrightarrow\omega_0$。
+  \item $\alpha$ 为常量时，时间 $t$ 内的平均角速度 $\bar\omega=\dfrac{\omega_0+\omega}{2}$，角位移 $\theta-\theta_0=\dfrac{\omega_0+\omega}{2}t$。
+  \item 已知转速 $n$（$\mathrm{r\cdot min^{-1}}$）时，先换算为角速度 $\omega=\dfrac{2\pi n}{60}$；由转过的圈数 $N$ 求角位移时 $\theta=2\pi N$。
+  \item 适用条件：刚体绕定轴转动且 $\alpha$ 为常量；变角加速转动（$\alpha$ 随时间变化）须用积分 $\omega=\int\alpha\,\mathrm{d}t$、$\theta=\int\omega\,\mathrm{d}t$ 求解。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件例题}
+
+\exac{4.1}（补充例题第 1 题）一飞轮半径为 $0.2\,\mathrm{m}$、转速为 $150\,\mathrm{r\cdot min^{-1}}$，因受制动而均匀减速，经 $30\,\mathrm{s}$ 停止转动。试求：（1）角加速度和在此时间内飞轮所转的圈数；（2）制动开始后 $t=6\,\mathrm{s}$ 时飞轮的角速度；（3）$t=6\,\mathrm{s}$ 时飞轮边缘上一点的线速度、切向加速度和法向加速度。
+
+\sol \analysis 飞轮作匀减速转动，$\omega_0$、$\omega$、$t$ 已知，先用 $\alpha=(\omega-\omega_0)/t$ 求角加速度，再用 $\theta=(\omega^2-\omega_0^2)/(2\alpha)$ 求总转角；第（3）问用角量与线量的关系 $v=R\omega$、$a_{\mathrm t}=R\alpha$、$a_{\mathrm n}=R\omega^2$。
+
+初始角速度
+\[
+\omega_0=2\pi n_0=2\pi\times\frac{150}{60}\,\mathrm{rad\cdot s^{-1}}=5\pi\,\mathrm{rad\cdot s^{-1}}\approx15.7\,\mathrm{rad\cdot s^{-1}}.
+\]
+（1）$t=30\,\mathrm{s}$ 时 $\omega=0$，故
+\[
+\alpha=\frac{\omega-\omega_0}{t}=\frac{0-5\pi}{30}\,\mathrm{rad\cdot s^{-2}}=-\frac{\pi}{6}\,\mathrm{rad\cdot s^{-2}}\approx-0.524\,\mathrm{rad\cdot s^{-2}},
+\]
+负号表示角加速度与角速度反向，飞轮减速。转过的角度
+\[
+\theta=\frac{\omega^2-\omega_0^2}{2\alpha}=\frac{0-(5\pi)^2}{2\times(-\pi/6)}\,\mathrm{rad}=75\pi\,\mathrm{rad},
+\]
+转过的圈数
+\[
+N=\frac{\theta}{2\pi}=\frac{75\pi}{2\pi}=37.5\,\mathrm{r}.
+\]
+（2）$t=6\,\mathrm{s}$ 时
+\[
+\omega=\omega_0+\alpha t=5\pi-\frac{\pi}{6}\times6=4\pi\,\mathrm{rad\cdot s^{-1}}\approx12.6\,\mathrm{rad\cdot s^{-1}}.
+\]
+（3）此时边缘上一点的线速度大小
+\begin{equation*}
+v=R\omega=0.2\times4\pi\,\mathrm{m\cdot s^{-1}}=0.8\pi\,\mathrm{m\cdot s^{-1}}\approx2.5\,\mathrm{m\cdot s^{-1}};
+\end{equation*}
+切向加速度大小
+\[
+a_{\mathrm t}=R|\alpha|=0.2\times\frac{\pi}{6}\,\mathrm{m\cdot s^{-2}}=\frac{\pi}{30}\,\mathrm{m\cdot s^{-2}}\approx0.105\,\mathrm{m\cdot s^{-2}},
+\]
+方向与速度方向相反（减速）；法向加速度
+\begin{equation*}
+a_{\mathrm n}=R\omega^2=0.2\times(4\pi)^2\,\mathrm{m\cdot s^{-2}}=3.2\pi^2\,\mathrm{m\cdot s^{-2}}\approx31.6\,\mathrm{m\cdot s^{-2}}. \tag{1}
+\end{equation*}
+总加速度大小 $a=\sqrt{a_{\mathrm t}^2+a_{\mathrm n}^2}\approx31.6\,\mathrm{m\cdot s^{-2}}$，方向几乎指向转轴（$a_{\mathrm n}\gg a_{\mathrm t}$）。
+
+关键结论：$\alpha=-\dfrac{\pi}{6}\,\mathrm{rad\cdot s^{-2}}\approx-0.524\,\mathrm{rad\cdot s^{-2}}$，$N=37.5$ 圈；$t=6\,\mathrm{s}$ 时 $\omega=4\pi\,\mathrm{rad\cdot s^{-1}}$，$v\approx2.5\,\mathrm{m\cdot s^{-1}}$，$a_{\mathrm t}\approx0.105\,\mathrm{m\cdot s^{-2}}$，$a_{\mathrm n}\approx31.6\,\mathrm{m\cdot s^{-2}}$。
+
+易错点：（1）$150\,\mathrm{r\cdot min^{-1}}$ 须先除以 $60$ 换算为 $\mathrm{r\cdot s^{-1}}$；（2）制动问题中 $\alpha$ 为负，求切向加速度大小时取 $|\alpha|$，并注明方向与速度反向；（3）法向加速度与 $\omega^2$ 成正比，这里 $\omega=4\pi\,\mathrm{rad\cdot s^{-1}}$，$a_{\mathrm n}$ 达 $31.6\,\mathrm{m\cdot s^{-2}}$，远大于 $a_{\mathrm t}$。
+
+\section{知识点 3：角量与线量的关系}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 刚体绕定轴转动时，组成刚体的所有质点都绕轴作圆周运动；各质点的角量（$\theta$、$\omega$、$\alpha$）都相同，线量随质点到转轴的垂直距离 $r$ 而不同。
+  \item 线速度与角速度：$v=r\omega$（式 4-3），方向沿圆周切线方向；距轴越远，线速度越大。
+  \item 切向加速度：$a_{\mathrm{t}}=r\alpha$（式 4-4）；法向加速度：$a_{\mathrm{n}}=r\omega^2$（式 4-5）。
+  \item 总加速度大小 $a=\sqrt{a_{\mathrm{t}}^2+a_{\mathrm{n}}^2}=r\sqrt{\alpha^2+\omega^4}$。
+  \item 式中 $r$ 为质点或质元到转轴的垂直距离（不是到原点的距离）；对定轴转动的刚体，$r$ 在该质点所在的垂直于转轴的平面内量取。
+  \item 角量与线量的关系是联系刚体转动定律与质点牛顿第二定律的桥梁：绳与滑轮间无相对滑动时 $a=r\alpha$；轮缘线速度 $v=R\omega$。
+\end{itemize}
+\end{keypoints}
+
+% ======================== 知识点 4 ========================
+\section{知识点 4：力矩}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 力对转轴的力矩：力的大小与力臂的乘积，$M=Fd=Fr\sin\theta$（式 4-6）。力臂 $d=r\sin\theta$ 为从转轴到力的作用线的垂直距离，$\theta$ 为位矢 $\boldsymbol{r}$ 与力 $\boldsymbol{F}$ 之间的夹角。
+  \item 若外力不在垂直于转轴的平面内，应取该力在垂直于转轴平面内的分力；平行于转轴的力对转轴的力矩为零。
+  \item 力矩是矢量：$\boldsymbol{M}=\boldsymbol{r}\times\boldsymbol{F}$（式 4-7），大小为 $Fr\sin\theta$，方向垂直于 $\boldsymbol{r}$、$\boldsymbol{F}$ 所构成的平面，由右手螺旋定则确定。
+  \item 对定轴转动，规定逆时针转向为正：$M>0$ 表示力矩方向沿 $Oz$ 轴正向（使刚体逆时针转动），$M<0$ 表示沿 $Oz$ 轴负向（使刚体顺时针转动）。
+  \item 合力矩：几个外力同时作用在刚体上时，合力矩等于各力对同一转轴力矩的代数和 $M=\sum M_i$。
+  \item 内力矩：刚体内两质点间的相互作用力大小相等、方向相反、沿同一直线，二者对转轴的力臂相同，合内力矩为零，即 $\sum M_{ij}=0$。内力矩不改变刚体的转动状态。
+  \item 单位：$\mathrm{N\cdot m}$；量纲 $\mathrm{ML^2T^{-2}}$（与功的量纲相同，但物理意义不同）。
+  \item 易错点：作用线通过转轴的力、平行于转轴的力，其力矩均为零；计算力矩时力臂是到转轴的垂直距离，不是位矢大小本身。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{4.3}（教材 §4-2 例 1）中国长江三峡大坝是世界上最大的水利工程，其总装机容量 $22500\,\mathrm{MW}$，坝体挡水前沿总长 $2335\,\mathrm{m}$，坝体总高 $185\,\mathrm{m}$，正常蓄水高度 $175\,\mathrm{m}$。假设水面与三峡大坝表面垂直，如图 4-14(a) 所示，求正常蓄水时，水作用在大坝上的力，以及这个力对通过大坝基点 $Q$ 且与 $x$ 轴平行的轴的力矩。
+
+\sol 取正常蓄水高度 $h=175\,\mathrm{m}$，坝长 $L=2335\,\mathrm{m}$，大气压 $p_0=1.01\times10^5\,\mathrm{Pa}$，水的密度 $\rho=1.0\times10^3\,\mathrm{kg\cdot m^{-3}}$。
+
+如图 4-14(b) 所示，以坝基 $Q$ 所在水平面上与水面相交处为原点 $O$，$y$ 轴竖直向上，$x$ 轴水平向右。在坝面上取一距底面高度为 $y$、厚度为 $\mathrm{d}y$ 的水平条带，其面积元 $\mathrm{d}A=L\,\mathrm{d}y$。该处水的压强为 $p=p_0+\rho g(h-y)$，作用在面积元上的压力为
+\begin{equation*}
+\mathrm{d}F=p\,\mathrm{d}A=\left[p_0+\rho g(h-y)\right]L\,\mathrm{d}y. \tag{1}
+\end{equation*}
+各个面积元上压力的方向相同（均垂直于坝面），故垂直作用在坝面上的合力为
+\begin{equation*}
+F=\int_0^h p_0L\,\mathrm{d}y+\int_0^h\rho g(h-y)L\,\mathrm{d}y
+=p_0Lh+\frac12\rho gLh^2. \tag{2}
+\end{equation*}
+代入数据得
+\[
+\begin{aligned}
+F&=1.01\times10^5\times2335\times175+\frac12\times1.0\times10^3\times9.8\times2335\times175^2\,\mathrm{N}\\
+&\approx3.9\times10^{11}\,\mathrm{N}.
+\end{aligned}
+\]
+
+再计算这个力对通过大坝基点 $Q$ 且与 $x$ 轴平行的轴的力矩。如图 4-14(b)，高度为 $y$ 处的压力元 $\mathrm{d}F$ 对该轴的力臂为 $y$，$\mathrm{d}M=y\,\mathrm{d}F$。由于各处的力矩方向相同（均为顺时针方向），合力矩为
+\begin{equation*}
+\begin{aligned}
+M&=\int_0^h y\left[p_0+\rho g(h-y)\right]L\,\mathrm{d}y
+=\int_0^h p_0Ly\,\mathrm{d}y+\int_0^h\rho gL(h-y)y\,\mathrm{d}y\\
+&=\frac12p_0Lh^2+\frac16\rho gLh^3.
+\end{aligned}\tag{3}
+\end{equation*}
+代入数据得
+\[
+M\approx2.41\times10^{13}\,\mathrm{N\cdot m}.
+\]
+即水作用在大坝上的力约为 $3.9\times10^{11}\,\mathrm{N}$，对过 $Q$ 且平行于 $x$ 轴的轴的力矩约为 $2.41\times10^{13}\,\mathrm{N\cdot m}$。若遇特大洪水，为保证大坝安全，可提前泄洪、降低库水位（减小 $h$），从而显著减小水对大坝的力矩。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.8]
+  \fill[gray!25] (3.4,0) -- (3.4,3.0) -- (3.9,3.0) -- (4.9,0) -- cycle;
+  \draw[thick] (0,0) -- (5.2,0);
+  \draw[thick] (3.4,0) -- (3.4,3.0) -- (3.9,3.0) -- (4.9,0);
+  \fill[blue!12] (0,0) rectangle (3.4,2.3);
+  \draw[dashed] (0,2.3) -- (3.4,2.3);
+  \foreach \y in {0.35,0.8,1.25,1.7} \draw[densely dashed] (0.1,\y) -- (2.2,\y);
+  \draw[->] (0,0) -- (0,3.4) node[left] {$y$};
+  \draw[->] (0,0) -- (5.5,0) node[below] {$x$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (3.4,0) {$Q$};
+  \draw[<->] (-0.45,0) -- (-0.45,2.3) node[midway,left] {$h$};
+  \node at (2.4,-0.75) {(a)};
+\end{tikzpicture}
+\hspace{1.2em}
+\begin{tikzpicture}[>=Stealth,scale=0.8]
+  \fill[blue!10] (0,0) rectangle (3.4,2.3);
+  \draw[thick] (0,0) rectangle (3.4,2.3);
+  \fill[blue!35] (0,1.0) rectangle (3.4,1.2);
+  \draw[thick] (0,1.0) rectangle (3.4,1.2);
+  \draw[->] (0,0) -- (0,3.1) node[left] {$y$};
+  \draw[->] (0,0) -- (4.0,0) node[below] {$x$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (3.4,0) {$L$};
+  \node[right] at (3.45,1.1) {$\mathrm{d}y$};
+  \node at (1.7,1.65) {$\mathrm{d}A$};
+  \draw[->,thick,blue!70!black] (0.9,1.1) -- (1.9,1.1);
+  \node[above] at (1.4,1.2) {$\mathrm{d}F$};
+  \draw[<->] (-0.45,0) -- (-0.45,1.1) node[midway,left] {$y$};
+  \draw[<->] (3.75,0) -- (3.75,2.3) node[midway,right] {$h$};
+  \node at (1.7,-0.75) {(b)};
+\end{tikzpicture}
+\figcaption{图 4-14\quad 水对大坝的压力与压力矩}
+\end{center}
+
+\subsection*{课件例题}
+
+\exac{4.2}（补充例题第 2 题）一质量为 $m$、长为 $L$ 的均匀细棒，可在水平桌面上绕通过其一端的竖直固定轴转动，已知细棒与桌面的摩擦因数为 $\mu$，求棒转动时受到的摩擦力矩的大小。
+
+\sol \analysis 棒上各质元到转轴的距离不同，所受滑动摩擦力也不同，应先取质元求其摩擦力矩 $\mathrm{d}M$，再沿棒长积分。质元对桌面的正压力等于其重力。
+
+设棒的线密度 $\lambda=m/L$。在距轴 $O$ 为 $x$ 处取长为 $\mathrm{d}x$ 的质元，其质量与所受桌面的支持力分别为
+\[
+\mathrm{d}m=\lambda\,\mathrm{d}x=\frac{m}{L}\,\mathrm{d}x,\qquad \mathrm{d}N=\mathrm{d}m\,g=\frac{mg}{L}\,\mathrm{d}x.
+\]
+棒转动时质元所受滑动摩擦力的大小 $\mathrm{d}F_{\mathrm f}=\mu\,\mathrm{d}N=\mu\dfrac{mg}{L}\mathrm{d}x$，方向与质元的线速度方向相反（垂直于棒），对转轴 $O$ 的力臂为 $x$。因此该质元所受摩擦力对 $O$ 轴的力矩大小
+\begin{equation*}
+\mathrm{d}M=x\,\mathrm{d}F_{\mathrm f}=\mu\frac{mg}{L}x\,\mathrm{d}x. \tag{1}
+\end{equation*}
+各质元的摩擦力矩方向相同（均与转动方向相反），对式(1)沿全棒积分：
+\begin{equation*}
+M=\int_0^L \mu\frac{mg}{L}x\,\mathrm{d}x=\frac{\mu mg}{L}\left[\frac{x^2}{2}\right]_0^L=\frac12\mu mgL. \tag{2}
+\end{equation*}
+摩擦力矩的大小为 $\dfrac12\mu mgL$，方向与棒的转动方向相反。该力矩是变力矩（各质元力臂不同），但与角坐标无关，故棒转过 $\Delta\theta$ 时摩擦力矩做的功为 $W=\int M\,\mathrm{d}\theta=\frac12\mu mgL\,\Delta\theta$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \fill[blue!7] (-1.0,-1.5) rectangle (7.2,1.5);
+  \draw[thin] (-1.0,-1.5) rectangle (7.2,1.5);
+  \fill (0,0) circle (1.7pt);
+  \node[left] at (-0.1,0) {$O$};
+  \fill[gray!55] (0,-0.09) rectangle (6.0,0.09);
+  \draw[thick] (0,-0.09) rectangle (6.0,0.09);
+  \fill[magenta!70] (3.8,-0.09) rectangle (4.1,0.09);
+  \draw[thick,dashed] (3.8,-0.09) -- (3.8,0.9);
+  \draw[thick,dashed] (4.1,-0.09) -- (4.1,0.9);
+  \node[above] at (3.95,0.95) {$\mathrm{d}x$};
+  \draw[<->] (0,1.15) -- (3.95,1.15) node[midway,above] {$x$};
+  \draw[->,thick,blue!70!black] (3.95,0) -- (3.95,-1.15) node[below] {$\mathrm{d}F_{\mathrm f}$};
+  \draw[->,thick] (6.2,0) -- (6.9,0) node[right] {$x$};
+  \draw[->,thick,blue!70!black] (-0.55,0.0) arc[start angle=180,end angle=118,radius=0.55];
+  \node at (-0.85,0.65) {$\omega$};
+\end{tikzpicture}
+\figcaption{题图\quad 细棒在桌面上绕端点转动}
+\end{center}
+
+易错点：（1）正压力是 $\mathrm{d}m\,g$，不是整个棒的重力 $mg$；（2）摩擦力对轴的力矩应通过对各质元力矩 $\mathrm{d}M=x\,\mathrm{d}F_{\mathrm f}$ 积分求得；直接把总摩擦力 $\mu mg$ 集中在质心处写 $M=\mu mg\cdot L/2$ 虽然数值巧合相同，但缺乏依据，遇质量分布不均匀或绕其它轴时不再成立；（3）摩擦力矩为阻力矩，方向与 $\omega$ 相反。
+
+\subsection*{课件习题}
+
+\xitic{课4-S1}（课件 4-2 开头课堂判断题）一个物体所受的合外力为 0，若开始时静止，则它将永远保持静止状态。这句话对吗？（A）对；（B）错。
+
+\sol 答：选（B）错。
+
+理由：合外力为零只保证质心的加速度为零，即质心保持静止或匀速直线运动；但刚体能否保持静止还取决于对质心的合外力矩是否为零。若合外力为零而合外力矩不为零，刚体仍会由静止开始绕质心加速转动。例如，对静止的匀质细棒施加一对大小相等、方向相反、作用线不重合的力（力偶），合力 $\sum\boldsymbol{F}=\boldsymbol{0}$，但合力矩 $M=Fd\neq0$，由转动定律 $M=J\alpha$ 得 $\alpha\neq0$，棒开始转动。因此"合外力为零、初始静止"不能推出"永远静止"，还必须要求合外力矩也为零。这也说明质点平动的动量守恒条件（$\sum\boldsymbol{F}=0$）与刚体定轴转动的角动量守恒条件（$M=0$）是彼此独立的两个条件。
+
+\section{知识点 5：转动定律\quad 转动惯量\quad 平行轴定理}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 转动定律的推导：把刚体看成由 $n$ 个质元组成，对第 $i$ 个质元沿切向列牛顿第二定律 $F_{it}+F'_{it}=\Delta m_ir_i\alpha$，两边乘 $r_i$ 并对全部质元求和；由内力矩之和为零得 $\sum F_{it}r_i=\left(\sum\Delta m_ir_i^2\right)\alpha$。
+  \item 转动定律：$M=J\alpha$，即 $\alpha=\dfrac{M}{J}$（式 4-10）。刚体绕定轴转动时，角加速度与所受合外力矩成正比，与转动惯量成反比。
+  \item 转动惯量：$J=\sum\Delta m_ir_i^2$（式 4-9）；质量连续分布时 $J=\int r^2\,\mathrm{d}m=\int_V\rho r^2\,\mathrm{d}V$（式 4-11）。$r$ 为质元到转轴的垂直距离。
+  \item 物理意义：转动惯量是刚体转动惯性大小的量度，与牛顿第二定律中的质量 $m$ 相对应（$M\leftrightarrow F$，$J\leftrightarrow m$，$\alpha\leftrightarrow a$）。
+  \item 决定转动惯量的三个因素：刚体的质量（体密度）；质量分布（几何形状）；转轴的位置。同一刚体对不同的轴转动惯量不同。
+  \item 常见匀质刚体的转动惯量（表 4-2）：细棒中心轴 $J=\dfrac{1}{12}ml^2$；细棒端点轴 $J=\dfrac13ml^2$；圆柱体（圆盘）中心轴 $J=\dfrac12mR^2$；薄圆环 $J=mR^2$；球体直径轴 $J=\dfrac25mR^2$；厚壁圆筒 $J=\dfrac12m(R_1^2+R_2^2)$。
+  \item 平行轴定理：$J=J_C+md^2$（式 4-12）。$J_C$ 为通过质心的平行轴的转动惯量，$m$ 为刚体总质量，$d$ 为两平行轴间距离。刚体对通过质心轴的转动惯量最小。
+  \item 转动定律的解题步骤：隔离体法 → 对平动物体列牛顿第二定律、对转动的刚体列 $M=J\alpha$ → 用 $a=r\alpha$ 联系线量与角量 → 联立求解。
+  \item 转动惯量的计算：组合刚体的 $J$ 可逐项叠加；带孔（挖去部分）的刚体可用“负质量法” $J=J_{\text{整}}-J_{\text{挖去}}$。
+  \item 易错点：有质量的滑轮两侧绳张力不相等；绳与滑轮间无相对滑动时 $a=R\alpha$ 且 $v=R\omega$；转动定律中的 $M$ 是对转轴的合外力矩（内力矩不计）。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{4.4}（教材 §4-2 例 2；课件 4-2 例 2 同题）有一质量为 $m$、长为 $l$ 的均匀细长棒，求通过棒中心并与棒垂直的轴的转动惯量。
+
+\sol 设细棒的线密度为 $\lambda=m/l$。如图 4-17 所示，取一距转轴 $OO'$ 为 $r$、宽为 $\mathrm{d}r$ 的质量元 $\mathrm{d}m=\lambda\,\mathrm{d}r$。由式(4-11)可得
+\[
+J_C=\int r^2\,\mathrm{d}m=\int\lambda r^2\,\mathrm{d}r.
+\]
+由于转轴通过棒的中心，有
+\[
+J_C=2\lambda\int_0^{l/2}r^2\,\mathrm{d}r
+=2\lambda\left.\frac{r^3}{3}\right|_0^{l/2}
+=\frac{1}{12}\lambda l^3=\frac{1}{12}ml^2.
+\]
+利用平行轴定理，可求得对通过细棒端点且与棒垂直的轴线 $AA'$ 的转动惯量：
+\[
+J=J_C+md^2=\frac{1}{12}ml^2+m\left(\frac{l}{2}\right)^2=\frac13ml^2.
+\]
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[gray!35] (0.1,0.45) rectangle (5.4,0.65);
+  \draw[thick] (0.1,0.45) rectangle (5.4,0.65);
+  \fill[blue!40] (3.9,0.45) rectangle (4.1,0.65);
+  \draw[dashed] (2.75,0.05) -- (2.75,1.05);
+  \draw[dashed] (5.4,0.05) -- (5.4,1.05);
+  \node[above] at (2.75,1.05) {$O$};
+  \node[below] at (2.75,0.05) {$O'$};
+  \node[above] at (5.4,1.05) {$A$};
+  \node[below] at (5.4,0.05) {$A'$};
+  \node[above] at (4.0,0.7) {$\mathrm{d}m$};
+  \draw[<->] (2.75,-0.3) -- (4.0,-0.3) node[midway,below] {$r$};
+  \draw[->] (3.75,-0.3) -- (4.25,-0.3);
+  \node[below] at (4.4,-0.3) {$\mathrm{d}r$};
+\end{tikzpicture}
+\figcaption{图 4-17\quad 均匀细长棒的转动惯量}
+\end{center}
+
+\exa{4.5}（教材 §4-2 例 3；课件 4-2 例 3 同题）如图 4-18 所示，质量为 $m_{\mathrm{A}}$ 的物体 A 静止在光滑水平面上，它和一质量不计的绳索相连接，此绳索跨过一半径为 $R$、质量为 $m_{\mathrm{C}}$ 的圆柱形滑轮 C，并系在另一质量为 $m_{\mathrm{B}}$ 的物体 B 上，B 竖直悬挂。圆柱形滑轮可绕其几何中心轴转动。当滑轮转动时，它与绳索间没有滑动，且滑轮与轴承间的摩擦力可略去不计。问：（1）这两物体的线加速度为多少？水平和竖直两段绳索的张力各为多少？（2）物体 B 从静止下落距离 $y$ 时，其速率为多少？
+
+\sol （1）物体 A、B 作平动，滑轮 C 作定轴转动。将三个物体隔离，张力 $F_{\mathrm{T1}}$ 和 $F_{\mathrm{T2}}$ 的大小不相等。设 A、B 的加速度大小均为 $a$，滑轮 C 的角加速度为 $\alpha$，则对 A、B 应用牛顿第二定律，有
+\begin{equation*}
+F_{\mathrm{T1}}=m_{\mathrm{A}}a, \tag{1}
+\end{equation*}
+\begin{equation*}
+m_{\mathrm{B}}g-F_{\mathrm{T2}}=m_{\mathrm{B}}a. \tag{2}
+\end{equation*}
+滑轮 C 受到的重力及轴对它的作用力均通过转轴，力矩为零，只有两段绳的张力 $F'_{\mathrm{T1}}=F_{\mathrm{T1}}$、$F_{\mathrm{T2}}$ 对它有力矩作用。由转动定律
+\begin{equation*}
+RF_{\mathrm{T2}}-RF_{\mathrm{T1}}=J\alpha, \tag{3}
+\end{equation*}
+其中圆柱形滑轮的转动惯量 $J=\dfrac12m_{\mathrm{C}}R^2$。因绳与滑轮间无滑动，滑轮边缘的切向加速度与物体的加速度大小相等，故
+\[
+a=R\alpha.
+\]
+代入式(3)得
+\begin{equation*}
+F_{\mathrm{T2}}-F_{\mathrm{T1}}=\frac12m_{\mathrm{C}}a. \tag{4}
+\end{equation*}
+联立式(1)、式(2)、式(4)，解得
+\[
+a=\frac{m_{\mathrm{B}}g}{m_{\mathrm{A}}+m_{\mathrm{B}}+\frac12m_{\mathrm{C}}},
+\quad
+F_{\mathrm{T1}}=\frac{m_{\mathrm{A}}m_{\mathrm{B}}g}{m_{\mathrm{A}}+m_{\mathrm{B}}+\frac12m_{\mathrm{C}}},
+\quad
+F_{\mathrm{T2}}=\frac{\left(m_{\mathrm{A}}+\frac12m_{\mathrm{C}}\right)m_{\mathrm{B}}g}{m_{\mathrm{A}}+m_{\mathrm{B}}+\frac12m_{\mathrm{C}}}.
+\]
+若令 $m_{\mathrm{C}}=0$，则 $F_{\mathrm{T1}}=F_{\mathrm{T2}}=\dfrac{m_{\mathrm{A}}m_{\mathrm{B}}}{m_{\mathrm{A}}+m_{\mathrm{B}}}g$，与忽略滑轮质量时的结果一致。
+
+（2）物体 B 由静止出发作匀加速直线运动，下落距离 $y$ 时的速率为
+\[
+v=\sqrt{2ay}=\sqrt{\frac{2m_{\mathrm{B}}gy}{m_{\mathrm{A}}+m_{\mathrm{B}}+\frac12m_{\mathrm{C}}}}.
+\]
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[gray!25] (0,1.5) rectangle (2.2,1.65);
+  \draw[thick] (0,1.65) -- (2.2,1.65);
+  \draw[thick] (2.2,1.65) -- (2.2,0);
+  \draw[thick] (2.2,0) -- (2.5,0);
+  \draw[thick,fill=gray!25] (0.35,1.65) rectangle (1.15,2.2);
+  \node at (0.75,1.92) {$m_{\mathrm{A}}$};
+  \node[above] at (0.75,2.25) {A};
+  \draw[thick] (1.15,2.0) -- (4.55,2.0);
+  \draw[thick,fill=gray!20] (4.55,2.0) circle (0.42);
+  \node at (4.55,2.25) {$m_{\mathrm{C}}$};
+  \node[above] at (4.95,2.62) {C};
+  \draw[thick] (4.97,2.0) -- (4.97,1.0);
+  \draw[thick,fill=gray!25] (4.58,0.4) rectangle (5.36,1.0);
+  \node at (4.97,0.7) {$m_{\mathrm{B}}$};
+  \node[right] at (5.42,0.7) {B};
+\end{tikzpicture}
+\figcaption{图 4-18\quad 有质量滑轮的连接体}
+\end{center}
+
+\exa{4.6}（教材 §4-2 例 4；课件 4-2 例 4 同题）如图 4-19 所示，一长为 $l$、质量为 $m$ 的匀质细杆竖直放置，其下端与一固定铰链 $O$ 相接，并可绕其转动。由于此竖直放置的细杆处于非稳定平衡状态，当其受到微小扰动时，细杆将在重力作用下由静止开始绕铰链 $O$ 转动。试计算细杆转到与竖直线成 $\theta$ 角时的角加速度和角速度。
+
+\sol 细杆受到重力 $\boldsymbol{P}$ 和铰链的约束力 $\boldsymbol{F}_{\mathrm{N}}$ 的作用，$\boldsymbol{F}_{\mathrm{N}}$ 通过转轴 $O$，力矩为零。匀质细杆的重力可视为作用于质心 $C$（距 $O$ 为 $l/2$）。当细杆与竖直线成 $\theta$ 角时，重力对 $O$ 的力矩为
+\[
+M=\frac12mgl\sin\theta.
+\]
+细杆绕端点 $O$ 的转动惯量 $J=\dfrac13ml^2$。由转动定律
+\[
+\frac12mgl\sin\theta=J\alpha
+\quad\Longrightarrow\quad
+\alpha=\frac{3g}{2l}\sin\theta.
+\]
+由角加速度的定义 $\alpha=\dfrac{\mathrm{d}\omega}{\mathrm{d}t}$，并利用 $\dfrac{\mathrm{d}\omega}{\mathrm{d}t}=\omega\dfrac{\mathrm{d}\omega}{\mathrm{d}\theta}$（因 $\omega=\dfrac{\mathrm{d}\theta}{\mathrm{d}t}$），得
+\[
+\omega\,\mathrm{d}\omega=\frac{3g}{2l}\sin\theta\,\mathrm{d}\theta.
+\]
+由初始条件 $t=0$ 时 $\theta_0=0$、$\omega_0=0$，积分
+\[
+\int_0^\omega\omega\,\mathrm{d}\omega=\frac{3g}{2l}\int_0^\theta\sin\theta\,\mathrm{d}\theta,
+\]
+得
+\[
+\frac12\omega^2=\frac{3g}{2l}(1-\cos\theta)
+\quad\Longrightarrow\quad
+\omega=\sqrt{\frac{3g}{l}(1-\cos\theta)}.
+\]
+即细杆转到与竖直线成 $\theta$ 角时，角加速度 $\alpha=\dfrac{3g}{2l}\sin\theta$，角速度 $\omega=\sqrt{\dfrac{3g}{l}(1-\cos\theta)}$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \fill[gray!25] (-0.9,-0.12) rectangle (1.9,0.08);
+  \draw[thick] (-0.9,0.08) -- (1.9,0.08);
+  \draw[thick] (0.5,0.08) -- (0.5,3.2);
+  \node[below] at (0.5,-0.1) {$O$};
+  \draw[<->] (-0.15,0.08) -- (-0.15,3.2) node[midway,left] {$l$};
+  \draw[<->] (-0.45,0.08) -- (-0.45,1.64) node[midway,left] {$l/2$};
+  \fill (0.5,1.64) circle (1.5pt);
+  \node[left] at (0.45,1.64) {$C$};
+  \draw[dashed,thick] (0.5,0.1) -- ++(62:2.6);
+  \draw[dashed] (0.5,0.1) -- ++(62:1.6);
+  \coordinate (C2) at ($(0.5,0.1)+(62:1.6)$);
+  \node[right] at (C2) {$C$};
+  \draw[->,thick,blue!70!black] (C2) -- ++(0,-0.85) node[below] {$\boldsymbol{P}$};
+  \draw (0.5,0.85) arc[start angle=90,end angle=28,radius=0.75];
+  \node at (0.62,1.0) {$\theta$};
+\end{tikzpicture}
+\figcaption{图 4-19\quad 细杆绕铰链转动}
+\end{center}
+
+\subsection*{课件例题}
+
+\exac{4.3}（补充例题第 4 题）电风扇在开启电源后，经 $t_1$ 时间达到了额定转速，此时相应的角速度为 $\omega_0$；当关闭电源后，经过 $t_2$ 时间风扇停转。已知风扇转子的转动惯量为 $J$，并假设摩擦阻力矩和电机的电磁力矩均为常量，求电机的电磁力矩。
+
+\sol \analysis 将过程分为两段：开启阶段受恒定电磁力矩 $M$ 与恒定摩擦阻力矩 $M_{\mathrm f}$ 共同作用，匀角加速；关闭阶段只有摩擦阻力矩作用，匀角减速。两段都用转动定律与匀变速转动公式，列式时先规定转动方向为正。
+
+开启阶段：末角速度 $\omega_0$、时间 $t_1$，角加速度 $\alpha_1=\omega_0/t_1$，由转动定律
+\begin{equation*}
+M-M_{\mathrm f}=J\alpha_1=J\frac{\omega_0}{t_1}. \tag{1}
+\end{equation*}
+关闭阶段：初角速度 $\omega_0$、末角速度为零、历时 $t_2$，角加速度大小为 $\alpha_2=\omega_0/t_2$，方向与转动方向相反。使转子减速的摩擦阻力矩大小
+\begin{equation*}
+M_{\mathrm f}=J\alpha_2=J\frac{\omega_0}{t_2}. \tag{2}
+\end{equation*}
+将式(2)代入式(1)，得电机的电磁力矩
+\[
+M=J\omega_0\left(\frac{1}{t_1}+\frac{1}{t_2}\right).
+\]
+（若在关闭阶段把 $\alpha_2$ 取负值，则应写 $M_{\mathrm f}=-J\alpha_2$，符号约定须前后一致。）
+
+关键结论：$M=J\omega_0\left(\dfrac1{t_1}+\dfrac1{t_2}\right)$。电机力矩一部分用于使转子加速（$J\omega_0/t_1$），另一部分用于克服摩擦（$J\omega_0/t_2$）。
+
+易错点：（1）关闭电源后转子受惯性继续转动，不要认为一断电就停止；（2）两段的角加速度方向相反，摩擦阻力矩在开启段与 $\omega$ 反向、在关闭段起减速作用，列方程时正负号要统一；（3）$t_1$ 是达到额定转速所用的总时间，不是加速过程中的某一中间时刻。
+
+\exac{4.4}（补充例题第 5 题）如图，一定滑轮两端分别悬挂质量都是 $m$ 的物块 A 和 B，图中内、外半径分别为 $r$ 和 $R$（$R>r$），已知滑轮的转动惯量为 $J$，求 A、B 两物体的加速度及滑轮的角加速度。
+
+\sol \analysis A 挂在半径为 $r$ 的内轮缘上、B 挂在半径为 $R$ 的外轮缘上，两者质量相等，但 B 对应的力臂大，故 B 下降、A 上升。设滑轮角加速度为 $\alpha$（B 端向下为正），A、B 的加速度大小分别为 $a_1$（向上）、$a_2$（向下）。绳与轮间无滑动，有 $a_1=r\alpha$，$a_2=R\alpha$；同一根轻绳绕在两个不同半径的轮缘上，两侧绳段张力不相等，分别设为 $F_{\mathrm{T1}}$（内侧，A 端）和 $F_{\mathrm{T2}}$（外侧，B 端）。
+
+对 B（向下为正）：
+\begin{equation*}
+mg-F_{\mathrm{T2}}=ma_2=mR\alpha. \tag{1}
+\end{equation*}
+对 A（向上为正）：
+\begin{equation*}
+F_{\mathrm{T1}}-mg=ma_1=mr\alpha. \tag{2}
+\end{equation*}
+对滑轮（绕轴，B 端下拉方向为正）：
+\begin{equation*}
+F_{\mathrm{T2}}R-F_{\mathrm{T1}}r=J\alpha. \tag{3}
+\end{equation*}
+由式(1)、式(2)得 $F_{\mathrm{T2}}=mg-mR\alpha$，$F_{\mathrm{T1}}=mg+mr\alpha$，代入式(3)：
+\[
+(mg-mR\alpha)R-(mg+mr\alpha)r=J\alpha
+\quad\Longrightarrow\quad
+mg(R-r)=\alpha\left(J+mR^2+mr^2\right),
+\]
+解得
+\[
+\alpha=\frac{mg(R-r)}{J+mR^2+mr^2},
+\]
+\begin{equation*}
+a_1=r\alpha=\frac{mgr(R-r)}{J+mR^2+mr^2},\qquad
+a_2=R\alpha=\frac{mgR(R-r)}{J+mR^2+mr^2}. \tag{4}
+\end{equation*}
+绳中张力分别为
+\[
+F_{\mathrm{T1}}=mg+ma_1,\qquad F_{\mathrm{T2}}=mg-ma_2.
+\]
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \fill[pattern=north east lines] (-1.7,3.05) rectangle (1.9,3.3);
+  \draw[thick] (-1.7,3.05) -- (1.9,3.05);
+  \draw[thick,fill=gray!55] (-0.14,3.05) rectangle (0.14,1.0);
+  \draw[thick,fill=gray!12] (0,0) circle (1.6);
+  \draw[thick,fill=gray!40] (0,0) circle (0.85);
+  \fill (0,0) circle (1.2pt);
+  \draw[->] (0,0) -- (150:0.85) node[midway,above left] {$r$};
+  \draw[->] (0,0) -- (35:1.6) node[midway,above right] {$R$};
+  \draw[thick] (-0.85,0) -- (-0.85,-2.6);
+  \fill[gray!35] (-1.2,-3.1) rectangle (-0.5,-2.6);
+  \draw[thick] (-1.2,-3.1) rectangle (-0.5,-2.6);
+  \node[left] at (-1.25,-2.85) {$A$};
+  \draw[thick] (1.6,0) -- (1.6,-2.6);
+  \fill[gray!35] (1.25,-3.1) rectangle (1.95,-2.6);
+  \draw[thick] (1.25,-3.1) rectangle (1.95,-2.6);
+  \node[right] at (2.0,-2.85) {$B$};
+  \draw[->,thick,blue!70!black] (-1.6,-3.0) -- (-1.6,-2.2) node[midway,left] {$a_1$};
+  \draw[->,thick,blue!70!black] (2.25,-2.2) -- (2.25,-3.0) node[midway,right] {$a_2$};
+  \draw[->,thick,blue!70!black] (0.95,1.65) arc[start angle=60,end angle=12,radius=1.9];
+  \node at (1.85,1.35) {$\alpha$};
+\end{tikzpicture}
+\figcaption{题图\quad 双半径滑轮两侧悬挂等质量物块}
+\end{center}
+
+关键结论：$\alpha=\dfrac{mg(R-r)}{J+mR^2+mr^2}$，$a_1=r\alpha$，$a_2=R\alpha$。因 $R>r$，$\alpha>0$，B 下降、A 上升。若 $R=r$，则 $\alpha=0$，两侧等重物块使系统保持平衡，这与预期一致。
+
+易错点：（1）两侧绳张力不相等：$F_{\mathrm{T1}}\neq F_{\mathrm{T2}}$，不能套用轻绳跨过理想滑轮的"张力处处相等"；（2）A、B 的加速度大小不同（$a_1=r\alpha\neq a_2=R\alpha$），不要默认两者相等；（3）滑轮方程中两力矩方向相反，$F_{\mathrm{T2}}R$ 与 $F_{\mathrm{T1}}r$ 相减，转动惯量 $J$ 须与所取转轴对应。
+
+\subsection*{课件习题}
+
+\xitic{课4-2}（课件补充习题第 2 题）如图所示，圆盘的质量为 $m$、半径为 $R$。求：（1）以 $O$ 为中心、将半径为 $R/2$ 的部分挖去，剩余部分对 $OO$ 轴的转动惯量；（2）剩余部分对 $O'O'$ 轴（即通过圆盘边缘且平行于盘中心轴）的转动惯量。
+
+\sol \analysis 用"负质量法"（割补法）：把带孔圆盘看作完整圆盘与一个"负质量"小圆盘（半径为 $R/2$、孔心 $O_1$ 距 $O$ 为 $R/2$）的叠加。小圆盘对自身中心轴的转动惯量用圆盘公式，对 $O$ 轴或 $O'O'$ 轴则用平行轴定理。
+
+完整圆盘对 $OO$ 轴：$J_0=\dfrac12mR^2$。挖去部分半径为 $R/2$，其质量为
+\[
+m_1=m\frac{\pi(R/2)^2}{\pi R^2}=\frac{m}{4},
+\]
+孔心 $O_1$ 到 $O$ 的距离 $d_1=R/2$。挖去部分对 $OO$ 轴的转动惯量
+\[
+J_1=J_{1C}+m_1d_1^2=\frac12m_1\left(\frac R2\right)^2+m_1\left(\frac R2\right)^2
+=\frac38m_1R^2=\frac{3}{32}mR^2.
+\]
+（1）剩余部分对 $OO$ 轴
+\begin{equation*}
+J_{OO}=J_0-J_1=\frac12mR^2-\frac{3}{32}mR^2=\frac{13}{32}mR^2. \tag{1}
+\end{equation*}
+（2）剩余部分的质量 $m_2=m-m_1=\dfrac34m$。$O'O'$ 轴与 $OO$ 轴平行，两轴距离为 $R$（$O'O'$ 轴通过圆盘边缘），由平行轴定理
+\begin{equation*}
+J_{O'O'}=J_{OO}+m_2R^2=\frac{13}{32}mR^2+\frac34mR^2=\frac{37}{32}mR^2. \tag{2}
+\end{equation*}
+也可用负质量法直接验证：
+\[
+\begin{aligned}
+J_{O'O'}&=\left(\frac12mR^2+mR^2\right)-\left[\frac12m_1\left(\frac R2\right)^2+m_1\left(\frac R2\right)^2+m_1R^2\right]\\
+&=\frac32mR^2-\frac{11}{32}mR^2=\frac{37}{32}mR^2.
+\end{aligned}
+\]
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.82]
+  \fill[blue!45] (0,0) circle (2);
+  \fill[white] (-1,0) circle (1);
+  \draw[thick] (0,0) circle (2);
+  \draw[thick] (-1,0) circle (1);
+  \fill (-1,0) circle (1.3pt);
+  \node[below left] at (-1.0,-0.06) {$O_1$};
+  \fill (0,0) circle (1.3pt);
+  \node at (0.3,-0.32) {$O$};
+  \draw[thick,dashed] (0,-2.75) -- (0,2.75);
+  \draw[thick,red!75!black] (-2,-2.75) -- (-2,2.75);
+  \node[above] at (0.28,2.75) {$O$};
+  \node[above] at (-1.75,2.75) {$O'$};
+  \node[below] at (0.28,-2.75) {$O$};
+  \node[below] at (-1.75,-2.75) {$O'$};
+  \draw[->,thick] (0,0) -- (2,0) node[midway,above] {$R$};
+  \draw[->,thick] (-1,0) -- (-1.71,0.71) node[midway,above left] {$R/2$};
+\end{tikzpicture}
+\figcaption{题图\quad 带偏心圆孔的圆盘及两平行转轴}
+\end{center}
+
+关键结论：（1）$J_{OO}=\dfrac{13}{32}mR^2$；（2）$J_{O'O'}=\dfrac{37}{32}mR^2$。
+
+易错点：（1）挖去部分的质量按面积比承担，$m_1=\frac14 m$，不是 $\frac12 m$；（2）挖去部分对 $OO$ 轴要用平行轴定理，其自身中心不在 $O$ 而在 $O_1$（距 $O$ 为 $R/2$）；（3）第（2）问中与 $O'O'$ 轴平行移动时用的是剩余部分的总质量 $\frac34m$，不是原圆盘质量 $m$；（4）"负质量"的转动惯量照常按正质量计算后相减。
+
+\xitic{课4-3}（课件补充习题第 3 题）如图所示，质量 $m_1=16\,\mathrm{kg}$ 的实心圆柱体 A，其半径为 $r=15\,\mathrm{cm}$，可以绕其固定水平轴转动，阻力忽略不计。一条轻的柔绳绕在圆柱体上，其另一端系一个质量为 $m_2=8.0\,\mathrm{kg}$ 的物体 B，求：（1）物体 B 由静止开始下降 $1.0\,\mathrm{s}$ 后的距离；（2）绳的张力。
+
+\sol \analysis 圆柱体 A 在绳的张力矩作用下作匀角加速转动，B 作匀加速下落；绳不打滑，$a=r\alpha$。分别对 B 用牛顿第二定律、对 A 用转动定律，联立消去张力 $F_{\mathrm T}$ 得 $a$，再用匀加速运动学公式求距离。
+
+实心圆柱体对中心轴的转动惯量
+\[
+J=\frac12m_1r^2=\frac12\times16\times(0.15)^2\,\mathrm{kg\cdot m^2}=0.18\,\mathrm{kg\cdot m^2}.
+\]
+设绳的张力为 $F_{\mathrm T}$，B 下落的加速度为 $a$，A 的角加速度为 $\alpha$。对 B（向下为正）：
+\begin{equation*}
+m_2g-F_{\mathrm T}=m_2a. \tag{1}
+\end{equation*}
+对 A（绳的张力对轴产生力矩）：
+\begin{equation*}
+F_{\mathrm T}r=J\alpha. \tag{2}
+\end{equation*}
+绳与圆柱间无滑动：
+\begin{equation*}
+a=r\alpha. \tag{3}
+\end{equation*}
+由式(2)、式(3)得 $F_{\mathrm T}=\dfrac{J}{r^2}a=\dfrac12m_1a$，代入式(1)：
+\[
+m_2g=\left(m_2+\frac12m_1\right)a
+\quad\Longrightarrow\quad
+a=\frac{m_2g}{m_2+\frac12m_1}
+=\frac{8.0\times9.8}{8.0+8.0}\,\mathrm{m\cdot s^{-2}}=4.9\,\mathrm{m\cdot s^{-2}}.
+\]
+（1）B 由静止开始作匀加速直线运动，$t=1.0\,\mathrm{s}$ 后下落的距离
+\begin{equation*}
+h=\frac12at^2=\frac12\times4.9\times(1.0)^2\,\mathrm{m}=2.45\,\mathrm{m}. \tag{4}
+\end{equation*}
+（2）由式(1)，绳的张力
+\[
+F_{\mathrm T}=m_2(g-a)=8.0\times(9.8-4.9)\,\mathrm{N}=39.2\,\mathrm{N}.
+\]
+（另由 $F_{\mathrm T}=\frac12m_1a=\frac12\times16\times4.9\,\mathrm{N}=39.2\,\mathrm{N}$ 可核对。）
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.82]
+  \fill[pattern=north east lines] (-1.3,2.75) rectangle (1.3,3.0);
+  \draw[thick] (-1.3,2.75) -- (1.3,2.75);
+  \draw[thick,fill=gray!55] (-0.14,2.75) rectangle (0.14,0.95);
+  \draw[thick,fill=blue!12] (0,0) circle (0.95);
+  \node at (-0.25,0.2) {$A$};
+  \draw[->] (0,0) -- (50:0.95) node[midway,above left] {$r$};
+  \fill (0,0) circle (1.2pt);
+  \draw[thick] (0.95,0) -- (0.95,-2.3);
+  \fill[gray!35] (0.68,-2.78) rectangle (1.22,-2.3);
+  \draw[thick] (0.68,-2.78) rectangle (1.22,-2.3);
+  \node[right] at (1.28,-2.54) {$B$};
+\end{tikzpicture}
+\figcaption{题图\quad 圆柱体 A 与下悬物体 B}
+\end{center}
+
+关键结论：（1）$h=2.45\,\mathrm{m}$；（2）$F_{\mathrm T}=39.2\,\mathrm{N}$。
+
+易错点：（1）不能把 B 当作自由落体，$a=4.9\,\mathrm{m\cdot s^{-2}}<g$；（2）绳的张力 $F_{\mathrm T}=39.2\,\mathrm{N}<m_2g=78.4\,\mathrm{N}$；（3）圆柱的转动惯量用 $\frac12m_1r^2$，$r$ 用国际单位 $0.15\,\mathrm{m}$；（4）阻力忽略不计、绳与圆柱无滑动是 $F_{\mathrm T}r=J\alpha$ 与 $a=r\alpha$ 成立的前提。
+
+\xitic{课4-4}（课件补充习题第 4 题）如图所示，定滑轮的半径为 $r$、绕轴的转动惯量为 $J$，滑轮两边分别悬挂质量为 $m_1$ 和 $m_2$ 的物体 A、B。A 置于倾角为 $\theta$ 的斜面上，它和斜面间的摩擦因数为 $\mu$。若 B 向下作加速运动，求：（1）其下落的加速度大小；（2）滑轮两边绳子的张力。（设绳的质量及伸长均不计，绳与滑轮间无滑动，滑轮轴光滑。）
+
+\sol \analysis 设 B 下落加速度大小为 $a$，则 A 沿斜面向上加速，加速度大小也为 $a$；滑轮角加速度 $\alpha=a/r$。B 受重力与绳张力；A 受重力、支持力、绳张力和滑动摩擦力 $f=\mu m_1g\cos\theta$（因 A 相对斜面向上滑动，摩擦沿斜面向下）；滑轮两侧张力不等，由转动定律联系。
+
+对 B（向下为正）：
+\begin{equation*}
+m_2g-F_{\mathrm{T2}}=m_2a. \tag{1}
+\end{equation*}
+对 A（沿斜面向上为正）：
+\begin{equation*}
+F_{\mathrm{T1}}-m_1g\sin\theta-\mu m_1g\cos\theta=m_1a. \tag{2}
+\end{equation*}
+对滑轮（取 B 端下拉方向为正）：
+\begin{equation*}
+F_{\mathrm{T2}}r-F_{\mathrm{T1}}r=J\alpha,\qquad \alpha=\frac ar,
+\end{equation*}
+即
+\begin{equation*}
+F_{\mathrm{T2}}-F_{\mathrm{T1}}=\frac{J}{r^2}a. \tag{3}
+\end{equation*}
+由式(1)、式(2)得 $F_{\mathrm{T2}}=m_2(g-a)$，$F_{\mathrm{T1}}=m_1\left[g(\sin\theta+\mu\cos\theta)+a\right]$，代入式(3)：
+\[
+m_2g-m_1g(\sin\theta+\mu\cos\theta)=\left(m_1+m_2+\frac{J}{r^2}\right)a,
+\]
+解得
+\begin{equation*}
+a=\frac{m_2-m_1(\sin\theta+\mu\cos\theta)}{m_1+m_2+J/r^2}\,g. \tag{4}
+\end{equation*}
+（1）记 $k=\sin\theta+\mu\cos\theta$，B 向下加速的条件为 $m_2>m_1k$，此时
+\[
+a=\frac{m_2-m_1k}{m_1+m_2+J/r^2}\,g.
+\]
+（2）两边绳的张力
+\[
+F_{\mathrm{T2}}=m_2(g-a)=\frac{m_2\left[m_1(1+k)+J/r^2\right]}{m_1+m_2+J/r^2}\,g,
+\]
+\begin{equation*}
+F_{\mathrm{T1}}=m_1(k g+a)=\frac{m_1\left[m_2(1+k)+k\,J/r^2\right]}{m_1+m_2+J/r^2}\,g. \tag{5}
+\end{equation*}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[pattern=north east lines] (-0.3,-0.35) rectangle (6.0,-0.08);
+  \draw[thick] (-0.3,-0.08) -- (6.0,-0.08);
+  \draw[thick] (0,0) -- (4.8,2.2);
+  \draw[thick] (4.8,2.2) -- (4.8,0);
+  \fill[gray!75] (4.8,2.2) circle (0.32);
+  \draw[thick] (4.8,2.2) circle (0.32);
+  \draw[thick,fill=gray!35,rotate around={24.6:(2.18,1.22)}] (1.78,1.0) rectangle (2.58,1.44);
+  \node at (2.05,1.75) {$A$};
+  \draw[thick] (2.05,1.41) -- (4.68,2.55);
+  \draw[thick] (5.12,2.2) -- (5.12,1.25);
+  \fill[gray!35] (4.87,0.72) rectangle (5.37,1.25);
+  \draw[thick] (4.87,0.72) rectangle (5.37,1.25);
+  \node[right] at (5.43,0.98) {$B$};
+  \draw (0.95,0) arc[start angle=0,end angle=24.6,radius=0.95];
+  \node at (1.3,0.26) {$\theta$};
+\end{tikzpicture}
+\figcaption{题图\quad 斜面、滑轮与下悬物体}
+\end{center}
+
+关键结论：$a=\dfrac{m_2-m_1(\sin\theta+\mu\cos\theta)}{m_1+m_2+J/r^2}g$，$F_{\mathrm{T2}}=m_2(g-a)$，$F_{\mathrm{T1}}=m_1\left[g(\sin\theta+\mu\cos\theta)+a\right]$。令 $J=0$、$\mu=0$、$\theta=\pi/2$ 时退化为无质量滑轮两侧悬挂重物的阿特伍德机结果 $a=(m_2-m_1)g/(m_1+m_2)$。
+
+易错点：（1）B 向下加速时 A 沿斜面向上滑动，摩擦力沿斜面向下，大小 $f=\mu m_1g\cos\theta$；（2）两侧绳张力不相等，需借助转动定律 $F_{\mathrm{T2}}r-F_{\mathrm{T1}}r=J\alpha$ 联系；（3）绳与滑轮无滑动给出 $\alpha=a/r$，不要漏掉滑轮的转动惯量 $J/r^2$ 这一"等效质量"；（4）若 $m_2<m_1(\sin\theta+\mu\cos\theta)$，B 不会向下加速，题设条件不成立，应先判断。
+
+\xitic{课4-5}（课件补充习题第 5 题）如图所示，飞轮的质量为 $60\,\mathrm{kg}$，直径为 $0.05\,\mathrm{m}$，转速为 $1.0\times10^3\,\mathrm{r\cdot min^{-1}}$。现用闸瓦制动使其在 $5.0\,\mathrm{s}$ 内停止转动，求制动力 $F$。设闸瓦与飞轮之间的摩擦因数 $\mu=0.04$，飞轮的质量全部分布在轮缘上。
+
+\sol \analysis 飞轮质量全部分布在轮缘上，按薄圆环处理 $J=m_{\mathrm f}R^2$。制动过程为匀减速转动，由 $\alpha$ 求所需摩擦力矩，再由 $M_{\mathrm f}=fR=\mu NR$ 求闸瓦对飞轮的正压力 $N$，最后对制动杠杆用杠杆平衡条件由 $N$ 求 $F$。
+
+飞轮半径 $R=d/2=0.025\,\mathrm{m}$，转动惯量
+\[
+J=m_{\mathrm f}R^2=60\times(0.025)^2\,\mathrm{kg\cdot m^2}=0.0375\,\mathrm{kg\cdot m^2}.
+\]
+初始角速度
+\[
+\omega_0=2\pi\times\frac{1.0\times10^3}{60}\,\mathrm{rad\cdot s^{-1}}=\frac{100\pi}{3}\,\mathrm{rad\cdot s^{-1}}\approx104.7\,\mathrm{rad\cdot s^{-1}}.
+\]
+制动时间 $t=5.0\,\mathrm{s}$ 内由 $\omega_0$ 匀减速到零，角加速度大小
+\begin{equation*}
+\alpha=\frac{\omega_0}{t}=\frac{104.7}{5.0}\,\mathrm{rad\cdot s^{-2}}\approx20.9\,\mathrm{rad\cdot s^{-2}}. \tag{1}
+\end{equation*}
+所需摩擦力矩大小
+\begin{equation*}
+M_{\mathrm f}=J\alpha=0.0375\times20.9\,\mathrm{N\cdot m}\approx0.785\,\mathrm{N\cdot m}. \tag{2}
+\end{equation*}
+闸瓦对飞轮的正压力为 $N$，摩擦力 $f=\mu N$ 切于轮缘，故
+\[
+\mu NR=M_{\mathrm f}\quad\Longrightarrow\quad
+N=\frac{M_{\mathrm f}}{\mu R}=\frac{0.785}{0.04\times0.025}\,\mathrm{N}\approx785\,\mathrm{N}.
+\]
+如图，制动杠杆以左端铰链为支点，闸瓦对杠杆的反作用力 $N$ 作用在距支点 $l_1=0.50\,\mathrm{m}$ 处，制动力 $F$ 作用在距支点 $l_2=0.50+0.75=1.25\,\mathrm{m}$ 处，杠杆平衡：
+\begin{equation*}
+F l_2=N l_1\quad\Longrightarrow\quad
+F=\frac{l_1}{l_2}N=\frac{0.50}{1.25}\times785\,\mathrm{N}\approx314\,\mathrm{N}. \tag{3}
+\end{equation*}
+即制动力约为 $3.1\times10^2\,\mathrm{N}$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.92]
+  \fill[pattern=north east lines] (-3.7,1.0) rectangle (-3.5,3.2);
+  \draw[thick] (-3.5,1.0) -- (-3.5,3.2);
+  \fill[gray!70] (-3.5,1.8) -- (-3.5,2.2) -- (-3.0,2.0) -- cycle;
+  \fill[blue!10] (-1.5,0.05) circle (1.5);
+  \draw[thick] (-1.5,0.05) circle (1.5);
+  \draw[thick,fill=blue!55] (-1.75,1.55) rectangle (-1.25,1.93);
+  \draw[thick,fill=gray!45] (-3.0,1.93) rectangle (0.9,2.06);
+  \fill (-3.0,2.0) circle (1.8pt);
+  \fill (-1.5,0.05) circle (1.5pt);
+  \draw[<->] (-3.0,2.5) -- (-1.5,2.5) node[midway,above] {$0.5\,\mathrm{m}$};
+  \draw[<->] (-1.5,2.9) -- (0.75,2.9) node[midway,above] {$0.75\,\mathrm{m}$};
+  \draw[densely dashed] (-3.0,2.25) -- (-3.0,3.0);
+  \draw[densely dashed] (-1.5,2.5) -- (-1.5,3.0);
+  \draw[->,thick,red!75!black] (0.75,2.4) -- (0.75,1.95) node[right] {$F$};
+  \draw[->,thick,blue!70!black] (-0.65,1.25) arc[start angle=60,end angle=-10,radius=1.65];
+  \node at (0.45,0.15) {$\omega$};
+\end{tikzpicture}
+\figcaption{题图\quad 闸瓦制动飞轮}
+\end{center}
+
+关键结论：$F\approx3.1\times10^2\,\mathrm{N}$（约 $314\,\mathrm{N}$），闸瓦正压力 $N\approx785\,\mathrm{N}$，所需摩擦力矩 $M_{\mathrm f}\approx0.785\,\mathrm{N\cdot m}$。
+
+易错点：（1）"质量全部分布在轮缘"是使用 $J=m_{\mathrm f}R^2$ 的依据，不能用 $\frac12m_{\mathrm f}R^2$；（2）直径为 $0.05\,\mathrm{m}$，半径 $R=0.025\,\mathrm{m}$，不要混用；（3）制动力的力臂是总长 $0.50+0.75=1.25\,\mathrm{m}$，闸瓦处力臂为 $0.50\,\mathrm{m}$，杠杆平衡给出 $F=N l_1/l_2$；（4）正压力 $N$ 是闸瓦压在轮缘上的力，由 $f=\mu N$ 决定，不是制动力 $F$ 本身。
+
+\xitic{课4-S2}（课件 4-2 课堂思考题）飞轮的质量为什么大都分布于外轮缘？
+
+\sol 答：飞轮的转动惯量 $J=\int r^2\,\mathrm{d}m$ 不仅与总质量有关，还与质量对转轴的分布有关。在总质量给定（受材料强度、体积限制）时，把质量尽可能配置在离转轴最远的轮缘处，可使 $J$ 最大。由转动定律 $M=J\alpha$ 知 $J$ 越大，飞轮转动状态越难改变：在力矩 $M$ 一定时角加速度 $\alpha$ 越小，运转越平稳；在角速度 $\omega$ 一定时可储存更多转动动能 $E_{\mathrm k}=\frac12J\omega^2$、具有更大的角动量 $L=J\omega$，受冲击时角速度变化也越小。若把同样质量做成质量均匀的实心圆盘，$J=\frac12mR^2$，只有质量集中于轮缘时 $J=mR^2$ 的一半，惯性效果明显变差。这也是飞轮、自行车轮圈等把质量做在边缘的原因。
+
+\xitic{课4-S3}（课件 4-2 课堂单选题）竿子长些还是短些较安全？（A）长；（B）短；（C）都一样。
+
+\sol \analysis 把竿连同顶端表演者简化为绕下端支点 $O$ 转动的刚体，比较竿长 $L$ 不同时偏离竖直方向 $\theta$ 后的角加速度。设竿的线密度为 $\lambda$，则竿的质量 $m=\lambda L$，对端点 $O$ 的转动惯量 $J=\frac13\lambda L^3$；竿绕 $O$ 偏离 $\theta$ 时，重力对 $O$ 的力矩 $M=\frac12\lambda gL^2\sin\theta$。由转动定律
+\[
+\alpha=\frac{M}{J}=\frac{\frac12\lambda gL^2\sin\theta}{\frac13\lambda L^3}=\frac{3g}{2L}\sin\theta.
+\]
+可见同样的偏角 $\theta$ 下，$\alpha$ 与 $L$ 成反比：竿越长，偏离后倒下的角加速度越小，倾倒越慢，表演者或扶持者有更长时间调整姿态把竿扶正，因此长竿更安全。（若再把顶端表演者视为质量 $m_0$ 的质点，则 $M=\left(m_0+\frac12\lambda L\right)gL\sin\theta$、$J=\left(m_0+\frac13\lambda L\right)L^2$，在 $L$ 增大时同样给出 $\alpha\propto1/L$ 的趋势。）
+
+答：选（A）长。
+
+理由要点：$M\propto L^2$、$J\propto L^3$，故 $\alpha\propto1/L$；长竿转动惯性大，抵抗转动状态改变的能力强，这与"走钢丝者手持长杆以增大转动惯量"的道理相同。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \fill[pattern=north east lines] (-1.2,-0.25) rectangle (1.2,0.0);
+  \draw[thick] (-1.2,0) -- (1.2,0);
+  \draw[very thick,gray!55!black] (0,0) -- (0,3.4);
+  \fill (0,0) circle (1.8pt);
+  \node[below left] at (0,0) {$O$};
+  \draw[very thick,dashed] (0,0) -- (8:3.4);
+  \coordinate (M) at (8:3.4);
+  \fill[gray!60] (M) circle (3pt);
+  \node[left] at (M) {$m$};
+  \draw[->,thick,blue!70!black] (M) -- ++(0,-1.0) node[below] {$m\boldsymbol{g}$};
+  \draw[->] (1.2,0) arc[start angle=0,end angle=8,radius=1.2];
+  \node at (1.38,0.28) {$\theta$};
+  \draw[<->] (-0.4,0) -- (-0.4,3.4) node[midway,left] {$L$};
+\end{tikzpicture}
+\figcaption{题图\quad 长竿偏离竖直方向的简化模型}
+\end{center}
+
+易错点：不要误认为"竿越长越重、越容易倒"；决定倾倒快慢的不是重力大小本身，而是重力矩与转动惯量之比 $M/J$。
+
+\xitic{课4-S4}（课件 4-2 课堂单选题；补充例题第 6 题同题）一轻绳绕在有水平轴的定滑轮上，滑轮质量为 $m$，绳下端挂一物体，物体在重力 $P$ 的作用下向下运动，并带动滑轮以角加速度 $\alpha_1$ 无滑转动。若将物体去掉而以与 $P$ 相等的力直接向下拉绳子，滑轮的角加速度 $\alpha_2$（\quad）$\alpha_1$。（A）大于；（B）小于；（C）等于；（D）无法判断。
+
+\sol 挂物体时，设绳中张力为 $F_{\mathrm T}$，物体质量为 $m_0$（$P=m_0g$）。对物体：$P-F_{\mathrm T}=m_0a$；对滑轮：$F_{\mathrm T}R=J\alpha_1$；绳不打滑：$a=R\alpha_1$。由 $P-F_{\mathrm T}=m_0R\alpha_1>0$ 得 $F_{\mathrm T}<P$（具体地 $F_{\mathrm T}=\dfrac{PJ}{J+m_0R^2}$），故
+\[
+\alpha_1=\frac{F_{\mathrm T}R}{J}<\frac{PR}{J}.
+\]
+改用与 $P$ 相等的力直接向下拉绳时，绳对滑轮的力矩为 $PR$，滑轮只受此力矩（轴的支持力、重力均通过轴），故
+\[
+\alpha_2=\frac{PR}{J}>\alpha_1.
+\]
+答：选（A）大于。
+
+理由要点：挂物体时物体本身有向下的加速度，绳中张力 $F_{\mathrm T}$ 必须小于重力 $P$，滑轮得到的力矩 $F_{\mathrm T}R$ 小于直接拉绳时的 $PR$，所以 $\alpha_2>\alpha_1$。只要物体质量 $m_0\neq0$，就有 $F_{\mathrm T}<P$；$m_0$ 越大，两者差距越明显。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[pattern=north east lines] (-3.2,2.35) rectangle (2.9,2.55);
+  \draw[thick] (-3.2,2.35) -- (2.9,2.35);
+  \draw[thick,fill=gray!55] (-2.35,2.35) rectangle (-2.05,1.35);
+  \draw[thick,fill=gray!20] (-2.2,1.15) circle (0.75);
+  \fill (-2.2,1.15) circle (1.2pt);
+  \node at (-2.48,1.48) {$R$};
+  \node[blue!70!black] at (-1.22,1.55) {$\alpha_1$};
+  \draw[thick] (-1.45,1.15) -- (-1.45,-0.3);
+  \fill[blue!50] (-1.75,-0.8) rectangle (-1.15,-0.3);
+  \draw[thick] (-1.75,-0.8) rectangle (-1.15,-0.3);
+  \draw[thick,fill=gray!55] (1.35,2.35) rectangle (1.65,1.35);
+  \draw[thick,fill=gray!20] (1.5,1.15) circle (0.75);
+  \fill (1.5,1.15) circle (1.2pt);
+  \node at (1.22,1.48) {$R$};
+  \node[blue!70!black] at (2.52,1.55) {$\alpha_2$};
+  \draw[thick] (2.25,1.15) -- (2.25,0.1);
+  \draw[->,thick,blue!70!black] (2.25,0.1) -- (2.25,-0.8) node[right] {$\boldsymbol{P}$};
+\end{tikzpicture}
+\figcaption{题图\quad 挂物体与直接施力两种情形}
+\end{center}
+
+易错点：不要误认为"重力 $P$ 全部用来拉滑轮"；挂物体时物体的一部分重力用于使自身加速，绳张力小于 $P$。若误把绳张力写成 $P$，就会得出 $\alpha_1=\alpha_2$ 的错误结论（选项 C）。
+
+\subsection*{作业题}
+
+\xiti{4-12}\hwtag 用落体观察法测定飞轮的转动惯量，是将半径为 $R$ 的飞轮支承在 $O$ 点上，然后在绕过飞轮的绳子的一端挂一质量为 $m$ 的重物，令重物以初速度为零开始下落，并带动飞轮转动，如图所示。记下重物下落的距离和时间，就可算出飞轮的转动惯量。试写出它的计算式。（假设轴承间无摩擦。）
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \fill[gray!25] (-0.2,3.0) rectangle (3.6,3.15);
+  \draw[thick] (-0.2,3.0) -- (3.6,3.0);
+  \draw[thick] (1.7,3.0) -- (1.7,2.3);
+  \draw[thick,fill=gray!20] (1.7,1.6) circle (0.7);
+  \fill (1.7,1.6) circle (1.5pt);
+  \node at (1.45,1.75) {$O$};
+  \draw[->] (1.7,1.6) -- (2.2,2.0) node[midway,above left] {$R$};
+  \draw[thick] (2.4,1.6) -- (2.4,0.6);
+  \draw[thick,fill=gray!25] (2.15,0.15) rectangle (2.65,0.6);
+  \node at (2.4,0.38) {B};
+\end{tikzpicture}
+\figcaption{题图 4-12}
+\end{center}
+
+\sol \analysis 重物下落时作匀加速直线运动，飞轮在绳的张力矩作用下作匀角加速转动。重物与飞轮通过不打滑的绳相联系：重物的加速度 $a$ 等于飞轮边缘的切向加速度，即 $a=R\alpha$。由测得的落体距离 $h$ 和时间 $t$ 可求得 $a$；再分别对重物用牛顿第二定律、对飞轮用转动定律，消去绳的张力即可求得飞轮的转动惯量 $J$。
+
+
+设重物下落的加速度为 $a$，绳中张力为 $F_{\mathrm T}$，飞轮的角加速度为 $\alpha$。
+
+（1）对重物应用牛顿第二定律（取竖直向下为正）：
+\begin{equation*}
+mg-F_{\mathrm T}=ma. \tag{1}
+\end{equation*}
+（2）对飞轮应用转动定律。飞轮受到的重力及轴的支持力均通过转轴 $O$，力矩为零，只有绳的张力对转轴产生力矩：
+\begin{equation*}
+F_{\mathrm T}R=J\alpha. \tag{2}
+\end{equation*}
+（3）绳与飞轮间无滑动，重物加速度与飞轮边缘切向加速度相等：
+\begin{equation*}
+a=R\alpha. \tag{3}
+\end{equation*}
+（4）重物由静止开始下落距离 $h$ 所需时间为 $t$，由匀加速直线运动的运动学公式
+\begin{equation*}
+h=\frac12at^2\quad\Longrightarrow\quad a=\frac{2h}{t^2}. \tag{4}
+\end{equation*}
+由式(1)得 $F_{\mathrm T}=m(g-a)$，代入式(2)、(3)得
+\[
+J=\frac{F_{\mathrm T}R}{\alpha}=\frac{F_{\mathrm T}R^2}{a}=\frac{m(g-a)R^2}{a}=mR^2\left(\frac ga-1\right).
+\]
+将式(4)代入，得飞轮转动惯量的计算式
+\[
+J=mR^2\left(\frac{gt^2}{2h}-1\right).
+\]
+
+关键结论：$J=mR^2\left(\dfrac{gt^2}{2h}-1\right)$。实验时测出 $h$、$t$，再结合已知的 $m$、$R$ 即可求出 $J$。
+
+易错点：（1）重物下落的加速度 $a<g$，不是自由落体加速度；（2）绳的张力 $F_{\mathrm T}<mg$，不能写成 $F_{\mathrm T}=mg$；（3）式(3)只在绳与飞轮间无相对滑动时成立；（4）若轴承有摩擦或绳有质量，该计算式需要修正；（5）$h$、$t$ 应取足够大以减小测量相对误差。
+
+\xiti{4-18}\hwtag （补充例题第 3 题、补充习题第 6 题、课件 4-2 课堂主观题同题，合并于此题详解）如图所示，一通风机的转动部分以初角速度 $\omega_0$ 绕其轴转动，空气的阻力矩与角速度成正比，比例系数 $c$ 为一常量。若转动部分对其轴的转动惯量为 $J$，问：（1）经过多少时间后其角速度减少为初角速度的一半？（2）在此时间内共转过多少圈？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,0) circle (1.4);
+  \foreach \a in {90,210,330} {
+    \draw[thick,fill=gray!20,rotate around={\a:(0,0)}] (-0.18,0.25) rectangle (0.18,1.35);
+  }
+  \fill[gray!25] (0,0) circle (0.25);
+  \draw[thick] (0,0) circle (0.25);
+  \draw[->,thick,blue!70!black] (0.9,0.95) arc[start angle=47,end angle=5,radius=1.35];
+  \node at (1.35,0.55) {$\omega_0$};
+\end{tikzpicture}
+\figcaption{题图 4-18}
+\end{center}
+
+\sol \analysis 空气阻力矩与角速度成正比且方向与转动方向相反，$M=-c\omega$。阻力矩随角速度减小而减小，是变力矩，角加速度不是常量，不能用匀变速转动公式。应以转动定律的微分形式 $J\dfrac{\mathrm{d}\omega}{\mathrm{d}t}=-c\omega$ 建立微分方程，分离变量积分求时间；再由 $\theta=\int\omega\,\mathrm{d}t$ 求总转角，最后除以 $2\pi$ 得到圈数。
+
+
+（1）由转动定律
+\begin{equation*}
+J\frac{\mathrm{d}\omega}{\mathrm{d}t}=-c\omega. \tag{1}
+\end{equation*}
+分离变量并积分（初始条件：$t=0$ 时 $\omega=\omega_0$）：
+\[
+\int_{\omega_0}^{\omega}\frac{\mathrm{d}\omega}{\omega}=-\frac{c}{J}\int_0^t\mathrm{d}t
+\quad\Longrightarrow\quad
+\ln\frac{\omega}{\omega_0}=-\frac{c}{J}t,
+\]
+故
+\begin{equation*}
+\omega=\omega_0\mathrm{e}^{-\frac{c}{J}t}. \tag{2}
+\end{equation*}
+当 $\omega=\dfrac{\omega_0}{2}$ 时，$\mathrm{e}^{-\frac{c}{J}t}=\dfrac12$，解得
+\[
+t=\frac{J}{c}\ln2.
+\]
+（2）在此时间内转过的角度为
+\begin{equation*}
+\theta=\int_0^t\omega\,\mathrm{d}t
+=\int_0^t\omega_0\mathrm{e}^{-\frac{c}{J}t}\,\mathrm{d}t
+=\frac{J\omega_0}{c}\left(1-\mathrm{e}^{-\frac{c}{J}t}\right). \tag{3}
+\end{equation*}
+因 $t=\dfrac{J}{c}\ln2$ 时 $\mathrm{e}^{-\frac{c}{J}t}=\dfrac12$，故
+\[
+\theta=\frac{J\omega_0}{c}\left(1-\frac12\right)=\frac{J\omega_0}{2c}.
+\]
+共转过的圈数为
+\[
+N=\frac{\theta}{2\pi}=\frac{J\omega_0}{4\pi c}.
+\]
+
+关键结论：（1）$t=\dfrac{J}{c}\ln2$；（2）$N=\dfrac{J\omega_0}{4\pi c}$。
+
+易错点：（1）阻力矩随角速度变化，角加速度并非常量，不能套用匀变速转动公式 $\omega=\omega_0+\alpha t$；（2）阻力矩的方向与角速度反向，方程中负号表示减速；（3）求圈数时总转角要除以 $2\pi$；（4）检验量纲：$c$ 的单位为 $\mathrm{N\cdot m\cdot s}$，故 $J/c$ 的单位为 $\mathrm{s}$，与时间吻合。
+
+% ======================== 知识点 6 ========================
+
+\section{知识点 6：质点的角动量\quad 角动量定理\quad 角动量守恒定律}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 质点的角动量：$\boldsymbol{L}=\boldsymbol{r}\times\boldsymbol{p}=\boldsymbol{r}\times m\boldsymbol{v}$（式 4-13）；大小 $L=rmv\sin\theta$（式 4-14），$\theta$ 为 $\boldsymbol{r}$ 与 $\boldsymbol{v}$ 的夹角；方向垂直于 $\boldsymbol{r}$、$\boldsymbol{v}$ 所构成的平面，由右手螺旋定则确定。
+  \item 角动量与参考点 $O$ 的选择有关，讲角动量时必须指明是对哪一点的角动量。
+  \item 质点作半径为 $r$ 的圆周运动且以圆心为参考点时，$\boldsymbol{r}\perp\boldsymbol{v}$，$L=rmv=mr^2\omega$（式 4-15）。
+  \item 质点的角动量定理：$\boldsymbol{M}=\dfrac{\mathrm{d}\boldsymbol{L}}{\mathrm{d}t}$（式 4-17），即作用于质点的合力对参考点 $O$ 的力矩等于质点对该点角动量的时间变化率。
+  \item 冲量矩（角冲量）：$\boldsymbol{M}\,\mathrm{d}t$；积分形式 $\displaystyle\int_{t_1}^{t_2}\boldsymbol{M}\,\mathrm{d}t=\boldsymbol{L}_2-\boldsymbol{L}_1$（式 4-18）。对同一参考点，合力矩的冲量矩等于质点角动量的增量。
+  \item 质点的角动量守恒定律：质点所受对参考点 $O$ 的合外力矩为零时，$\boldsymbol{L}=\boldsymbol{r}\times m\boldsymbol{v}=$ 常矢量（式 4-19）。
+  \item 角动量守恒的两种情况：（1）合力 $\boldsymbol{F}=\boldsymbol{0}$；（2）合力 $\boldsymbol{F}\neq\boldsymbol{0}$，但力的作用线始终通过参考点 $O$（有心力）。有心力对力心的力矩为零，故在有心力作用下质点对力心的角动量守恒（如行星绕太阳运动、圆周运动中的向心力）。
+  \item 角动量是矢量：守恒指大小和方向都不变；单位 $\mathrm{kg\cdot m^2\cdot s^{-1}}$，量纲 $\mathrm{ML^2T^{-1}}$。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{4.7}（教材 §4-3 例 1）如图 4-21 所示，一半径为 $R$ 的光滑圆环置于竖直平面内。一质量为 $m$ 的小球穿在圆环上，并可在圆环上滑动。小球开始时静止于圆环上的点 A（该点在通过环心 O 的水平线上），然后从点 A 开始下滑。设小球与圆环间的摩擦略去不计。求小球滑到点 B 时对环心 O 的角动量和角速度。
+
+\sol 如图 4-21(b) 所示，小球受圆环支持力 $\boldsymbol{F}_{\mathrm{N}}$ 和重力 $\boldsymbol{P}$ 的作用。支持力 $\boldsymbol{F}_{\mathrm{N}}$ 沿半径指向环心 $O$，为有心力，其对 $O$ 的力矩为零，故小球所受的力矩仅为重力矩。设 $\angle AOB=\theta$，重力矩大小为
+\[
+M=mgR\cos\theta,
+\]
+方向由右手螺旋定则确定为垂直纸面向里。小球由 A 向 B 滑动的过程中角动量的大小随时间改变，但其方向始终垂直纸面向里。由角动量定理 $\dfrac{\mathrm{d}L}{\mathrm{d}t}=M$，有
+\begin{equation*}
+\mathrm{d}L=mgR\cos\theta\,\mathrm{d}t. \tag{1}
+\end{equation*}
+考虑到 $\omega=\dfrac{\mathrm{d}\theta}{\mathrm{d}t}$ 及 $L=Rmv=mR^2\omega$，有
+\begin{equation*}
+\mathrm{d}t=\frac{mR^2}{L}\,\mathrm{d}\theta. \tag{2}
+\end{equation*}
+将式(2)代入式(1)，得
+\[
+L\,\mathrm{d}L=m^2gR^3\cos\theta\,\mathrm{d}\theta.
+\]
+初始条件：$t=0$ 时 $\theta_0=0$，$L_0=0$。积分
+\[
+\int_0^L L\,\mathrm{d}L=m^2gR^3\int_0^\theta\cos\theta\,\mathrm{d}\theta,
+\]
+得
+\[
+\frac12L^2=m^2gR^3\sin\theta
+\quad\Longrightarrow\quad
+L=mR^{3/2}\left(2g\sin\theta\right)^{1/2}.
+\]
+再由 $L=mR^2\omega$ 可得
+\[
+\omega=\frac{L}{mR^2}=\sqrt{\frac{2g\sin\theta}{R}}.
+\]
+（本题也可由机械能守恒先求速度 $v=\sqrt{2gR\sin\theta}$，再由 $L=mRv$、$\omega=v/R$ 得到同样结果。）
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.82]
+  \draw[thick] (0,0) circle (1.5);
+  \fill (0,0) circle (1.5pt) node[left] {$O$};
+  \draw[dashed] (0,0) -- (1.5,0) node[right] {$A$};
+  \coordinate (B) at ({1.5*cos(-50)},{1.5*sin(-50)});
+  \fill (B) circle (1.8pt) node[right] {$B$};
+  \draw[dashed] (0,0) -- (B);
+  \draw (0.7,0) arc[start angle=0,end angle=-50,radius=0.7];
+  \node at (0.9,-0.3) {$\theta$};
+  \node at (0.4,-0.95) {$R$};
+  \node at (0,-2.0) {(a)};
+\end{tikzpicture}
+\hspace{1.0em}
+\begin{tikzpicture}[>=Stealth,scale=0.82]
+  \draw[thick] (0,0) circle (1.5);
+  \fill (0,0) circle (1.5pt) node[left] {$O$};
+  \draw[dashed] (0,0) -- (1.5,0) node[right] {$A$};
+  \coordinate (B) at ({1.5*cos(-50)},{1.5*sin(-50)});
+  \draw[dashed] (0,0) -- (B);
+  \fill (B) circle (2pt) node[above right] {$B$};
+  \draw[->,thick,blue!70!black] (B) -- ($(B)!0.45!(0,0)$) node[midway,below right] {$\boldsymbol{F}_{\mathrm N}$};
+  \draw[->,thick,blue!70!black] (B) -- ++(0,-0.85) node[below] {$\boldsymbol{P}$};
+  \draw[->,thick,blue!70!black] (B) -- ++(-140:0.75) node[below left] {$\boldsymbol{v}$};
+  \draw[->,thick,blue!70!black] (1.75,0.5) arc[start angle=65,end angle=15,radius=0.75];
+  \node at (2.15,-0.1) {$\omega$};
+  \node at (0,-2.0) {(b)};
+\end{tikzpicture}
+\figcaption{图 4-21\quad 小球在竖直圆环上的滑动}
+\end{center}
+
+\section{知识点 7：刚体定轴转动的角动量\quad 角动量定理}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 刚体对定轴 $Oz$ 的角动量：$L=J\omega$（式 4-20），$J$ 为刚体对同一转轴的转动惯量。
+  \item 刚体定轴转动的角动量定理：$M=\dfrac{\mathrm{d}L}{\mathrm{d}t}=\dfrac{\mathrm{d}(J\omega)}{\mathrm{d}t}$（式 4-21）。作用于刚体的合外力矩等于刚体绕该轴的角动量随时间的变化率。
+  \item 积分形式：$\displaystyle\int_{t_1}^{t_2}M\,\mathrm{d}t=L_2-L_1=J\omega_2-J\omega_1$（式 4-22a），式中 $\int M\,\mathrm{d}t$ 为力矩对给定轴的冲量矩（角冲量）。
+  \item 若转动过程中转动惯量由 $J_1$ 变为 $J_2$（如质点相对转轴的位置变化），则 $\displaystyle\int_{t_1}^{t_2}M\,\mathrm{d}t=J_2\omega_2-J_1\omega_1$（式 4-22b）。
+  \item 式(4-21)比 $M=J\alpha$ 更普遍：即使 $J$ 随时间变化仍然成立。对定轴转动，$M$、$L$、$\omega$ 沿转轴方向，可用代数值表示（规定正方向）。
+  \item 应用要点：求变力矩的冲量矩、求角速度随时间的变化、处理 $J$ 变化的问题时用角动量定理。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{4.8}（教材 §4-3 例 3）如图 4-26 所示，一根质量很小的长度为 $l$ 的均匀细杆，可绕通过其中心点 O 且与纸平面垂直的轴在竖直平面内转动。当细杆静止于水平位置时，一只小虫以较大速率 $v_0$ 从高处竖直落在距点 O 为 $l/4$ 处，并背离点 O 向细杆的端点 A 爬行。设小虫的质量与细杆的质量均为 $m$。问：欲使细杆以恒定的角速度转动，小虫应以多大速率向细杆端点爬行？
+
+\sol 小虫落在细杆上可视作完全非弹性碰撞，碰撞时间极短，重力的冲量矩可略去不计。细杆带着小虫一起以角速度 $\omega$ 转动，碰撞前后小虫与细杆系统对轴 $O$ 的角动量守恒：
+\[
+mv_0\frac l4=\left[\frac{1}{12}ml^2+m\left(\frac l4\right)^2\right]\omega
+=\frac{7}{48}ml^2\omega.
+\]
+解得细杆的角速度
+\begin{equation*}
+\omega=\frac{12v_0}{7l}. \tag{1}
+\end{equation*}
+小虫落在杆上后，细杆对轴 $O$ 的重力矩始终为零。当小虫爬到距点 O 为 $r$ 的点 P 时，作用在细杆与小虫系统上的外力矩仅为小虫所受的重力矩（设杆与水平线夹角为 $\theta$）：
+\begin{equation*}
+M=mgr\cos\theta. \tag{2}
+\end{equation*}
+因要求角速度恒定，由角动量定理
+\begin{equation*}
+M=\frac{\mathrm{d}L}{\mathrm{d}t}=\frac{\mathrm{d}(J\omega)}{\mathrm{d}t}=\omega\frac{\mathrm{d}J}{\mathrm{d}t}. \tag{3}
+\end{equation*}
+此时系统绕轴的转动惯量为
+\[
+J=\frac{1}{12}ml^2+mr^2
+\quad\Longrightarrow\quad
+\frac{\mathrm{d}J}{\mathrm{d}t}=2mr\frac{\mathrm{d}r}{\mathrm{d}t}.
+\]
+代入式(3)并与式(2)联立，得
+\[
+mgr\cos\theta=2mr\omega\frac{\mathrm{d}r}{\mathrm{d}t}
+\quad\Longrightarrow\quad
+\frac{\mathrm{d}r}{\mathrm{d}t}=\frac{g\cos\theta}{2\omega}.
+\]
+考虑到 $\theta=\omega t$ 及式(1)，小虫的爬行速率为
+\[
+\frac{\mathrm{d}r}{\mathrm{d}t}=\frac{g}{2\omega}\cos(\omega t)=\frac{7lg}{24v_0}\cos\left(\frac{12v_0}{7l}t\right).
+\]
+可见小虫必须按余弦规律不断调整爬行速率，才能保持细杆以恒定角速度转动。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (-2.4,0) -- (2.4,0);
+  \fill (0,0) circle (1.5pt) node[below] {$O$};
+  \node[right] at (2.4,0) {$A$};
+  \draw[<->] (0,0.3) -- (1.2,0.3) node[midway,above] {$l/4$};
+  \fill (1.2,0) circle (1.8pt);
+  \fill[gray!35] (1.2,1.35) circle (0.12);
+  \node at (1.05,1.62) {$m$};
+  \draw[->,thick,blue!70!black] (1.2,1.1) -- (1.2,0.45) node[midway,right] {$\boldsymbol{v}_0$};
+  \draw[dashed,thick,rotate around={-28:(0,0)}] (-2.2,0) -- (2.2,0);
+  \coordinate (P) at ({1.35*cos(-28)},{1.35*sin(-28)});
+  \fill (P) circle (1.8pt) node[below right] {P};
+  \draw[->,thick,blue!70!black] (0,0) -- (P) node[midway,below left] {$r$};
+  \draw (0.55,0) arc[start angle=0,end angle=-28,radius=0.55];
+  \node at (0.68,-0.2) {$\theta$};
+  \node[right] at (1.9,-1.05) {$A$};
+  \draw[->,thick,blue!70!black] (2.0,-0.75) arc[start angle=60,end angle=10,radius=0.55];
+  \node at (2.35,-0.45) {$\omega$};
+\end{tikzpicture}
+\figcaption{图 4-26\quad 小虫在转动的细杆上爬行}
+\end{center}
+
+\section{知识点 8：刚体定轴转动的角动量守恒定律}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 角动量守恒定律：当作用在绕定轴转动的物体上的合外力矩为零（或不受外力矩作用）时，物体的角动量保持不变，即 $J\omega=$ 常量（式 4-23）。
+  \item 若转动惯量 $J$ 不变，则 $\omega$ 不变；若 $J$ 可变（如人走动、质点沿杆滑动、物体变形），则 $J$ 增大时 $\omega$ 减小，$J$ 减小时 $\omega$ 增大。
+  \item 常见应用：花样滑冰运动员、芭蕾舞演员收臂时转速增大；跳水运动员空中团身加快旋转；人坐在转凳上举哑铃、放臂时转速改变；直升机尾桨等。
+  \item 守恒条件：对选定转轴的合外力矩为零。注意合外力不一定为零（转轴处有冲力），也不要求机械能守恒。
+  \item 完全非弹性碰撞类问题（子弹射入转动的杆/盘、演员落在转台上、飞轮啮合、人跳上转台）：碰撞时间极短，非冲击外力矩可忽略，系统对转轴的角动量守恒；碰撞过程中动能一般不守恒。
+  \item 求解步骤：选定系统 → 明确转轴 → 判断在过程（或某一方向）上合外力矩是否为零 → 列初、末态角动量守恒方程 → 与能量关系联立求解。
+  \item 角动量守恒的空间各向同性来源：孤立系统内两粒子间的作用力沿连线（通过质心），角动量守恒（图 4-25）。
+  \item 易错点：系统角动量守恒时动量不一定守恒；对不同转轴角动量守恒分别成立与否须分别判断；碰撞瞬间只能用角动量守恒，不能误用机械能守恒。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{4.9}（教材 §4-3 例 4）如图 4-27 所示，一杂技演员 M 由距水平跷板高为 $h$ 处自由下落到跷板的一端 A，并把跷板另一端的演员 N 弹了起来。设跷板是匀质的，长度为 $l$，质量为 $m'$，支撑点在板的中部点 C，跷板可绕点 C 在竖直平面内转动，演员 M、N 的质量都是 $m$。假定演员 M 落在跷板上，与跷板的碰撞是完全非弹性碰撞。问演员 N 可弹起多高？
+
+\sol 把演员视为质点。演员 M 自由下落距离 $h$，与板 A 处刚碰撞时的速率为
+\[
+v_{\mathrm{M}}=(2gh)^{1/2}.
+\]
+此时演员 N 的速率 $v_{\mathrm{N}}=0$。碰撞后的瞬时，演员 M、N 具有相同的线速率 $u$，且 $u=\dfrac l2\omega$，$\omega$ 为演员和跷板绕点 C 的角速度。
+
+把演员 M、N 和跷板作为一个系统，以通过点 C 且垂直纸平面的轴为转轴。由于 M、N 两演员的质量相等，碰撞时两演员重力对 C 的力矩大小相等、方向相反，合外力矩为零（碰撞极短，重力冲量矩可忽略），故系统对 C 轴的角动量守恒。M 碰撞前对 C 的角动量为 $mv_{\mathrm M}\dfrac l2$，碰撞后系统角动量为
+\[
+mv_{\mathrm M}\frac l2=J\omega+2mu\frac l2=J\omega+\frac12ml^2\omega,
+\]
+其中跷板的转动惯量 $J=\dfrac{1}{12}m'l^2$。于是
+\[
+\omega=\frac{mv_{\mathrm M}\frac l2}{\frac{1}{12}m'l^2+\frac12ml^2}
+=\frac{6m(2gh)^{1/2}}{(m'+6m)l}.
+\]
+演员 N 以速率 $u=\dfrac l2\omega$ 跳起，达到的高度为
+\[
+h'=\frac{u^2}{2g}=\frac{l^2\omega^2}{8g}
+=\frac{l^2}{8g}\cdot\frac{36m^2(2gh)}{(m'+6m)^2l^2}
+=\left(\frac{3m}{m'+6m}\right)^2h.
+\]
+即演员 N 可弹起的高度为 $\left(\dfrac{3m}{m'+6m}\right)^2h$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.82]
+  \draw[thick] (0,0) -- (5,0);
+  \draw[thick,fill=gray!40] (2.5,0) -- (2.35,-0.25) -- (2.65,-0.25) -- cycle;
+  \node[below] at (2.5,-0.25) {C};
+  \node[left] at (0,0.15) {N};
+  \node[left] at (0,-0.3) {B};
+  \node[right] at (5,0.15) {A};
+  \draw[<->] (2.5,-0.45) -- (5,-0.45) node[midway,below] {$l/2$};
+  \draw[<->] (0,-0.8) -- (5,-0.8) node[midway,below] {$l$};
+  \fill (4.6,1.65) circle (0.1);
+  \node at (4.6,1.92) {M};
+  \draw[->,thick,blue!70!black] (4.85,1.6) -- (4.85,1.05);
+  \draw[<->] (5.25,0) -- (5.25,1.65) node[midway,right] {$h$};
+  \draw[dashed] (4.6,0) -- (4.6,0.8);
+\end{tikzpicture}
+\figcaption{图 4-27\quad 演员落在跷板上}
+\end{center}
+
+\subsection*{课件习题}
+
+\xitic{课4-7}（课件补充习题第 7 题）一质量为 $m'$、半径为 $R$ 的均匀圆盘，通过其中心且与盘面垂直的水平轴以角速度 $\omega$ 转动。若在某时刻，一质量为 $m$ 的小碎块从盘边缘裂开，且恰好沿垂直方向上抛，问它可能达到的高度是多少？破裂后圆盘的角动量为多大？
+
+\sol \analysis 圆盘在竖直平面内绕水平轴转动。碎块"恰好沿垂直方向上抛"，说明它是在轮缘上切线方向竖直的位置（轮缘最左或最右点，与轴同高）裂开的，碎块离开时的速率等于该处轮缘的线速度 $v=R\omega$，随后作竖直上抛运动。裂开瞬间碎块与圆盘间的相互作用为内力，对轴的力矩为零，系统对轴的角动量守恒。
+
+（1）碎块离开时的速度大小为 $v=R\omega$，方向竖直向上。由竖直上抛运动，
+\begin{equation*}
+h=\frac{v^2}{2g}=\frac{R^2\omega^2}{2g}. \tag{1}
+\end{equation*}
+（2）裂开前系统对轴的角动量
+\[
+L_0=J\omega=\frac12m'R^2\omega.
+\]
+碎块裂开后沿竖直方向运动，其速度方向垂直于它到轴的矢径（长度为 $R$），对轴的角动量
+\[
+L_{\text{碎}}=mRv=mR^2\omega.
+\]
+裂开过程系统对轴的外力矩为零（重力平行于轴，其冲量矩可忽略），角动量守恒：
+\[
+L_0=L_{\text{碎}}+L_{\text{盘}}',
+\]
+故破裂后圆盘的角动量
+\begin{equation*}
+L_{\text{盘}}'=L_0-L_{\text{碎}}=\left(\frac12m'-m\right)R^2\omega. \tag{2}
+\end{equation*}
+这要求 $m<\frac12m'$。此时剩余圆盘的转动惯量 $J'=\left(\frac12m'-m\right)R^2$，与 $L_{\text{盘}}'$ 相除得 $\omega'=L_{\text{盘}}'/J'=\omega$，即剩余圆盘的角速度不变。
+
+关键结论：（1）$h=\dfrac{R^2\omega^2}{2g}$；（2）$L_{\text{盘}}'=\left(\dfrac12m'-m\right)R^2\omega$，剩余圆盘角速度仍为 $\omega$。
+
+易错点：（1）碎块带走的角动量不是零，也不是 $mRv/2$，而是 $mRv=mR^2\omega$（它位于距轴 $R$ 的轮缘上）；（2）总角动量用 $J\omega=\frac12m'R^2\omega$，而不是 $m'R^2\omega$；（3）碎块作竖直上抛，其上升高度由 $v=R\omega$ 决定；（4）剩余圆盘的角动量是总角动量减去碎块带走的角动量，不能按剩余质量比例简单分配。
+
+\xitic{课4-8}（课件补充习题第 8 题）一质量为 $20.0\,\mathrm{kg}$ 的小孩，站在一半径为 $3.00\,\mathrm{m}$、转动惯量为 $450\,\mathrm{kg\cdot m^2}$ 的静止水平转台的边缘上，此转台可绕通过转台中心的竖直轴转动，转台与轴间的摩擦不计。如果此小孩相对转台以 $1.00\,\mathrm{m\cdot s^{-1}}$ 的速率沿转台边缘行走，问转台的角速率有多大？
+
+\sol \analysis 小孩与转台组成的系统对竖直转轴不受外力矩（重力、支持力平行于轴或通过轴，轴承摩擦不计），角动量守恒；初始系统静止，总角动量为零。小孩相对转台行走时，转台必反向转动。设转台角速度为 $\Omega$（取小孩行走方向为正），则转台边缘在该处的线速度为 $R\Omega$，小孩相对转台的速度为 $u$，小孩对地的切向速度为 $v=u+R\Omega$。
+
+小孩对轴的角动量 $L_{\text{人}}=mRv=mR(u+R\Omega)$；转台角动量 $L_{\text{台}}=J_{\text{台}}\Omega$。由角动量守恒
+\[
+mR(u+R\Omega)+J_{\text{台}}\Omega=0,
+\]
+\begin{equation*}
+\Omega=-\frac{mRu}{J_{\text{台}}+mR^2}. \tag{1}
+\end{equation*}
+代入数据：$m=20.0\,\mathrm{kg}$，$R=3.00\,\mathrm{m}$，$J_{\text{台}}=450\,\mathrm{kg\cdot m^2}$，$u=1.00\,\mathrm{m\cdot s^{-1}}$：
+\begin{equation*}
+\Omega=-\frac{20.0\times3.00\times1.00}{450+20.0\times(3.00)^2}\,\mathrm{rad\cdot s^{-1}}
+=-\frac{60.0}{630}\,\mathrm{rad\cdot s^{-1}}\approx-0.0952\,\mathrm{rad\cdot s^{-1}}. \tag{2}
+\end{equation*}
+负号表示转台转向与小孩行走方向相反，角速率大小为 $0.0952\,\mathrm{rad\cdot s^{-1}}$（约 $0.91\,\mathrm{r\cdot min^{-1}}$；转过 $2\pi$ 需约 $66\,\mathrm{s}$）。
+
+关键结论：转台与小孩行走方向反向转动，角速率 $|\Omega|\approx9.52\times10^{-2}\,\mathrm{rad\cdot s^{-1}}$。
+
+易错点：（1）分母 $J_{\text{台}}+mR^2$ 中的 $mR^2$ 是小孩对转轴的转动惯量，不能漏掉；（2）$u$ 是小孩"相对转台"的速率，不是对地速率；若误把 $u$ 当作对地速度，就漏掉了转台边缘速度 $R\Omega$ 这一项；（3）初始总角动量为零，末态人与台的角动量大小相等、方向相反；（4）$|\Omega|$ 是角速率，回答方向时须说明"与小孩行走方向相反"。
+
+\xitic{课4-S5}（课件 4-4 课堂单选题）圆盘绕通过盘心且垂直于盘面的水平轴转动，轴间摩擦不计。如图射来两个质量相同、速度大小相同、方向相反并在一条直线上的子弹，它们同时射入圆盘并且留在盘内，则子弹射入后，圆盘和子弹系统的角动量 $L$ 以及圆盘的角速度 $\omega$ 的变化情况为（\quad）
+（A）$L$ 增大，$\omega$ 增大；（B）$L$ 不变，$\omega$ 减小；（C）$L$ 不变，$\omega$ 不变；（D）$L$ 减小，$\omega$ 减小。
+
+\sol \analysis 两子弹在同一条直线上以大小相同的速度相向射来，该直线到转轴的距离均为 $d$。每颗子弹对轴 $O$ 的角动量大小均为 $mvd$，方向相反（一顺一逆），两弹的角动量之和为零。射入过程极短，重力和轴的反作用力对轴的冲量矩为零，系统对轴角动量守恒。
+
+设圆盘初始角速度为 $\omega_0$，转动惯量为 $J$。射入前系统对 $O$ 轴的总角动量
+\[
+L_0=J\omega_0+(-mvd)+(+mvd)=J\omega_0.
+\]
+两弹射入并留在盘内后，它们的位置关于 $O$ 轴对称（距轴同为 $d$），角动量仍相互抵消，故系统总角动量
+\[
+L=L_0=J\omega_0
+\]
+保持不变。但系统的转动惯量由 $J$ 增大为 $J'=J+2md^2$，由 $L=J'\omega$ 得
+\[
+\omega=\frac{J\omega_0}{J+2md^2}<\omega_0,
+\]
+圆盘角速度减小。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,0) circle (1.6);
+  \fill (0,0) circle (1.5pt) node[below left] {$O$};
+  \draw[thick,dashed] (-2.9,0.55) -- (2.9,0.55);
+  \fill[blue!55] (-2.85,0.47) rectangle (-2.5,0.63);
+  \draw[->,thick,blue!70!black] (-2.45,0.55) -- (-1.95,0.55);
+  \node[above] at (-2.68,0.65) {$m$};
+  \node[above] at (-2.2,0.65) {$\boldsymbol{v}$};
+  \fill[blue!55] (2.5,0.47) rectangle (2.85,0.63);
+  \draw[->,thick,blue!70!black] (2.45,0.55) -- (1.95,0.55);
+  \node[above] at (2.68,0.65) {$m$};
+  \node[above] at (2.2,0.65) {$\boldsymbol{v}$};
+  \draw[<->] (1.15,0) -- (1.15,0.55) node[midway,right] {$d$};
+  \draw[densely dashed] (0,0) -- (1.15,0);
+\end{tikzpicture}
+\figcaption{题图\quad 两子弹相向射入圆盘}
+\end{center}
+
+答：选（B）$L$ 不变，$\omega$ 减小。
+
+易错点：（1）两子弹的角动量大小相等、方向相反，合角动量为零，不能只加不减；（2）角动量守恒是因为外力对轴的冲量矩为零：轴的反作用力通过轴、重力沿竖直方向，均不产生冲量矩；（3）射入后系统转动惯量增大（子弹嵌入盘内距轴 $d$ 处），$L$ 不变而 $\omega$ 减小；此过程机械能不守恒。
+
+\section{知识点 9：力矩做功\quad 力矩的功率}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 力矩的元功：刚体在切向力 $\boldsymbol{F}_{\mathrm t}$ 作用下绕定轴转过角位移 $\mathrm{d}\theta$ 时，作用点的位移 $\mathrm{d}s=r\,\mathrm{d}\theta$，元功 $\mathrm{d}W=F_{\mathrm t}\,\mathrm{d}s=F_{\mathrm t}r\,\mathrm{d}\theta=M\,\mathrm{d}\theta$。
+  \item 恒力矩的功：$W=\displaystyle\int_0^\theta M\,\mathrm{d}\theta=M\theta$（式 4-24）。
+  \item 变力矩的功：$W=\displaystyle\int M\,\mathrm{d}\theta$（式 4-25）。式中 $M$ 为作用在刚体上的合外力矩，故 $W$ 为合外力矩对刚体做的功。
+  \item 力矩的功率：$P=\dfrac{\mathrm{d}W}{\mathrm{d}t}=M\dfrac{\mathrm{d}\theta}{\mathrm{d}t}=M\omega$（式 4-26）。功率一定时，转速越低，力矩越大；转速越高，力矩越小。
+  \item 力矩做功的正负：力矩方向与角位移方向相同时做正功，相反时做负功；功与力矩同量纲 $\mathrm{ML^2T^{-2}}$，单位为 $\mathrm{J}$。
+  \item 刚体内部各质元间没有相对位移，内力矩做功之和为零；故刚体转动动能的变化只由合外力矩的功决定。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{作业题}
+
+\xiti{4-32}\hwtag （补充例题第 7 题、补充习题第 10 题同题，合并于此题详解）如图所示，一质量为 $m$ 的小球由一绳索系着，以角速度 $\omega_0$ 在无摩擦的水平面上作半径为 $r_0$ 的圆周运动。如果在绳的另一端作用一竖直向下的拉力 $F$，使小球作半径为 $r_0/2$ 的圆周运动，试求：（1）小球新的角速度；（2）拉力所做的功。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (-1.8,-1.0) -- (2.0,-1.0) -- (1.4,1.3) -- (-2.2,1.3) -- cycle;
+  \draw[thick] (0,0) ellipse (1.15 and 0.55);
+  \fill (0,0) circle (1.5pt);
+  \fill (-0.85,-0.42) circle (2pt);
+  \node at (-1.1,-0.15) {$m$};
+  \draw[thick] (-0.85,-0.42) -- (0,0);
+  \draw[dashed] (0,0) -- (0,-1.20);
+  \draw[->,thick,blue!70!black] (0,-1.15) -- (0,-1.8) node[below] {$\boldsymbol{F}$};
+  \draw[->,thick,blue!70!black] (-1.15,0.28) arc[start angle=170,end angle=110,radius=1.3];
+  \node at (-1.5,0.65) {$\omega_0$};
+  \node at (-0.4,-0.15) {$r_0$};
+\end{tikzpicture}
+\figcaption{题图 4-32}
+\end{center}
+
+\sol \analysis （1）绳的拉力沿绳指向孔（有心力），对过孔的竖直轴的力矩为零，小球对该轴的角动量守恒。（2）由动能定理，拉力做的功等于小球动能的增量。
+
+
+（1）设小球新的角速度为 $\omega'$。小球对孔的角动量 $L=mr^2\omega$ 守恒：
+\[
+m\omega_0r_0^2=m\omega'\left(\frac{r_0}{2}\right)^2,
+\]
+解得
+\[
+\omega'=4\omega_0.
+\]
+（2）小球原速率 $v_0=\omega_0r_0$，新速率
+\[
+v'=\omega'\frac{r_0}{2}=4\omega_0\cdot\frac{r_0}{2}=2\omega_0r_0.
+\]
+由动能定理，拉力所做的功等于小球动能的增量：
+\[
+W=\Delta E_{\mathrm k}=\frac12mv'^2-\frac12mv_0^2
+=\frac12m\left(4\omega_0^2r_0^2-\omega_0^2r_0^2\right)
+=\frac32m\omega_0^2r_0^2.
+\]
+
+关键结论：（1）$\omega'=4\omega_0$；（2）$W=\dfrac32mr_0^2\omega_0^2$。
+
+易错点：（1）拉力为有心力，小球对孔的角动量守恒，动量不守恒；（2）半径减半时由角动量守恒得角速度变为原来的 $4$ 倍，线速度变为原来的 $2$ 倍；（3）拉力是变力，不能用 $W=F\cdot\Delta r$ 直接计算，应由动能定理求功；（4）拉力做正功，小球动能增加，同时绳端下移，拉力做功也等于 $\Delta E_{\mathrm k}$。
+
+% ======================== 知识点 10 ========================
+
+\section{知识点 10：转动动能\quad 刚体绕定轴转动的动能定理}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 转动动能：刚体绕定轴转动的动能等于各质元动能的总和，$E_{\mathrm k}=\displaystyle\sum_i\frac12\Delta m_iv_i^2=\frac12\left(\sum_i\Delta m_ir_i^2\right)\omega^2=\frac12J\omega^2$（式 4-27）。
+  \item 刚体绕定轴转动的动能定理：合外力矩对绕定轴转动的刚体所做的功等于刚体转动动能的增量，$W=\dfrac12J\omega_2^2-\dfrac12J\omega_1^2$（式 4-28）。
+  \item 刚体内任意两质元间没有相对位移，内力矩不做功，故转动动能的增量只等于合外力矩的功。
+  \item 含刚体系统的机械能守恒：只有保守力（重力、弹簧弹性力等）做功时，$\dfrac12J\omega^2+mgh_C=$ 常量（或 $E_{\mathrm k}+E_{\mathrm p}=$ 常量）；重力势能用质心高度计算 $E_{\mathrm p}=mgh_C$。
+  \item 解题方法：对含碰撞（子弹射入、演员落在板上等）又伴随摆动/上升的问题，碰撞瞬间用角动量守恒求碰后角速度；碰撞后用机械能守恒（或动能定理）求上升高度、偏转角或末角速度。
+  \item 易错点：完全非弹性碰撞过程中机械能不守恒，不能用机械能守恒求碰后速度；确定转动惯量时必须针对给定转轴；摆动过程中重力势能变化用质心高度变化计算（均匀细棒质心在棒的中点）。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{4.10}（教材 §4-4 例；课件 4-4 例同题）如图 4-29 所示，一长为 $l$、质量为 $m'$ 的杆可绕支点 O 自由转动。一质量为 $m$、速率为 $v$ 的子弹射入杆内距支点为 $a$ 处，使杆的偏转角为 $30^\circ$。问子弹的初速率为多少？
+
+\sol 把子弹和杆看作一个系统，系统所受的外力有重力和轴对细杆的约束力。在子弹射入杆的极短时间里，重力和约束力均通过轴 $O$，对轴 $O$ 的力矩均为零，系统的角动量守恒。子弹射入后与杆以角速度 $\omega$ 一起转动，杆对轴 $O$ 的转动惯量为 $J=\dfrac13m'l^2$，子弹对轴 $O$ 的转动惯量为 $ma^2$，故有
+\begin{equation*}
+mva=\left(\frac13m'l^2+ma^2\right)\omega. \tag{1}
+\end{equation*}
+子弹射入杆后，细杆在摆动过程中只有重力做功，以子弹、细杆和地球为一系统，机械能守恒：
+\begin{equation*}
+\frac12\left(\frac13m'l^2+ma^2\right)\omega^2
+=mg a\left(1-\cos30^\circ\right)+m'g\frac l2\left(1-\cos30^\circ\right). \tag{2}
+\end{equation*}
+由式(2)得
+\[
+\omega^2=\frac{2g\left(1-\cos30^\circ\right)\left(ma+\frac12m'l\right)}{\frac13m'l^2+ma^2}
+=\frac{g(2-\sqrt3)\left(m'l+2ma\right)}{2\left(\frac13m'l^2+ma^2\right)}.
+\]
+由式(1)得 $v=\dfrac{\left(\frac13m'l^2+ma^2\right)\omega}{ma}$，代入 $\omega$ 得
+\[
+v=\frac{1}{ma}\sqrt{\frac{g}{6}\left(2-\sqrt3\right)\left(m'l+2ma\right)\left(m'l^2+3ma^2\right)}.
+\]
+其中用到 $1-\cos30^\circ=\dfrac{2-\sqrt3}{2}$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \fill[gray!25] (-0.5,2.85) rectangle (1.5,3.0);
+  \draw[thick] (-0.5,2.85) -- (1.5,2.85);
+  \draw[thick] (0.5,2.85) -- (0.35,2.65) -- (0.65,2.65) -- cycle;
+  \draw[thick,fill=gray!25] (0.4,0) rectangle (0.6,2.65);
+  \node[left] at (0.35,2.5) {$O$};
+  \node[left] at (0.35,1.5) {$m'$};
+  \draw[<->,thick] (0.9,0) -- (0.9,0.9) node[midway,right] {$a$};
+  \draw[<->,thick] (1.35,0) -- (1.35,2.65) node[midway,right] {$l$};
+  \fill[gray!35] (-1.0,0.45) rectangle (-0.55,0.72);
+  \node[below] at (-0.78,0.42) {$m$};
+  \draw[->,thick,blue!70!black] (-1.75,0.58) -- (-1.1,0.58) node[midway,above] {$\boldsymbol{v}$};
+\end{tikzpicture}
+\figcaption{图 4-29\quad 子弹射入转动的细杆}
+\end{center}
+
+\subsection*{课件例题}
+
+\exac{4.5}（补充例题第 8 题）如图，一长为 $L$、质量为 $m$ 的细棒可绕其一端 $O$ 自由转动，开始时棒处于水平位置，求棒转到与水平线成 $\theta$ 角时的角速度、角加速度。
+
+\sol \analysis 棒由水平位置下摆，重力对 $O$ 的力矩随 $\theta$ 变化，用转动定律求角加速度 $\alpha$；变力矩的功可用积分求出，再由刚体定轴转动的动能定理 $W=\Delta E_{\mathrm k}$ 求角速度。
+
+棒转到与水平线成 $\theta$ 角时，质心在 $O$ 下方 $\frac L2\sin\theta$ 处，重力对 $O$ 的力矩
+\[
+M=\frac{L}{2}mg\cos\theta,
+\]
+棒绕端点 $O$ 的转动惯量 $J=\frac13mL^2$。由转动定律 $M=J\alpha$ 得
+\begin{equation*}
+\alpha=\frac{M}{J}=\frac{\frac L2mg\cos\theta}{\frac13mL^2}=\frac{3g}{2L}\cos\theta. \tag{1}
+\end{equation*}
+由动能定理，重力矩做的功等于棒转动动能的增量。重力矩元功 $\mathrm{d}W=M\,\mathrm{d}\theta'=\frac L2mg\cos\theta'\,\mathrm{d}\theta'$，故
+\[
+W=\int_0^\theta\frac L2mg\cos\theta'\,\mathrm{d}\theta'=\frac L2mg\sin\theta=\frac12J\omega^2.
+\]
+解得
+\begin{equation*}
+\omega=\sqrt{\frac{2W}{J}}=\sqrt{\frac{mgL\sin\theta}{\frac13mL^2}}=\sqrt{\frac{3g}{L}\sin\theta}. \tag{2}
+\end{equation*}
+（也可由 $\alpha=\omega\dfrac{\mathrm{d}\omega}{\mathrm{d}\theta}$ 两边积分 $\int_0^\theta\frac{3g}{2L}\cos\theta'\,\mathrm{d}\theta'=\int_0^\omega\omega\,\mathrm{d}\omega$ 得到同一结果。）
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \fill[pattern=north east lines] (-0.72,-0.75) rectangle (-0.5,0.75);
+  \draw[thick] (-0.5,-0.75) -- (-0.5,0.75);
+  \fill (-0.45,0) circle (2pt);
+  \node[above left] at (-0.42,0.08) {$O$};
+  \draw[very thick,gray!55!black] (-0.45,0) -- (4.35,0);
+  \draw[very thick,gray!55!black] (-0.45,0) -- (-24:4.8);
+  \draw (-0.45+1.5,0) arc[start angle=0,end angle=-24,radius=1.5];
+  \node at (1.35,-0.33) {$\theta$};
+  \coordinate (C) at ($(-0.45,0)+(-24:2.4)$);
+  \draw[->,thick,blue!70!black] (C) -- ++(0,-0.95) node[below] {$m\boldsymbol{g}$};
+  \draw[<->] (-0.45,0.6) -- (4.35,0.6) node[midway,above] {$L$};
+\end{tikzpicture}
+\figcaption{题图\quad 细棒由水平位置下摆}
+\end{center}
+
+关键结论：转角 $\theta$ 时 $\alpha=\dfrac{3g}{2L}\cos\theta$，$\omega=\sqrt{\dfrac{3g}{L}\sin\theta}$。$\theta=0$（水平位置）时 $\alpha=\frac{3g}{2L}$、$\omega=0$；$\theta=\pi/2$（竖直位置）时 $\alpha=0$、$\omega=\sqrt{3g/L}$，此时重力矩为零、角加速度为零而角速度最大。
+
+易错点：（1）$\theta$ 从水平线量起时重力臂为 $\frac L2\cos\theta$，与教材例 4.6（$\theta$ 从竖直线量起，力臂为 $\frac L2\sin\theta$）不同，切勿混用；（2）变力矩做功必须用 $W=\int M\,\mathrm{d}\theta$，不能写 $W=M\theta$；（3）动能定理中的 $W$ 是重力矩做的功，其值等于重力势能的减少量 $mg\frac L2\sin\theta$。
+
+\subsection*{课件习题}
+
+\xitic{课4-9}（课件补充习题第 9 题）一质量为 $1.12\,\mathrm{kg}$、长为 $1.0\,\mathrm{m}$ 的均匀细棒，支点在棒的上端点，开始时棒自由悬挂。当以 $100\,\mathrm{N}$ 的力打击它的下端点、打击时间为 $0.02\,\mathrm{s}$ 时，（1）若打击前棒是静止的，求打击时其角动量的变化；（2）棒的最大偏转角。
+
+\sol \analysis 打击时间极短，重力矩的冲量矩可忽略，棒获得的角动量等于力对支点的冲量矩 $\int M\,\mathrm{d}t$；打击力作用在下端点、力臂为 $L$，冲量矩为 $FL\Delta t$。打击后棒获得初角速度，随后在重力作用下摆动；摆动过程只有重力做功，机械能守恒，用质心升高 $h_C=\frac L2(1-\cos\theta_{\max})$ 求最大偏转角。
+
+棒对过端点 $O$ 且垂直于棒所在竖直面的轴的转动惯量
+\[
+J=\frac13mL^2=\frac13\times1.12\times(1.0)^2\,\mathrm{kg\cdot m^2}=0.373\,\mathrm{kg\cdot m^2}.
+\]
+（1）打击时棒所受的冲量矩（角冲量）
+\begin{equation*}
+\Delta L=\int_0^{\Delta t}M\,\mathrm{d}t=FL\Delta t=100\times1.0\times0.02\,\mathrm{kg\cdot m^2\cdot s^{-1}}=2.0\,\mathrm{kg\cdot m^2\cdot s^{-1}}. \tag{1}
+\end{equation*}
+因打击前棒静止（$L_0=0$），打击后棒的角动量即为 $L=\Delta L=2.0\,\mathrm{kg\cdot m^2\cdot s^{-1}}$，角动量变化量的大小为 $2.0\,\mathrm{kg\cdot m^2\cdot s^{-1}}$。棒的初角速度
+\begin{equation*}
+\omega_0=\frac{L}{J}=\frac{2.0}{0.373}\,\mathrm{rad\cdot s^{-1}}\approx5.36\,\mathrm{rad\cdot s^{-1}}. \tag{2}
+\end{equation*}
+（2）棒摆动到最大偏转角 $\theta_{\max}$ 时角速度为零。以支点 $O$ 所在水平面为重力势能零点，由机械能守恒
+\begin{equation*}
+\frac12J\omega_0^2=mg\frac L2\left(1-\cos\theta_{\max}\right). \tag{3}
+\end{equation*}
+代入数据：$\frac12J\omega_0^2=\frac12\times0.373\times(5.36)^2\,\mathrm{J}\approx5.36\,\mathrm{J}$；$mg\frac L2=1.12\times9.8\times0.5\,\mathrm{J}\approx5.49\,\mathrm{J}$。于是
+\[
+1-\cos\theta_{\max}=\frac{5.36}{5.49}\approx0.976,\qquad \cos\theta_{\max}\approx0.0239,
+\]
+\begin{equation*}
+\theta_{\max}\approx88.6^\circ. \tag{4}
+\end{equation*}
+即棒几乎摆到竖直位置（偏转角约 $88.6^\circ$）。
+
+关键结论：（1）$\Delta L=FL\Delta t=2.0\,\mathrm{kg\cdot m^2\cdot s^{-1}}$；（2）$\theta_{\max}\approx88.6^\circ$。
+
+易错点：（1）力的作用点在棒的下端点，力臂为 $L$ 而不是 $L/2$；（2）冲量矩是 $FL\Delta t$，不是 $F\Delta t$（后者是冲量，单位为 $\mathrm{N\cdot s}$）；（3）打击后棒的角动量用 $L=J\omega_0$ 与转动惯量联系，$J=\frac13mL^2$；（4）摆动过程机械能守恒，动能全部转化为质心升高 $\frac L2(1-\cos\theta_{\max})$ 的重力势能，质心不在端点而在中点；（5）若打击时间内的重力冲量矩不可忽略，则不能直接用 $FL\Delta t$，需用角动量定理的完整形式 $\int M\,\mathrm{d}t=\Delta L$。
+
+\xitic{课4-11}（课件补充习题第 11 题）如图，一空心圆环可绕竖直轴 $OO'$ 自由转动，转动惯量为 $J_0$，环的半径为 $R$，初始角速度为 $\omega_0$。今有一质量为 $m$ 的小球静止在环内 $A$ 点，由于微小扰动使小球向下滑动。问小球到达 $B$、$C$ 点时，环的角速度与小球相对于环的速度各为多少？（假设环内壁光滑）
+
+\sol \analysis 环与小球组成的系统对竖直轴 $OO'$ 不受外力矩：重力平行于轴，环内壁对小球的法向力位于过轴的竖直平面内、对轴无力矩，环的重力和轴的支持力也都通过或平行于轴。故系统对 $OO'$ 轴的角动量守恒。下滑过程只有重力做功，环内壁支持力不做功（小球相对环的速度沿环的切线，与支持力垂直），系统机械能守恒。图中 $A$ 在环的最高点，$B$ 与轴同高（在环的最右端），$C$ 在环的最低点（位于轴上）。取 $C$ 点所在高度为重力势能零点，则 $E_{\mathrm p,A}=2mgR$、$E_{\mathrm p,B}=mgR$、$E_{\mathrm p,C}=0$。
+
+\textbf{到达 $B$ 点时.} 小球到竖直轴的距离为 $R$，与初始时相同；由角动量守恒
+\[
+J_0\omega_0=(J_0+mR^2)\omega_B
+\quad\Longrightarrow\quad
+\omega_B=\frac{J_0}{J_0+mR^2}\omega_0.
+\]
+小球在 $B$ 点相对于环的速度沿环的切线（竖直向下），大小为 $u_B$；环在 $B$ 处的线速度为 $R\omega_B$（水平方向，垂直于环面），两者相互垂直，小球对地速度大小 $v_B=\sqrt{u_B^2+R^2\omega_B^2}$。机械能守恒：
+\[
+\frac12J_0\omega_0^2+2mgR=\frac12J_0\omega_B^2+\frac12m\left(u_B^2+R^2\omega_B^2\right)+mgR.
+\]
+代入 $\omega_B$ 整理得
+\begin{equation*}
+u_B=\sqrt{2gR+\frac{J_0R^2\omega_0^2}{J_0+mR^2}}. \tag{1}
+\end{equation*}
+\textbf{到达 $C$ 点时.} 小球位于轴上，到轴距离为零，其对轴的角动量为零；由角动量守恒
+\[
+J_0\omega_0=J_0\omega_C\quad\Longrightarrow\quad \omega_C=\omega_0.
+\]
+小球在 $C$ 点的速度沿竖直方向，其相对环的速度即对地速度 $u_C$（$C$ 点在轴上，环转动不产生线速度）。由机械能守恒
+\[
+\frac12J_0\omega_0^2+2mgR=\frac12J_0\omega_C^2+\frac12mu_C^2,
+\]
+因 $\omega_C=\omega_0$，环的转动动能不变，故
+\begin{equation*}
+u_C=\sqrt{4gR}=2\sqrt{gR}. \tag{2}
+\end{equation*}
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,-2.9) -- (0,2.9);
+  \node[above] at (0,2.9) {$O$};
+  \node[below] at (0,-2.9) {$O'$};
+  \fill[blue!25,even odd rule] (0,0) circle (1.78) (0,0) circle (1.58);
+  \draw[thick,blue!65!black] (0,0) circle (1.78);
+  \draw[thick,blue!65!black] (0,0) circle (1.58);
+  \fill[red!65!black] (0,1.68) circle (0.14);
+  \node at (-0.5,1.3) {$A$};
+  \draw[thick,dashed] (1.68,0) circle (0.14);
+  \node at (1.3,0.28) {$B$};
+  \draw[thick,dashed] (0,-1.68) circle (0.14);
+  \node at (-0.5,-1.3) {$C$};
+  \draw[->] (0,0) -- (-45:1.58) node[midway,below right] {$R$};
+  \draw[->,thick,magenta!70!black] (-0.55,2.35) arc[start angle=180,end angle=0,x radius=0.55,y radius=0.16];
+  \node at (0.82,2.42) {$\omega_0$};
+\end{tikzpicture}
+\figcaption{题图\quad 绕竖直轴转动的空心圆环与下滑小球}
+\end{center}
+
+关键结论：到达 $B$ 点时 $\omega_B=\dfrac{J_0}{J_0+mR^2}\omega_0$，$u_B=\sqrt{2gR+\dfrac{J_0R^2\omega_0^2}{J_0+mR^2}}$；到达 $C$ 点时 $\omega_C=\omega_0$，$u_C=2\sqrt{gR}$。
+
+易错点：（1）$B$ 点小球到轴的距离为 $R$，不能因"它在环侧面"就认为角动量为零；$C$ 点小球在轴上，角动量为零，环的角速度恢复为 $\omega_0$；（2）$B$ 点小球相对环的速度与环的线速度 $R\omega_B$ 相互垂直，对地速率应为 $\sqrt{u_B^2+R^2\omega_B^2}$；（3）$B$ 点系统对轴的转动惯量是 $J_0+mR^2$；（4）下滑中只有重力做功，系统机械能守恒，小球的动能包含相对环运动与随环转动两部分。
+
+\subsection*{作业题}
+
+\xiti{4-27}\hwtag 一位滑冰者伸开双臂以 $1.0\,\mathrm{r\cdot s^{-1}}$ 绕身体中心轴转动，此时她的转动惯量为 $1.44\,\mathrm{kg\cdot m^2}$。为了增加转速，她收起了双臂，转动惯量变为 $0.48\,\mathrm{kg\cdot m^2}$。求：（1）她收起双臂后的转速；（2）她收起双臂前后绕身体中心轴转动的转动动能。
+
+\sol \analysis 滑冰者绕身体中心竖直轴转动，冰面的摩擦及空气阻力可略去，收臂过程是系统内力作用，对中心轴的外力矩为零，故角动量守恒。手臂收拢时转动惯量减小，角速度增大。题目给出的是转速 $n$（$\mathrm{r\cdot s^{-1}}$），应先换算成角速度 $\omega=2\pi n$ 再使用角动量守恒；动能用 $E_{\mathrm k}=\frac12J\omega^2$ 分别计算。
+
+
+（1）由题意，初始转速 $n_1=1.0\,\mathrm{r\cdot s^{-1}}$，初始角速度为
+\[
+\omega_1=2\pi n_1=2\pi\,\mathrm{rad\cdot s^{-1}},
+\]
+初始转动惯量 $J_1=1.44\,\mathrm{kg\cdot m^2}$，收臂后 $J_2=0.48\,\mathrm{kg\cdot m^2}$。
+
+由角动量守恒定律
+\[
+J_1\omega_1=J_2\omega_2
+\quad\Longrightarrow\quad
+\omega_2=\frac{J_1}{J_2}\omega_1=\frac{1.44}{0.48}\times2\pi\,\mathrm{rad\cdot s^{-1}}=6\pi\,\mathrm{rad\cdot s^{-1}}.
+\]
+收起双臂后的转速为
+\[
+n_2=\frac{\omega_2}{2\pi}=3.0\,\mathrm{r\cdot s^{-1}}.
+\]
+（2）收起双臂前、后的转动动能分别为
+\[
+E_{\mathrm{k1}}=\frac12J_1\omega_1^2=\frac12\times1.44\times(2\pi)^2\,\mathrm{J}\approx28.4\,\mathrm{J},
+\]
+\[
+E_{\mathrm{k2}}=\frac12J_2\omega_2^2=\frac12\times0.48\times(6\pi)^2\,\mathrm{J}\approx85.2\,\mathrm{J}.
+\]
+
+关键结论：收起双臂后转速变为 $3.0\,\mathrm{r\cdot s^{-1}}$（为原来的 $3$ 倍）；转动动能由 $28.4\,\mathrm{J}$ 增大到 $85.2\,\mathrm{J}$。
+
+易错点：（1）转速 $n$ 与角速度 $\omega$ 相差因子 $2\pi$，不能把 $1.0\,\mathrm{r\cdot s^{-1}}$ 直接代入 $J\omega$ 公式；（2）收臂过程中角动量守恒而动能不守恒，动能增加来自人体肌肉做的功；（3）由 $J_1\omega_1=J_2\omega_2$ 知转动惯量减为 $\frac13$ 时角速度增为 $3$ 倍，而不是 $\sqrt{3}$ 倍。
+
+\section{知识点 11：质点运动与刚体定轴转动对照}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 刚体定轴转动的规律与质点直线运动的规律在形式上完全对应：只要把质点运动中的 $v$、$a$、$m$、$\boldsymbol{F}$、$p$ 分别换成 $\omega$、$\alpha$、$J$、$M$、$L$，即可得到刚体定轴转动的相应公式。
+  \item 解题时可用类比法记忆：转动定律 $M=J\alpha$ 对应牛顿第二定律 $F=ma$；角动量定理 $\int M\,\mathrm{d}t=J\omega_2-J\omega_1$ 对应动量定理；转动动能定理 $W=\frac12J\omega_2^2-\frac12J\omega_1^2$ 对应质点动能定理。
+  \item 注意：类比的适用条件是刚体绕定轴的转动；力矩的功 $W=\int M\,\mathrm{d}\theta$ 中 $\mathrm{d}\theta$ 为角位移，不能写成 $M\Delta x$ 之类的形式。
+  \item 转动惯量 $J$ 在转动中的地位相当于质量 $m$，但二者不同：$m$ 是物体平动惯性大小的量度，与转轴无关；$J$ 与转轴位置及质量分布有关。
+\end{itemize}
+\end{keypoints}
+
+\begin{center}
+\small
+\begin{tabular}{ll}
+\toprule
+质点运动 & 刚体定轴转动 \\
+\midrule
+速度 $\boldsymbol{v}=\dfrac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}t}$ & 角速度 $\omega=\dfrac{\mathrm{d}\theta}{\mathrm{d}t}$ \\[4pt]
+加速度 $a=\dfrac{\mathrm{d}\boldsymbol{v}}{\mathrm{d}t}$ & 角加速度 $\alpha=\dfrac{\mathrm{d}\omega}{\mathrm{d}t}$ \\[4pt]
+力 $\boldsymbol{F}$ & 力矩 $M$ \\
+质量 $m$ & 转动惯量 $J=\displaystyle\int r^2\,\mathrm{d}m$ \\
+动量 $\boldsymbol{p}=m\boldsymbol{v}$ & 角动量 $L=J\omega$ \\
+牛顿第二定律 $\boldsymbol{F}=m\boldsymbol{a}$，$\boldsymbol{F}=\dfrac{\mathrm{d}\boldsymbol{p}}{\mathrm{d}t}$ & 转动定律 $M=J\alpha$，$M=\dfrac{\mathrm{d}L}{\mathrm{d}t}$ \\[4pt]
+动量定理 $\displaystyle\int F\,\mathrm{d}t=mv_2-mv_1$ & 角动量定理 $\displaystyle\int M\,\mathrm{d}t=J\omega_2-J\omega_1$ \\[4pt]
+动量守恒定律 $F=0$，$m\boldsymbol{v}=$ 常矢量 & 角动量守恒定律 $M=0$，$J\omega=$ 常量 \\
+动能 $\dfrac12mv^2$ & 转动动能 $\dfrac12J\omega^2$ \\[4pt]
+力做的功 $W=\displaystyle\int\boldsymbol{F}\cdot\mathrm{d}\boldsymbol{r}$ & 力矩做的功 $W=\displaystyle\int M\,\mathrm{d}\theta$ \\[4pt]
+动能定理 $W=\dfrac12mv_2^2-\dfrac12mv_1^2$ & 转动动能定理 $W=\dfrac12J\omega_2^2-\dfrac12J\omega_1^2$ \\[4pt]
+\bottomrule
+\end{tabular}
+
+\figcaption{表 4-3\quad 质点运动与刚体定轴转动对照表}
+\end{center}
+
+
+
+

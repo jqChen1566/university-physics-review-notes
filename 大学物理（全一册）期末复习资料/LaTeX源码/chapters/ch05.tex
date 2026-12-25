@@ -1,0 +1,2221 @@
+\chapter{静电场}
+
+\section{知识点 1：电荷的量子化\quad 电荷守恒定律\quad 库仑定律}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 电荷的量子化：任何带电体的电荷量都只能是元电荷 $e=1.60\times10^{-19}\,\mathrm{C}$ 的整数倍，即 $q=\pm ne$（$n=1,2,3,\cdots$）。元电荷是电荷的最小单元。
+  \item 电荷守恒定律：孤立系统中电荷的代数和保持不变；电荷只能从一个物体转移到另一个物体，或从物体的一部分转移到另一部分，不能创生也不能消灭。
+  \item 点电荷模型：当带电体的线度 $d$ 远小于它到其他带电体的距离 $r$（$d\ll r$）时，带电体可抽象为点电荷，其形状、大小对所求问题的影响可以忽略。
+  \item 库仑定律：真空中两个静止点电荷之间的相互作用力大小为
+  \[
+    F=\frac{1}{4\pi\varepsilon_0}\frac{|q_1q_2|}{r^2},
+  \]
+  方向沿两电荷连线，同号电荷相斥、异号电荷相吸。矢量式为
+  \[
+    \boldsymbol{F}=\frac{1}{4\pi\varepsilon_0}\frac{q_1q_2}{r^2}\boldsymbol{e}_r,
+  \]
+  其中 $\boldsymbol{e}_r$ 是由施力电荷 $q_1$ 指向受力电荷 $q_2$ 的单位矢量。
+  \item 真空电容率 $\varepsilon_0=8.85\times10^{-12}\,\mathrm{C^2\cdot N^{-1}\cdot m^{-2}}=8.85\times10^{-12}\,\mathrm{F\cdot m^{-1}}$，$\dfrac{1}{4\pi\varepsilon_0}\approx 9.0\times10^{9}\,\mathrm{N\cdot m^2\cdot C^{-2}}$。
+  \item 库仑力满足牛顿第三定律；多个点电荷同时作用时，力满足矢量叠加原理，即 $\boldsymbol{F}=\sum_i\boldsymbol{F}_i$。
+  \item 适用条件：静止点电荷、真空中、低速运动（$v\ll c$）；若存在其他介质或导体，须另行考虑其影响。
+  \item 物体带电的微观本质是电子的得失或转移；宏观带电体的电荷是大量元电荷的集体表现，但电荷量子化在微观领域普遍成立。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件例题}
+
+\exac{5.1}（课件 第一讲 例）求氢原子中电子与质子之间的静电力与万有引力之比。已知 $m_e=9.11\times10^{-31}\,\mathrm{kg}$，$m_p=1.67\times10^{-27}\,\mathrm{kg}$，电子电荷量的大小 $e=1.60\times10^{-19}\,\mathrm{C}$，引力常量 $G=6.67\times10^{-11}\,\mathrm{N\cdot m^2\cdot kg^{-2}}$。
+
+\sol 电子与质子带电荷量的大小均为 $e$，相距 $r$ 时两者之间的库仑力与万有引力分别为
+\[
+  F_e=\frac{1}{4\pi\varepsilon_0}\frac{e^2}{r^2},
+  \qquad
+  F_G=G\frac{m_e m_p}{r^2}.
+\]
+两力之比与距离 $r$ 无关：
+\[
+  \frac{F_e}{F_G}
+  =\frac{e^2}{4\pi\varepsilon_0 G m_e m_p}
+  =\frac{9.0\times10^{9}\times(1.60\times10^{-19})^2}
+  {6.67\times10^{-11}\times9.11\times10^{-31}\times1.67\times10^{-27}}
+  \approx2.3\times10^{39}.
+\]
+可见微观粒子间的库仑力远大于万有引力，讨论原子、分子等微观问题时万有引力可以忽略不计。
+
+\section{知识点 2：静电场\quad 电场强度\quad 点电荷的电场强度\quad 电场强度叠加原理}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 电场是电荷周围激发的一种特殊物质，电荷之间的相互作用是通过电场对电荷的作用来实现的。相对于观察者静止的电荷所激发的电场称为静电场。
+  \item 试验电荷 $q_0$ 必须满足：（1）是点电荷；（2）电荷量足够小，放入电场后对原有电场几乎没有影响。为方便起见常取 $q_0>0$。
+  \item 电场强度：$\boldsymbol{E}=\dfrac{\boldsymbol{F}}{q_0}$。大小等于单位正试验电荷所受电场力；方向与正试验电荷受力方向相同；是空间位置的矢量函数。单位 $\mathrm{N\cdot C^{-1}}$，也可写作 $\mathrm{V\cdot m^{-1}}$。
+  \item 已知电场强度求电场力：$\boldsymbol{F}=q\boldsymbol{E}$。$q>0$ 时 $\boldsymbol{F}$ 与 $\boldsymbol{E}$ 同向，$q<0$ 时反向。
+  \item 点电荷 $Q$ 的电场强度：
+  \[
+    \boldsymbol{E}=\frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}\boldsymbol{e}_r,
+  \]
+  其中 $\boldsymbol{e}_r$ 为由点电荷指向场点的单位矢量。$Q>0$ 时 $\boldsymbol{E}$ 沿 $\boldsymbol{e}_r$，$Q<0$ 时与 $\boldsymbol{e}_r$ 反向。
+  \item 电场强度叠加原理：点电荷系在空间某点激发的电场强度等于各点电荷单独存在时在该点激发的电场强度的矢量和：
+  \[
+    \boldsymbol{E}=\sum_{i=1}^{n}\boldsymbol{E}_i
+    =\frac{1}{4\pi\varepsilon_0}\sum_{i=1}^{n}\frac{Q_i}{r_i^2}\boldsymbol{e}_i.
+  \]
+  \item 连续分布电荷的场强：取电荷元 $\mathrm{d}q$（$\mathrm{d}q=\lambda\mathrm{d}l=\sigma\mathrm{d}S=\rho\mathrm{d}V$），
+  \[
+    \mathrm{d}\boldsymbol{E}=\frac{1}{4\pi\varepsilon_0}\frac{\mathrm{d}q}{r^2}\boldsymbol{e}_r,
+    \qquad
+    \boldsymbol{E}=\int\frac{1}{4\pi\varepsilon_0}\frac{\mathrm{d}q}{r^2}\boldsymbol{e}_r.
+  \]
+  \item 解题步骤：建立坐标系 → 取电荷元并写出 $\mathrm{d}\boldsymbol{E}$ → 利用对称性判断哪些分量相互抵消 → 对保留的分量统一变量积分。注意 $\boldsymbol{e}_r$ 由电荷元指向场点。
+  \item 点电荷的电场具有球对称性：与点电荷等距的各点场强大小相等、方向沿径矢；均匀带电球面/球体的场强将在高斯定理中求解。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{5.1}（教材 \S5-2 例 1；课件 5-3 例 1）如图 5-10 所示，正电荷 $q$ 均匀地分布在半径为 $R$ 的圆环上。计算通过环心点 $O$、并垂直圆环平面的轴线上任一点 $P$ 处的电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,0) ellipse (0.55 and 1.5);
+  \fill (0,0) circle (1.2pt);
+  \node[below left] at (0,0) {$O$};
+  \draw[dashed] (0,0) -- (0.55,0) node[midway,above]{$R$};
+  \draw[-{Stealth}] (0,0) -- (4.2,0) node[right]{$x$};
+  \fill (3.5,0) circle (1.2pt);
+  \node[below] at (3.5,0) {$P$};
+  \node[below] at (1.75,0) {$x$};
+  \coordinate (dl) at (0.05,1.5);
+  \fill (dl) circle (1.2pt);
+  \node[above] at (dl) {$\mathrm{d}l$};
+  \draw[dashed] (dl) -- (3.5,0) node[midway,above right=1pt]{$r$};
+  \draw[-{Stealth},thick] (3.5,0) -- ++(-55:0.95) node[below right]{$\mathrm{d}\boldsymbol{E}$};
+  \draw[-{Stealth}] (3.5,0) -- ++(0:0.75) node[below]{$\mathrm{d}E_x$};
+  \draw[-{Stealth}] (3.5,0) -- ++(-90:0.62) node[below]{$\mathrm{d}E_\perp$};
+  \draw (3.5,0) ++(180:0.55) arc (180:125:0.55);
+  \node at (2.72,0.3) {$\theta$};
+\end{tikzpicture}
+\figcaption{图 5-10\quad 均匀带电圆环轴线上点 $P$ 的电场强度}
+\end{center}
+
+\sol 设坐标原点与环心 $O$ 重合，$x$ 轴沿圆环轴线，点 $P$ 到环心 $O$ 的距离为 $x$。圆环电荷均匀分布，电荷线密度为
+\[
+  \lambda=\frac{q}{2\pi R}.
+\]
+在环上取线元 $\mathrm{d}l$，其电荷元 $\mathrm{d}q=\lambda\mathrm{d}l$。该电荷元在点 $P$ 处激发的电场强度大小为
+\[
+  \mathrm{d}E=\frac{1}{4\pi\varepsilon_0}\frac{\lambda\mathrm{d}l}{r^2},
+\]
+其中 $r=\sqrt{x^2+R^2}$ 为电荷元到点 $P$ 的距离，方向沿电荷元指向 $P$。
+
+由圆环电荷分布的轴对称性，各电荷元在点 $P$ 激发的 $\mathrm{d}\boldsymbol{E}$ 在垂直于 $x$ 轴方向上的分量 $\mathrm{d}E_\perp$ 两两抵消，即
+\[
+  \int\mathrm{d}E_\perp=0;
+\]
+各电荷元在 $x$ 轴方向上的分量 $\mathrm{d}E_x$ 方向相同，且
+\[
+  \mathrm{d}E_x=\mathrm{d}E\cos\theta,
+  \qquad
+  \cos\theta=\frac{x}{r}=\frac{x}{\sqrt{x^2+R^2}}.
+\]
+故点 $P$ 的电场强度大小为
+\[
+  E=\int_l\mathrm{d}E_x
+  =\int_l\mathrm{d}E\cos\theta
+  =\frac{\lambda x}{4\pi\varepsilon_0 r^3}\int_0^{2\pi R}\mathrm{d}l
+  =\frac{\lambda x}{4\pi\varepsilon_0 r^3}\,2\pi R.
+\]
+代入 $\lambda=\dfrac{q}{2\pi R}$、$r=\sqrt{x^2+R^2}$，得
+\[
+  E=\frac{1}{4\pi\varepsilon_0}\frac{qx}{(x^2+R^2)^{3/2}}.
+\]
+方向沿 $x$ 轴（$q>0$ 时由环心指向 $P$）。写成矢量式：
+\[
+  \boldsymbol{E}=\frac{1}{4\pi\varepsilon_0}\frac{qx}{(x^2+R^2)^{3/2}}\boldsymbol{i}.
+\]
+
+讨论：
+（1）当 $x\gg R$ 时，$(x^2+R^2)^{3/2}\approx x^3$，有
+\[
+  E\approx\frac{1}{4\pi\varepsilon_0}\frac{q}{x^2},
+\]
+即在远离圆环处，带电圆环可视为位于环心的点电荷。
+（2）当 $x=0$ 时，$E=0$，即环心处电场强度为零。
+（3）令 $\dfrac{\mathrm{d}E}{\mathrm{d}x}=0$：
+\[
+  \frac{\mathrm{d}}{\mathrm{d}x}\left[\frac{x}{(x^2+R^2)^{3/2}}\right]
+  =\frac{(x^2+R^2)^{3/2}-3x^2(x^2+R^2)^{1/2}}{(x^2+R^2)^3}
+  =\frac{R^2-2x^2}{(x^2+R^2)^{5/2}}=0,
+\]
+得
+\[
+  x=\pm\frac{\sqrt2}{2}R.
+\]
+即圆环轴线上电场强度最大的位置位于环心两侧 $x=\pm\dfrac{\sqrt2}{2}R$ 处，最大值为
+\[
+  E_{\max}=\frac{1}{4\pi\varepsilon_0}\frac{q\cdot(\sqrt2/2)R}
+  {\left(\tfrac32R^2\right)^{3/2}}
+  =\frac{1}{4\pi\varepsilon_0}\frac{2q}{3\sqrt3\,R^2}.
+\]
+
+\exa{5.2}（教材 \S5-2 例 2；课件 5-3 例 2）如图 5-12 所示，一半径为 $R$、电荷均匀分布的薄圆盘，电荷面密度为 $\sigma$。求通过盘心且垂直盘面的轴线上任意一点处的电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,0) ellipse (0.45 and 1.5);
+  \draw[dashed] (0,0) -- (0,1.5) node[midway,left]{$R$};
+  \draw[dashed] (0,0) -- (0,1.0) node[midway,right]{$r$};
+  \draw[dashed] (0,0.45) ellipse (0.26 and 0.45);
+  \draw[-{Stealth}] (0,0) -- (4.0,0) node[right]{$x$};
+  \fill (3.2,0) circle (1.2pt);
+  \node[below] at (3.2,0) {$P$};
+  \node[below] at (1.6,0) {$x$};
+  \draw[dashed] (0,1.0) -- (3.2,0) node[midway,above]{$\sqrt{x^2+r^2}$};
+\end{tikzpicture}
+\figcaption{图 5-12\quad 均匀带电圆盘轴线上点 $P$ 的电场强度}
+\end{center}
+
+\sol 取如图所示坐标系，圆盘位于 $yz$ 平面内，盘心为坐标原点 $O$，$x$ 轴为圆盘轴线，点 $P$ 到盘心的距离为 $x$。圆盘总电荷为 $q=\sigma\pi R^2$。
+
+把圆盘分成许多同心细圆环带。取半径为 $r$、宽度为 $\mathrm{d}r$ 的圆环带，其面积为 $\mathrm{d}S=2\pi r\,\mathrm{d}r$，所带电荷为
+\[
+  \mathrm{d}q=\sigma\,2\pi r\,\mathrm{d}r.
+\]
+由例 5.1 的结果，该圆环带在轴线上点 $P$ 处激发的电场强度沿 $x$ 轴，大小为
+\[
+  \mathrm{d}E_x=\frac{1}{4\pi\varepsilon_0}\frac{x\,\mathrm{d}q}{(x^2+r^2)^{3/2}}
+  =\frac{\sigma x}{2\varepsilon_0}\frac{r\,\mathrm{d}r}{(x^2+r^2)^{3/2}}.
+\]
+圆盘上所有圆环带在点 $P$ 激发的电场都沿 $x$ 轴同一方向，故总电场强度为
+\[
+  E=\int_0^R\mathrm{d}E_x
+  =\frac{\sigma x}{2\varepsilon_0}\int_0^R\frac{r\,\mathrm{d}r}{(x^2+r^2)^{3/2}}.
+\]
+由于
+\[
+  \int_0^R\frac{r\,\mathrm{d}r}{(x^2+r^2)^{3/2}}
+  =\left[-\frac{1}{\sqrt{x^2+r^2}}\right]_0^R
+  =\frac{1}{\sqrt{x^2}}-\frac{1}{\sqrt{x^2+R^2}},
+\]
+当 $x>0$ 时 $\sqrt{x^2}=x$，得
+\[
+  E=\frac{\sigma x}{2\varepsilon_0}
+  \left(\frac{1}{x}-\frac{1}{\sqrt{x^2+R^2}}\right)
+  =\frac{\sigma}{2\varepsilon_0}
+  \left(1-\frac{x}{\sqrt{x^2+R^2}}\right)\qquad(x>0).
+\]
+方向沿 $x$ 轴，即由盘心指向 $P$（$\sigma>0$ 时）。对 $x<0$ 的点，由对称性 $\boldsymbol{E}(-x)=-\boldsymbol{E}(x)$，电场方向背离圆盘。
+
+讨论：
+（1）当 $x\ll R$ 时，带电圆盘可视为“无限大”均匀带电平面，此时
+\[
+  \frac{x}{\sqrt{x^2+R^2}}\to 0,
+  \qquad
+  E\to\frac{\sigma}{2\varepsilon_0}\quad(x>0),
+\]
+而 $x<0$ 一侧 $E=-\dfrac{\sigma}{2\varepsilon_0}$。这表明很大的均匀带电平面附近的电场强度大小是常量，方向垂直于平面，为均匀电场。
+（2）若有两个相互平行、相距很近的平面，电荷面密度分别为 $+\sigma$ 和 $-\sigma$，由叠加原理可得两平面之间 $E=\dfrac{\sigma}{\varepsilon_0}$（方向由正电平面指向负电平面），两平面外侧 $E=0$。这是获得匀强电场的常用方法。
+（3）当 $x\gg R$ 时，利用 $\sqrt{x^2+R^2}\approx x+\dfrac{R^2}{2x}$，有
+\[
+  E\approx\frac{\sigma}{2\varepsilon_0}\frac{R^2}{2x^2}
+  =\frac{1}{4\pi\varepsilon_0}\frac{\sigma\pi R^2}{x^2}
+  =\frac{1}{4\pi\varepsilon_0}\frac{q}{x^2},
+\]
+与点电荷的电场一致。
+
+\subsection*{课件例题}
+
+\exac{5.2}（课件 第一讲 例 2）求长为 $L$、带电荷量为 $Q$ 的均匀带电直线外某点 $P$ 的电场强度。设 $P$ 点到带电直线的垂直距离为 $a$，$P$ 点与带电直线两端连线的夹角（从 $x$ 轴正向量起）分别为 $\theta_1$ 和 $\theta_2$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-3.0,0)--(2.6,0);
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (0,1.8);
+  \fill (O) circle (1.1pt); \node[below] at (O) {$O$};
+  \fill (P) circle (1.1pt); \node[above] at (P) {$P$};
+  \draw[dashed] (O)--(P) node[midway,right]{$a$};
+  \coordinate (A) at (-2.2,0); \coordinate (B) at (1.6,0);
+  \fill (A) circle (1pt); \node[below] at (A) {$A$};
+  \fill (B) circle (1pt); \node[below] at (B) {$B$};
+  \draw[dashed] (A)--(P);
+  \draw[dashed] (B)--(P);
+  \draw (A) ++(0.05,0) arc (0:39:0.55);
+  \node at (-1.48,0.32) {$\theta_1$};
+  \draw (B) ++(0.05,0) arc (0:132:0.42);
+  \node at (1.16,0.58) {$\theta_2$};
+  \draw[<->] (-2.2,-0.55)--(1.6,-0.55) node[midway,below]{$L$};
+\end{tikzpicture}
+\figcaption{图 5-C1\quad 有限长均匀带电直线外点 $P$ 的电场}
+\end{center}
+
+\sol 设带电直线的电荷线密度为 $\lambda=Q/L$。取垂足 $O$ 为坐标原点，带电直线沿 $x$ 轴，$P$ 点位于 $y$ 轴上，坐标为 $(0,a)$。在直线上取坐标 $x$ 处的电荷元 $\mathrm{d}q=\lambda\,\mathrm{d}x$，它到 $P$ 点的距离为
+\[
+  r=\sqrt{x^2+a^2}.
+\]
+该电荷元在 $P$ 点激发的电场强度大小为
+\[
+  \mathrm{d}E=\frac{1}{4\pi\varepsilon_0}\frac{\lambda\,\mathrm{d}x}{r^2}.
+\]
+以从电荷元指向 $P$ 点的矢径与 $x$ 轴正向的夹角为 $\theta$，则
+\[
+  x=-a\cot\theta,\qquad
+  \mathrm{d}x=a\csc^2\theta\,\mathrm{d}\theta,\qquad
+  r=a\csc\theta,
+\]
+直线上两端点 $A$、$B$ 分别对应 $\theta_1$、$\theta_2$（$\theta_1<\theta_2$，垂足处 $\theta=\pi/2$）。代入 $\mathrm{d}E$ 得
+\[
+  \mathrm{d}E=\frac{\lambda a\csc^2\theta\,\mathrm{d}\theta}{4\pi\varepsilon_0 a^2\csc^2\theta}
+  =\frac{\lambda\,\mathrm{d}\theta}{4\pi\varepsilon_0 a}.
+\]
+沿 $x$、$y$ 方向的分量为
+\[
+  \mathrm{d}E_x=\mathrm{d}E\cos\theta,\qquad
+  \mathrm{d}E_y=\mathrm{d}E\sin\theta.
+\]
+分别积分：
+\[
+  E_x=\int_{\theta_1}^{\theta_2}\frac{\lambda\cos\theta\,\mathrm{d}\theta}{4\pi\varepsilon_0 a}
+  =\frac{\lambda}{4\pi\varepsilon_0 a}(\sin\theta_2-\sin\theta_1),
+\]
+\[
+  E_y=\int_{\theta_1}^{\theta_2}\frac{\lambda\sin\theta\,\mathrm{d}\theta}{4\pi\varepsilon_0 a}
+  =\frac{\lambda}{4\pi\varepsilon_0 a}(\cos\theta_1-\cos\theta_2).
+\]
+电场强度的大小为
+\[
+  E=\sqrt{E_x^2+E_y^2}.
+\]
+讨论：当带电直线为无限长，即 $L\to\infty$ 时，$\theta_1=0$、$\theta_2=\pi$，于是
+\[
+  E_x=0,\qquad
+  E_y=\frac{\lambda}{2\pi\varepsilon_0 a},
+\]
+即无限长均匀带电直线周围的电场强度为
+\[
+  \boldsymbol{E}=\frac{\lambda}{2\pi\varepsilon_0 a}\boldsymbol{e}_r,
+\]
+方向垂直于带电直线沿径向向外（$\lambda>0$）。
+
+\exac{5.3}（补充例题 1）一长为 $L$、电荷量为 $q$ 的均匀带电细棒，求在其延长线上、距其一端为 $d$ 的 $P$ 处的电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[very thick] (0,0)--(3.0,0);
+  \draw[->] (0,0)--(5.2,0) node[right]{$x$};
+  \fill (0,0) circle (1pt); \node[below] at (0,0) {$O$};
+  \fill (3.0,0) circle (1pt); \node[below] at (3.0,0) {$L$};
+  \fill (4.4,0) circle (1.1pt); \node[below] at (4.4,0) {$P$};
+  \draw[very thick,fill=white] (1.1,0) rectangle (1.3,0.12);
+  \draw[->] (1.2,-0.35)--(1.2,-0.05);
+  \node[below] at (1.2,-0.38) {$\mathrm{d}x$};
+  \draw[<->] (3.0,0.6)--(4.4,0.6) node[midway,above]{$d$};
+  \node[above] at (1.2,0.55) {$q,\ L$};
+\end{tikzpicture}
+\figcaption{图 5-C2\quad 均匀带电细棒延长线上的电场}
+\end{center}
+
+\sol 取细棒左端为坐标原点 $O$，棒沿 $x$ 轴放置，长度为 $L$，$P$ 点坐标为 $x_P=L+d$。细棒的电荷线密度为
+\[
+  \lambda=\frac{q}{L}.
+\]
+在坐标 $x$ 处取电荷元 $\mathrm{d}q=\lambda\,\mathrm{d}x$，它到 $P$ 点的距离为 $L+d-x$，在 $P$ 点激发的场强大小为
+\[
+  \mathrm{d}E=\frac{1}{4\pi\varepsilon_0}\frac{\lambda\,\mathrm{d}x}{(L+d-x)^2},
+\]
+方向沿 $x$ 轴正向（$q>0$）。各电荷元在 $P$ 点产生的场强方向相同，故
+\[
+  E=\int_0^L\frac{q}{4\pi\varepsilon_0 L}\frac{\mathrm{d}x}{(L+d-x)^2}
+  =\frac{q}{4\pi\varepsilon_0 L}\left[\frac{1}{L+d-x}\right]_0^L
+  =\frac{q}{4\pi\varepsilon_0 L}\left(\frac1d-\frac{1}{L+d}\right),
+\]
+化简得
+\[
+  E=\frac{q}{4\pi\varepsilon_0 d(L+d)},
+\]
+方向沿棒的长度方向由棒指向 $P$ 点（$q>0$）。
+
+\exac{5.4}（补充例题 2）正电荷 $q$ 均匀分布在弯成半径为 $R$ 的半圆细棒上，求圆心 $O$ 点处的电场强度的大小和方向。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \draw[->] (-2.0,0)--(0.5,0) node[right]{$x$};
+  \draw[->] (0,-1.7)--(0,1.7) node[above]{$y$};
+  \draw[thick] (90:1.4) arc (90:270:1.4);
+  \fill (0,0) circle (1.1pt); \node[below right] at (0,0) {$O$};
+  \draw[->] (0,0)--(215:1.4) node[midway,below right]{$R$};
+  \foreach \a in {110,135,160,180,205,225,245}{
+    \node at (\a:1.65) {\small $+$};
+  }
+  \coordinate (Q) at (140:1.4);
+  \draw[dashed] (0,0)--(Q);
+  \draw (0,0.5) arc (90:140:0.5);
+  \node at (0.17,0.72) {$\theta$};
+  \node at (0,-1.95) {半圆细棒位于左半平面，开口向右};
+\end{tikzpicture}
+\figcaption{图 5-C3\quad 均匀带电半圆细棒在圆心处的电场}
+\end{center}
+
+\sol 半圆细棒的电荷线密度为 $\lambda=\dfrac{q}{\pi R}$。以半圆圆心 $O$ 为原点，取 $\theta$ 为电荷元位置与 $y$ 轴正向之间的夹角（沿逆时针方向），则电荷元对应的圆心角为 $\mathrm{d}\theta$，弧长为 $R\,\mathrm{d}\theta$，电荷量为
+\[
+  \mathrm{d}q=\lambda R\,\mathrm{d}\theta=\frac{q}{\pi}\,\mathrm{d}\theta,
+  \qquad 0\le\theta\le\pi.
+\]
+该电荷元到圆心距离均为 $R$，它在 $O$ 点激发的场强大小为
+\[
+  \mathrm{d}E=\frac{\mathrm{d}q}{4\pi\varepsilon_0 R^2}
+  =\frac{q\,\mathrm{d}\theta}{4\pi^2\varepsilon_0 R^2},
+\]
+方向由电荷元指向圆心。由图可知
+\[
+  \mathrm{d}E_x=\mathrm{d}E\sin\theta,\qquad
+  \mathrm{d}E_y=-\mathrm{d}E\cos\theta.
+\]
+由对称性，
+\[
+  E_y=\int_0^\pi \mathrm{d}E_y=0.
+\]
+沿 $x$ 方向的分量为
+\[
+  E=E_x=\int_0^\pi \mathrm{d}E_x
+  =\frac{q}{4\pi^2\varepsilon_0 R^2}\int_0^\pi\sin\theta\,\mathrm{d}\theta
+  =\frac{q}{2\pi^2\varepsilon_0 R^2}.
+\]
+方向沿 $x$ 轴正向，即由圆心垂直指向半圆开口的一侧。
+
+\subsection*{课件习题}
+
+\xitic{课5-1}（补充习题第 1 题）若电荷均匀分布在长为 $L$ 的细棒上，求证：
+
+（1）在棒的延长线上、且离棒中心为 $r$ 处的电场强度为
+\[
+  E=\frac{1}{\pi\varepsilon_0}\frac{Q}{4r^2-L^2};
+\]
+（2）在棒的垂直平分线上、离棒为 $r$ 处的电场强度为
+\[
+  E=\frac{1}{2\pi\varepsilon_0 r}\frac{Q}{\sqrt{4r^2+L^2}}.
+\]
+若棒为无限长，试将结果与无限长均匀带电直线的电场强度相比较。
+
+\sol 设细棒总电荷为 $Q$，电荷线密度 $\lambda=Q/L$。以棒中心为坐标原点，棒沿 $x$ 轴放置，两端坐标分别为 $x=-L/2$ 和 $x=L/2$。
+
+（1）场点 $P$ 位于棒的延长线上，坐标为 $(r,0)$，且 $r>L/2$。在坐标 $x$ 处取电荷元 $\mathrm{d}q=\lambda\,\mathrm{d}x$，它到 $P$ 点的距离为 $r-x$，在 $P$ 点产生的场强沿 $x$ 轴，大小为
+\[
+  \mathrm{d}E=\frac{1}{4\pi\varepsilon_0}\frac{\lambda\,\mathrm{d}x}{(r-x)^2}.
+\]
+各电荷元产生的场强方向相同，积分得
+\[
+  E=\frac{\lambda}{4\pi\varepsilon_0}\int_{-L/2}^{L/2}\frac{\mathrm{d}x}{(r-x)^2}
+  =\frac{\lambda}{4\pi\varepsilon_0}\left[\frac{1}{r-x}\right]_{-L/2}^{L/2}
+  =\frac{\lambda}{4\pi\varepsilon_0}\left(\frac{1}{r-L/2}-\frac{1}{r+L/2}\right).
+\]
+化简并用 $\lambda=Q/L$：
+\[
+  E=\frac{\lambda}{4\pi\varepsilon_0}\frac{L}{r^2-L^2/4}
+  =\frac{Q}{4\pi\varepsilon_0\left(r^2-L^2/4\right)}
+  =\frac{Q}{\pi\varepsilon_0(4r^2-L^2)}.
+\]
+方向沿棒的延长线向外（$Q>0$），得证。
+
+（2）场点 $P$ 位于棒的垂直平分线上，坐标为 $(0,r)$。在坐标 $x$ 和 $-x$ 处取一对对称的电荷元，它们到 $P$ 点的距离均为 $\sqrt{x^2+r^2}$，激发的场强大小相等。由对称性，两场强沿 $x$ 方向的分量相互抵消，沿垂直平分线方向的分量相加。单个电荷元的场强为
+\[
+  \mathrm{d}E=\frac{1}{4\pi\varepsilon_0}\frac{\lambda\,\mathrm{d}x}{x^2+r^2},
+\]
+沿垂直平分线的分量为
+\[
+  \mathrm{d}E_\perp=\mathrm{d}E\cos\theta
+  =\mathrm{d}E\frac{r}{\sqrt{x^2+r^2}}
+  =\frac{1}{4\pi\varepsilon_0}\frac{\lambda r\,\mathrm{d}x}{(x^2+r^2)^{3/2}}.
+\]
+积分得
+\[
+  E=\int_{-L/2}^{L/2}\mathrm{d}E_\perp
+  =\frac{\lambda r}{4\pi\varepsilon_0}
+  \left[\frac{x}{r^2\sqrt{x^2+r^2}}\right]_{-L/2}^{L/2}
+  =\frac{\lambda L}{4\pi\varepsilon_0 r\sqrt{r^2+L^2/4}}.
+\]
+代入 $\lambda=Q/L$，并利用 $\sqrt{r^2+L^2/4}=\dfrac12\sqrt{4r^2+L^2}$：
+\[
+  E=\frac{Q}{4\pi\varepsilon_0r\sqrt{r^2+L^2/4}}
+  =\frac{Q}{2\pi\varepsilon_0r\sqrt{4r^2+L^2}},
+\]
+方向沿垂直平分线向外（$Q>0$），得证。
+
+（3）与无限长均匀带电直线比较。令 $L\to\infty$，同时保持线密度 $\lambda=Q/L$ 不变，则 $Q=\lambda L$。对（2）式取极限：
+\[
+  E=\lim_{L\to\infty}\frac{\lambda L}{2\pi\varepsilon_0r\sqrt{4r^2+L^2}}
+  =\frac{\lambda}{2\pi\varepsilon_0r},
+\]
+与无限长均匀带电直线的场强公式一致。对（1）式，当 $L\to\infty$ 时固定 $r$ 会使场点 $P$ 落入带电直线内部（$r<L/2$），该式已不适用，场强发散，不能再与有限距离处的场强公式简单比较。
+
+\xitic{课5-S1}（课件 5-3 单选题）两个点电荷的电荷量分别为 $q_1$、$q_2$，相距为 $r$，它们之间的相互作用力为 $F$。已知 $q_1+q_2=Q$ 为定值，欲使 $F$ 最大，则 $q_1:q_2$ 应为（\quad）
+
+A. $8:1$\qquad B. $4:1$\qquad C. $2:1$\qquad D. $1:1$
+
+\sol 选 D。由库仑定律
+\[
+  F=\frac{1}{4\pi\varepsilon_0}\frac{|q_1q_2|}{r^2}.
+\]
+在 $q_1+q_2=Q$ 一定的条件下，由均值不等式
+\[
+  |q_1q_2|\le\left(\frac{q_1+q_2}{2}\right)^2=\frac{Q^2}{4},
+\]
+当且仅当 $q_1=q_2=Q/2$ 时等号成立。故 $q_1:q_2=1:1$ 时相互作用力最大。
+
+\xitic{课5-S2}（课件 5-3 单选题）半径为 $R$、带电量为 $q$ 的均匀带电圆环，其环心处的电场强度大小为（\quad）
+
+A. $\dfrac{q}{4\pi\varepsilon_0R^2}$\qquad
+B. $\dfrac{q^2}{4\pi\varepsilon_0R^2}$\qquad
+C. $\dfrac{q^2}{4\pi\varepsilon_0R}$\qquad
+D. $0$
+
+\sol 选 D。在圆环上取电荷元 $\mathrm{d}q$，它在环心处激发的场强 $\mathrm{d}\boldsymbol{E}$ 沿半径指向环心（$q>0$）或背离环心（$q<0$）。由圆环的轴对称性，直径两端等量电荷元在环心处的场强大小相等、方向相反，两两抵消，故环心处总场强
+\[
+  \boldsymbol{E}=\oint\mathrm{d}\boldsymbol{E}=\boldsymbol{0},
+  \qquad E=0.
+\]
+也可由圆环轴线场强公式 $E=\dfrac{qx}{4\pi\varepsilon_0(x^2+R^2)^{3/2}}$ 令 $x=0$ 得 $E=0$。
+
+\subsection*{作业题}
+
+\xiti{5-11}\hwtag（补充习题第 2 题）一半径为 $R$ 的半球壳均匀地带有电荷，电荷面密度为 $\sigma$。求球心处电场强度的大小。
+
+\sol 取半球壳的对称轴为 $z$ 轴，球心为坐标原点 $O$。在半球面上取极角为 $\theta$、宽度为 $R\,\mathrm{d}\theta$ 的细圆环（$\theta$ 为半径与 $z$ 轴的夹角），圆环半径为 $R\sin\theta$，面积为
+\[
+  \mathrm{d}S=2\pi R\sin\theta\cdot R\,\mathrm{d}\theta=2\pi R^2\sin\theta\,\mathrm{d}\theta,
+\]
+所带电荷为
+\[
+  \mathrm{d}q=\sigma\,\mathrm{d}S=2\pi\sigma R^2\sin\theta\,\mathrm{d}\theta.
+\]
+圆环上各电荷元到球心距离均为 $R$。由对称性，圆环在球心处产生的电场沿 $z$ 轴，大小为
+\[
+  \mathrm{d}E=\frac{1}{4\pi\varepsilon_0}\frac{\mathrm{d}q}{R^2}\cos\theta
+  =\frac{\sigma}{2\varepsilon_0}\sin\theta\cos\theta\,\mathrm{d}\theta.
+\]
+对整个半球面积分（$\theta$ 从 $0$ 到 $\pi/2$）：
+\[
+  E=\int_0^{\pi/2}\frac{\sigma}{2\varepsilon_0}\sin\theta\cos\theta\,\mathrm{d}\theta
+  =\frac{\sigma}{2\varepsilon_0}\cdot\frac12
+  =\frac{\sigma}{4\varepsilon_0}.
+\]
+方向沿对称轴，由半球面指向半球开口一侧（$\sigma>0$ 时）。故球心处电场强度大小为
+\[
+  E=\frac{\sigma}{4\varepsilon_0}.
+\]
+
+\section{知识点 3：电偶极子的电场强度}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 电偶极子：由两个电荷量相等、符号相反、相距为 $r_0$ 的点电荷 $+q$ 和 $-q$（$q>0$）构成的电荷系。
+  \item 电偶极矩（电矩）：$\boldsymbol{p}=q\boldsymbol{r}_0$，$\boldsymbol{r}_0$ 为由 $-q$ 指向 $+q$ 的矢量；大小 $p=qr_0$，方向由负电荷指向正电荷。
+  \item 轴线延长线上远处（$x\gg r_0$）的电场强度：
+  \[
+    \boldsymbol{E}=\frac{1}{4\pi\varepsilon_0}\frac{2\boldsymbol{p}}{x^3},
+  \]
+  大小 $E=\dfrac{1}{4\pi\varepsilon_0}\dfrac{2p}{x^3}$，方向与 $\boldsymbol{p}$ 相同。
+  \item 中垂线上远处（$y\gg r_0$）的电场强度：
+  \[
+    \boldsymbol{E}=-\frac{1}{4\pi\varepsilon_0}\frac{\boldsymbol{p}}{y^3},
+  \]
+  大小 $E=\dfrac{1}{4\pi\varepsilon_0}\dfrac{p}{y^3}$，方向与 $\boldsymbol{p}$ 相反。
+  \item 推导方法：分别写出 $+q$、$-q$ 在场点的场强 $\boldsymbol{E}_+$、$\boldsymbol{E}_-$，按矢量叠加 $\boldsymbol{E}=\boldsymbol{E}_++\boldsymbol{E}_-$，再作 $r_0\ll r$ 的近似。
+  \item 电偶极子电场按 $1/r^3$ 衰减，比点电荷的 $1/r^2$ 衰减更快；总电荷为零，故远场表现为偶极场。
+  \item 电偶极矩是矢量，计算时须同时注意大小和方向；$r_0$ 不是场点到偶极子的距离，$x$、$y$ 才是场点到偶极子中心的距离。
+  \item 本节只讨论电偶极子产生的电场；电偶极子在外电场中的受力矩与势能属于选学内容，本资料不收录。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件例题}
+
+\exac{5.5}（课件 第一讲 例 1）一对带等量异号电荷 $\pm q$ 的电偶极子，相距为 $l$，求两者连线上一点 $p$ 和中垂线上一点 $p'$ 的电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[->] (-2.4,0)--(3.0,0) node[right]{$x$};
+  \fill (-0.8,0) circle (1.1pt); \node[below] at (-0.8,0) {$-q$};
+  \fill (0.8,0) circle (1.1pt); \node[below] at (0.8,0) {$+q$};
+  \fill (0,0) circle (1.1pt); \node[below] at (0,0) {$O$};
+  \fill (2.2,0) circle (1.1pt); \node[below] at (2.2,0) {$p$};
+  \fill (0,1.8) circle (1.1pt); \node[right] at (0,1.8) {$p'$};
+  \draw[dashed] (-0.8,0)--(0,1.8);
+  \draw[dashed] (0.8,0)--(0,1.8);
+  \draw[dashed] (0,0)--(0,1.8) node[midway,right]{$r$};
+  \draw[<->] (-0.8,0.35)--(0.8,0.35) node[midway,above]{$l$};
+  \draw[<->] (0.8,-0.55)--(2.2,-0.55) node[midway,below]{$r$};
+  \draw[->,thick,blue!60!black] (-0.8,-0.95)--(0.8,-0.95) node[midway,below]{$\boldsymbol{p}_e=q\boldsymbol{l}$};
+\end{tikzpicture}
+\figcaption{图 5-C4\quad 电偶极子轴线与中垂线上的场强}
+\end{center}
+
+\sol 取电偶极子中心为原点，轴线沿 $x$ 轴，$+q$ 位于 $x=+l/2$ 处，$-q$ 位于 $x=-l/2$ 处，电偶极矩 $\boldsymbol{p}_e=q\boldsymbol{l}$，方向由 $-q$ 指向 $+q$。
+
+（1）$p$ 点在轴线上，位于 $+q$ 一侧、距中心为 $r$（$r>l/2$）。两电荷在 $p$ 点产生的场强均沿 $x$ 轴，$+q$ 产生的沿 $+x$，$-q$ 产生的沿 $-x$，故
+\[
+  E_p=E_+-E_-
+  =\frac{q}{4\pi\varepsilon_0}\left[\frac{1}{(r-l/2)^2}-\frac{1}{(r+l/2)^2}\right]
+  =\frac{q}{4\pi\varepsilon_0}\frac{2rl}{(r^2-l^2/4)^2},
+\]
+方向沿 $x$ 轴正向，即由 $-q$ 指向 $+q$。当 $r\gg l$ 时，$r^2-l^2/4\approx r^2$，得
+\[
+  E_p\approx\frac{1}{4\pi\varepsilon_0}\frac{2ql}{r^3}
+  =\frac{1}{2\pi\varepsilon_0}\frac{p_e}{r^3},
+\]
+矢量式为 $\boldsymbol{E}_p=\dfrac{p_e}{2\pi\varepsilon_0r^3}\boldsymbol{i}=\dfrac{\boldsymbol{p}_e}{2\pi\varepsilon_0r^3}$。
+
+（2）$p'$ 点在中垂线上，距中心为 $r$。它到 $+q$、$-q$ 的距离相等，均为 $\sqrt{r^2+l^2/4}$，两电荷在该点产生的场强大小相等：
+\[
+  E_+=E_-=\frac{1}{4\pi\varepsilon_0}\frac{q}{r^2+l^2/4}.
+\]
+设 $E_+$ 与 $x$ 轴负方向的夹角为 $\theta$，则 $\cos\theta=\dfrac{l/2}{\sqrt{r^2+l^2/4}}$。两场强的 $y$ 分量大小相等、方向相反，相互抵消；$x$ 分量均沿 $-x$ 方向，故
+\[
+  E_{p'}=2E_+\cos\theta
+  =\frac{1}{4\pi\varepsilon_0}\frac{ql}{(r^2+l^2/4)^{3/2}},
+\]
+方向沿 $x$ 轴负方向，即与 $\boldsymbol{p}_e$ 反向。当 $r\gg l$ 时，
+\[
+  E_{p'}\approx\frac{1}{4\pi\varepsilon_0}\frac{ql}{r^3}
+  =\frac{1}{4\pi\varepsilon_0}\frac{p_e}{r^3},
+\]
+矢量式为 $\boldsymbol{E}_{p'}=-\dfrac{\boldsymbol{p}_e}{4\pi\varepsilon_0r^3}$。
+
+小结：电偶极子轴线上远处场强为 $\dfrac{2\boldsymbol{p}_e}{4\pi\varepsilon_0r^3}$，中垂线上远处场强为 $-\dfrac{\boldsymbol{p}_e}{4\pi\varepsilon_0r^3}$，均按 $1/r^3$ 衰减。电偶极子在均匀电场中受到力矩 $\boldsymbol{M}=\boldsymbol{p}_e\times\boldsymbol{E}$。
+
+\subsection*{作业题}
+
+\xiti{5-14}\hwtag 如图所示为电四极子，电四极子是由两个大小相等、方向相反的电偶极子组成的。试求在两个电偶极子延长线上距中心为 $z$ 的一点 $P$ 的电场强度（假设 $z\gg d$）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[-{Stealth}] (-2.6,0)--(5.1,0) node[right]{$x$};
+  \foreach \x/\lab in {-1.8/q,0/-q,1.8/q}{
+    \fill[gray!35] (\x,0) circle (0.28);
+    \node at (\x,0) {\small $\lab$};
+  }
+  \fill[gray!35] (0.32,0) circle (0.28);
+  \node at (0.32,0) {\small $-q$};
+  \draw[<->] (-1.8,0.75)--(0,0.75) node[midway,above]{$d$};
+  \draw[<->] (0.32,0.75)--(1.8,0.75) node[midway,above]{$d$};
+  \draw[-{Stealth},thick,blue!60!black] (0,-0.65)--(-1.6,-0.65) node[midway,below]{$\boldsymbol{p}$};
+  \draw[-{Stealth},thick,blue!60!black] (0.32,-0.65)--(1.9,-0.65) node[midway,below]{$\boldsymbol{p}$};
+  \fill (4.5,0) circle (1.2pt);
+  \node[below] at (4.5,0) {$P$};
+  \draw[<->] (0.1,1.5)--(4.5,1.5) node[midway,above]{$z$};
+  \draw[dashed] (0.1,0.1)--(0.1,1.6);
+  \draw[dashed] (4.5,0.1)--(4.5,1.6);
+\end{tikzpicture}
+\figcaption{题图 5-14\quad 电四极子}
+\end{center}
+
+\sol 设两个电偶极子的轴向沿 $x$ 轴，中心在坐标原点。由图可知，电荷分布为：在 $x=-d$ 和 $x=+d$ 处各有一个 $+q$，在 $x=0$ 处有两个重合的 $-q$（总计 $-2q$）。
+
+场点 $P$ 位于轴线上距中心 $z$ 处（$z\gg d$）。三个电荷在 $P$ 处产生的电场均沿 $x$ 轴，由点电荷场强公式并作叠加：
+\[
+  E=\frac{1}{4\pi\varepsilon_0}
+  \left[\frac{q}{(z-d)^2}-\frac{2q}{z^2}+\frac{q}{(z+d)^2}\right].
+\]
+利用 $d\ll z$ 展开：
+\[
+  \frac{1}{(z\mp d)^2}=\frac{1}{z^2}\left(1\pm\frac{d}{z}\right)^{-2}
+  \approx\frac{1}{z^2}\left(1\mp\frac{2d}{z}+\frac{3d^2}{z^2}\right),
+\]
+因此
+\[
+  \frac{1}{(z-d)^2}+\frac{1}{(z+d)^2}
+  \approx\frac{2}{z^2}+\frac{6d^2}{z^4}.
+\]
+代入 $E$ 的表达式：
+\[
+  E\approx\frac{q}{4\pi\varepsilon_0}
+  \left(\frac{2}{z^2}+\frac{6d^2}{z^4}-\frac{2}{z^2}\right)
+  =\frac{1}{4\pi\varepsilon_0}\frac{6qd^2}{z^4}.
+\]
+令电四极矩 $Q=2qd^2$，则
+\[
+  E=\frac{1}{4\pi\varepsilon_0}\frac{3Q}{z^4}.
+\]
+方向沿轴线由中心指向 $P$，写成矢量式：
+\[
+  \boldsymbol{E}=\frac{1}{4\pi\varepsilon_0}\frac{3Q}{z^4}\boldsymbol{k},
+\]
+其中 $\boldsymbol{k}$ 为沿轴线指向 $P$ 的单位矢量，$Q=2qd^2$。电场强度按 $1/z^4$ 衰减，比电偶极子的 $1/z^3$ 衰减更快。
+
+\section{知识点 4：电场线\quad 电场强度通量}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 电场线：电场线上每一点的切线方向与该点电场强度 $\boldsymbol{E}$ 的方向相同，电场线的箭头指向场强方向。电场线不是真实存在的曲线，而是形象描述电场的工具。
+  \item 静电场的电场线特点：（1）始于正电荷（或无穷远），止于负电荷（或无穷远），不形成闭合曲线；（2）任意两条电场线不能相交（否则同一点场强方向不唯一）；（3）电场线疏密表示场强大小，密处场强大、疏处场强小。
+  \item 电场线密度：在电场中某点取垂直于 $\boldsymbol{E}$ 的面积元 $\mathrm{d}S$，通过它的电场线条数 $\mathrm{d}N$ 满足
+  \[
+    \frac{\mathrm{d}N}{\mathrm{d}S}=E.
+  \]
+  \item 电场强度通量：通过电场中某一面的电场线条数，记作 $\Phi_{\mathrm e}$。面积矢量 $\mathrm{d}\boldsymbol{S}=\boldsymbol{e}_n\mathrm{d}S$，$\boldsymbol{e}_n$ 为单位法线矢量。
+  \item 非均匀电场通过任意曲面的通量：
+  \[
+    \Phi_{\mathrm e}=\int_S\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}
+    =\int_S E\cos\theta\,\mathrm{d}S,
+  \]
+  其中 $\theta$ 为 $\boldsymbol{E}$ 与 $\boldsymbol{e}_n$ 的夹角。
+  \item 匀强电场通过平面的通量：$\Phi_{\mathrm e}=\boldsymbol{E}\cdot\boldsymbol{S}=ES\cos\theta$；当平面与 $\boldsymbol{E}$ 垂直时 $\Phi_{\mathrm e}=ES$。
+  \item 闭合曲面的法线规定取外法线为正。对闭合曲面：
+  \[
+    \Phi_{\mathrm e}=\oint_S\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}
+    =\oint_S E\cos\theta\,\mathrm{d}S.
+  \]
+  $\theta<\pi/2$（穿出）时 $\mathrm{d}\Phi_{\mathrm e}>0$；$\theta>\pi/2$（穿入）时 $\mathrm{d}\Phi_{\mathrm e}<0$；$\theta=\pi/2$（相切）时为零。
+  \item 通量是标量，可为正、负或零，单位 $\mathrm{N\cdot m^2\cdot C^{-1}}$；求总通量时对各面积元代数相加。
+  \item 常见情形：匀强电场中通过闭合曲面的总通量为零（穿入与穿出电场线条数相等）。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{5.3}（教材 \S5-3 例 1；课件 5-4 例 1）三棱柱体放在如图 5-17 所示的匀强电场中。求通过此三棱柱体的电场强度通量。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \coordinate (P) at (0,1.7);
+  \coordinate (N) at (0,0.5);
+  \coordinate (M) at (0.9,-0.9);
+  \coordinate (P2) at (2.7,1.7);
+  \coordinate (N2) at (2.7,0.5);
+  \coordinate (M2) at (3.6,-0.9);
+  \fill[gray!20] (P)--(N)--(M)--cycle;
+  \draw[thick] (P)--(N)--(M)--cycle;
+  \draw[thick] (P)--(P2)--(N2)--(N);
+  \draw[thick] (P2)--(M2)--(M);
+  \draw[thick] (N2)--(M2);
+  \node at (-0.35,0.35) {$S_1$};
+  \node at (2.15,-0.35) {$S_5$};
+  \foreach \y in {1.55,0.75,0.0}
+    \draw[-{Stealth},blue!60!black] (-0.7,\y)--(4.3,\y);
+  \node[right,blue!60!black] at (4.3,0.75) {$\boldsymbol{E}$};
+  \draw[-{Stealth},thick] (1.9,0.0)--++(62:0.85) node[above]{$\boldsymbol{e}_n$};
+  \draw (1.9,0.0)++(20:0.5) arc (20:62:0.5);
+  \node at (2.4,0.35) {$\theta$};
+\end{tikzpicture}
+\figcaption{图 5-17\quad 匀强电场中的三棱柱体}
+\end{center}
+
+\sol 三棱柱体的表面为一闭合曲面，由 5 个平面构成，设它们的面积分别为 $S_1,S_2,S_3,S_4,S_5$。通过闭合曲面的总电场强度通量为各面通量之代数和：
+\[
+  \Phi_{\mathrm e}=\Phi_{\mathrm e1}+\Phi_{\mathrm e2}+\Phi_{\mathrm e3}+\Phi_{\mathrm e4}+\Phi_{\mathrm e5}.
+\]
+取闭合曲面的外法线为正。
+
+（1）左端三角面 $S_1$：其外法线 $\boldsymbol{e}_n$ 与 $\boldsymbol{E}$ 反向，夹角为 $\pi$，故
+\[
+  \Phi_{\mathrm e1}=\int_{S_1}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}
+  =ES_1\cos\pi=-ES_1.
+\]
+（2）与电场平行的三个侧面 $S_2,S_3,S_4$：其外法线均与 $\boldsymbol{E}$ 垂直，$\cos\theta=0$，故
+\[
+  \Phi_{\mathrm e2}=\Phi_{\mathrm e3}=\Phi_{\mathrm e4}=0.
+\]
+（3）右端斜面 $S_5$：其外法线 $\boldsymbol{e}_n$ 与 $\boldsymbol{E}$ 成角 $\theta$（$0<\theta<\pi/2$），故
+\[
+  \Phi_{\mathrm e5}=\int_{S_5}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}
+  =ES_5\cos\theta.
+\]
+由几何投影关系，斜面 $S_5$ 在垂直于 $\boldsymbol{E}$ 方向上的投影面积等于 $S_1$，即
+\[
+  S_5\cos\theta=S_1,
+\]
+所以
+\[
+  \Phi_{\mathrm e5}=ES_1.
+\]
+于是
+\[
+  \Phi_{\mathrm e}=\Phi_{\mathrm e1}+\Phi_{\mathrm e2}+\Phi_{\mathrm e3}+\Phi_{\mathrm e4}+\Phi_{\mathrm e5}
+  =-ES_1+0+0+0+ES_1=0.
+\]
+结果表明：在匀强电场中，穿入三棱柱体的电场线条数与穿出三棱柱体的电场线条数相等，通过闭合曲面（三棱柱体表面）的总电场强度通量为零。
+
+\subsection*{课件例题}
+
+\exac{5.6}（补充例题 3）有一边长为 $a$ 的正方形平面，在其中垂线上距中心 $O$ 点 $a/2$ 处有一电荷量为 $q$ 的正点电荷，如图所示，则通过该平面的电场强度通量为多少？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \draw[thick,fill=blue!8] (-1.6,0.95)--(0.2,1.35)--(1.0,-0.05)--(-0.8,-0.45)--cycle;
+  \fill (-0.15,0.45) circle (1.1pt); \node[above left] at (-0.15,0.45) {$O$};
+  \fill[red!70!black] (2.0,0.45) circle (2.2pt); \node[right] at (2.0,0.45) {$q$};
+  \draw[dashed] (-0.15,0.45)--(2.0,0.45) node[midway,below]{$a/2$};
+  \node at (-1.15,1.35) {$a$};
+  \node at (-0.95,-0.25) {$a$};
+\end{tikzpicture}
+\figcaption{图 5-C5\quad 点电荷位于正方形平面中垂线上}
+\end{center}
+
+\sol 以该正方形平面为一个面，补作边长为 $a$ 的立方体，使点电荷 $q$ 位于立方体中心，则该立方体表面就是包围 $q$ 的闭合高斯面 $S$。由高斯定理，通过整个立方体表面的电通量为
+\[
+  \oint_S\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}=\frac{q}{\varepsilon_0}.
+\]
+点电荷 $q$ 位于立方体中心，由对称性，通过六个面的电通量相等，每个面的通量均为 $\dfrac{1}{6}\dfrac{q}{\varepsilon_0}$。故通过该正方形平面的电场强度通量为
+\[
+  \Phi_{\mathrm e}=\int_{S_1}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}
+  =\frac{1}{6}\oint_S\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}
+  =\frac{q}{6\varepsilon_0}.
+\]
+（$q>0$ 时电场线由平面穿出，通量为正。）
+
+\subsection*{课件习题}
+
+\xitic{课5-3}（补充习题第 3 题）设匀强电场的电场强度 $\boldsymbol{E}$ 与半径为 $R$ 的半球面对称轴平行，试计算通过此半球面的电场强度通量。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \draw[thick] (0,0) ellipse (1.4 and 0.4);
+  \draw[thick] (1.4,0) arc (0:180:1.4);
+  \draw[dashed] (-1.4,0)--(1.4,0);
+  \foreach \y in {-0.1,0.25,0.6}
+    \draw[->,blue!60!black] (-2.4,\y)--(2.3,\y);
+  \node[right,blue!60!black] at (2.3,0.25) {$\boldsymbol{E}$};
+  \fill (0,0) circle (1pt);
+\end{tikzpicture}
+\figcaption{图 5-C6\quad 匀强电场中的半球面}
+\end{center}
+
+\sol 取半球面与底面圆面（半径为 $R$ 的圆）组成闭合曲面。匀强电场中通过任意闭合曲面的总电通量为零，故通过半球面的电通量与通过底面圆面的电通量大小相等、符号相反。
+
+底面圆面与 $\boldsymbol{E}$ 垂直，其面积 $S=\pi R^2$，通过底面的电通量大小为
+\[
+  \Phi_{\text{base}}=E\pi R^2.
+\]
+因此通过半球面的电场强度通量大小为
+\[
+  \Phi_{\mathrm e}=E\pi R^2.
+\]
+若 $\boldsymbol{E}$ 由底面穿入半球面，则通过半球面的通量为 $+E\pi R^2$；若 $\boldsymbol{E}$ 由半球面穿出，则为 $-E\pi R^2$。取外法线为正时，半球面通量与底面通量等值异号，总通量为零。
+
+\section{知识点 5：高斯定理及其应用}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 真空中静电场的高斯定理：
+  \[
+    \oint_S\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}
+    =\frac{1}{\varepsilon_0}\sum_{i=1}^{n}q_i^{\mathrm{in}}
+    =\frac{1}{\varepsilon_0}\int_V\rho\,\mathrm{d}V.
+  \]
+  通过任意闭合曲面（高斯面）的电场强度通量，等于该闭合曲面所包围的电荷的代数和除以 $\varepsilon_0$。
+  \item 物理意义：闭合曲面的电通量只由面内电荷的代数和决定，与面外电荷无关，与高斯面的形状和大小无关。面外电荷对闭合曲面的净通量为零；面内电荷对面上各点场强仍可能有贡献。
+  \item 高斯定理与库仑定律：高斯定理可由库仑定律导出，但适用范围更广，对变化电场也成立，是电磁场理论的基本方程之一。
+  \item 选取高斯面的原则：利用电场的对称性（球对称、轴对称、面对称），使高斯面上各处 $E$ 大小相等、方向与面法线平行或垂直，从而把 $E$ 提到积分号外，将积分化为 $E$ 与面积的乘积。
+  \item 均匀带电球面（半径 $R$、电荷 $Q$）：
+  \[
+    E=0\quad(r<R),\qquad
+    \boldsymbol{E}=\frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}\boldsymbol{e}_r\quad(r>R).
+  \]
+  球面外场强与电荷全部集中在球心时相同；$r=R$ 处场强有跃变。
+  \item 无限长均匀带电直线（电荷线密度 $\lambda$）：
+  \[
+    \boldsymbol{E}=\frac{\lambda}{2\pi\varepsilon_0 r}\boldsymbol{e}_r,
+  \]
+  方向垂直于直线沿径向向外（$\lambda>0$）；场强与到直线的距离成反比。
+  \item 无限大均匀带电平面（电荷面密度 $\sigma$）：
+  \[
+    E=\frac{\sigma}{2\varepsilon_0},
+  \]
+  方向垂直于平面指向两侧，与场点到平面的距离无关；两等量异号平行平面之间 $E=\dfrac{\sigma}{\varepsilon_0}$，外侧 $E=0$。
+  \item 均匀带电球体（体电荷密度 $\rho$）内部：$E=\dfrac{\rho r}{3\varepsilon_0}$（$r\le R$）；外部等效为点电荷。无限长均匀带电圆柱体内部：$E=\dfrac{\rho r}{2\varepsilon_0}$。
+  \item 高斯定理只适用于由对称性便于选取高斯面的问题；对一般分布，需用叠加原理或积分法求场强。
+  \item 解题注意：高斯面必须是闭合曲面；规定外法线为正；$\sum q_i^{\mathrm{in}}$ 为面内电荷的代数和（含正负号）；面内电荷分布不均匀不影响通量，但会影响面上的场强。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{5.4}（教材 \S5-3 例 2；课件 5-4 例 2）设有一半径为 $R$、均匀带电荷量为 $Q$ 的球面。求球面内部和外部任意点的电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.82]
+  \draw[thick] (0,0) circle (1.2);
+  \draw[dashed] (0,0) circle (0.66);
+  \draw[dashed] (0,0) circle (1.72);
+  \fill (0,0) circle (1pt);
+  \node[below left] at (0,0) {$O$};
+  \draw[-{Stealth}] (0,0)--(55:1.2) node[midway,above left=-1pt]{$R$};
+  \draw[-{Stealth}] (0,0)--(-35:0.66) node[pos=0.7,below right=-1pt]{$r<R$};
+  \draw[-{Stealth}] (0,0)--(200:1.72) node[pos=0.75,above left=-1pt]{$r>R$};
+  \node at (1.0,1.0) {$Q$};
+\end{tikzpicture}
+\figcaption{图 5-21\quad 均匀带电球面及其高斯面}
+\end{center}
+
+\sol 电荷 $Q$ 均匀分布在半径为 $R$ 的球面上，电荷分布具有球对称性，故电场也是球对称的：场强方向沿径矢，同一球面上各点 $E$ 的大小相等。
+
+（1）球面内部任一点 $P$：以球心 $O$ 为中心、过 $P$ 点作半径为 $r$（$r<R$）的球面作为高斯面。该高斯面内没有电荷，$\sum q=0$。由高斯定理
+\[
+  \oint_S\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}=E\cdot4\pi r^2=0,
+\]
+得
+\[
+  E=0\qquad(r<R).
+\]
+即均匀带电球面内部电场强度处处为零。
+
+（2）球面外部任一点 $P$：以球心 $O$ 为中心、过 $P$ 点作半径为 $r$（$r>R$）的球面作为高斯面。高斯面包围全部电荷 $Q$。由高斯定理
+\[
+  \oint_S\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}=E\cdot4\pi r^2=\frac{Q}{\varepsilon_0},
+\]
+得
+\[
+  E=\frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}\qquad(r>R),
+\]
+方向沿径矢向外（$Q>0$），即
+\[
+  \boldsymbol{E}=\frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}\boldsymbol{e}_r.
+\]
+这表明均匀带电球面外部的电场，与电荷 $Q$ 全部集中在球心时的点电荷电场相同。
+
+在 $r=R$ 的球面上，场强从内部零值跃变为外部 $\dfrac{Q}{4\pi\varepsilon_0R^2}$。$E$-$r$ 曲线在 $r<R$ 段为零，在 $r>R$ 段按 $1/r^2$ 衰减。
+
+\exa{5.5}（教材 \S5-3 例 3；课件 5-4 例 3）设有一无限长均匀带电直线，单位长度上的电荷（即电荷线密度）为 $\lambda$。求距离该直线为 $r$ 处某点的电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,-2.0)--(0,2.0);
+  \foreach \y in {-1.6,-1.1,-0.6,-0.1,0.4,0.9,1.4}
+    \node at (0,\y) {$+$};
+  \draw[dashed] (0,-1.2) ellipse (0.85 and 0.25);
+  \draw[dashed] (0,1.2) ellipse (0.85 and 0.25);
+  \draw[thick] (-0.85,-1.2)--(-0.85,1.2);
+  \draw[thick] (0.85,-1.2)--(0.85,1.2);
+  \draw[-{Stealth}] (0.85,0)--(1.6,0) node[right]{$\boldsymbol{E}$};
+  \fill (0.85,0) circle (1.1pt);
+  \node[below] at (0.85,0) {$P$};
+  \draw[dotted] (0,0)--(0.85,0) node[midway,above]{$r$};
+  \draw[<->] (-1.25,-1.2)--(-1.25,1.2) node[midway,left]{$h$};
+  \node[below right] at (0,-0.25) {$\sum q=\lambda h$};
+  \node[above] at (0,2.15) {$z$};
+\end{tikzpicture}
+\figcaption{图 5-22\quad 无限长均匀带电直线的电场}
+\end{center}
+
+\sol 由于带电直线无限长且电荷均匀分布，电场具有轴对称性：场强 $\boldsymbol{E}$ 沿垂直于直线的径向，方向向外（$\lambda>0$）或向内（$\lambda<0$），且在距直线等距离处各点 $E$ 的大小相等。
+
+取以带电直线为轴、半径为 $r$、高度为 $h$ 的正圆柱面作为高斯面。高斯面的上、下底面与 $\boldsymbol{E}$ 垂直，通过两底面的电通量为零；通过圆柱侧面的电通量为
+\[
+  \Phi_{\mathrm e}=E\cdot2\pi rh.
+\]
+高斯面所包围的电荷为
+\[
+  \sum q=\lambda h.
+\]
+由高斯定理
+\[
+  E\cdot2\pi rh=\frac{\lambda h}{\varepsilon_0},
+\]
+得
+\[
+  E=\frac{\lambda}{2\pi\varepsilon_0 r}.
+\]
+方向垂直于带电直线沿径向；写成矢量式（取径向单位矢量 $\boldsymbol{e}_r$）：
+\[
+  \boldsymbol{E}=\frac{\lambda}{2\pi\varepsilon_0 r}\boldsymbol{e}_r.
+\]
+即无限长均匀带电直线外一点的场强与到直线的垂直距离 $r$ 成反比，与电荷线密度 $\lambda$ 成正比。
+
+\exa{5.6}（教材 \S5-3 例 4；课件 5-4 例 4）设有一无限大的均匀带电平面，单位面积上所带的电荷（即电荷面密度）为 $\sigma$。求距离该平面为 $r$ 处某点的电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,-1.7)--(0,1.7);
+  \foreach \y in {-1.5,-0.9,-0.3,0.3,0.9,1.5}
+    \node at (-0.22,\y) {$+$};
+  \node at (-0.55,1.45) {$\sigma$};
+  \draw[thick] (-1.4,-0.65)--(-1.4,0.65);
+  \draw[thick] (1.4,-0.65)--(1.4,0.65);
+  \draw[thick] (-1.4,0.65)--(1.4,0.65);
+  \draw[thick] (-1.4,-0.65)--(1.4,-0.65);
+  \draw[dashed] (-1.4,-0.65) ellipse (0.22 and 0.65);
+  \draw[dashed] (1.4,-0.65) ellipse (0.22 and 0.65);
+  \draw[-{Stealth}] (1.62,0)--(2.4,0) node[right]{$\boldsymbol{E}$};
+  \draw[-{Stealth}] (-1.62,0)--(-2.4,0) node[left]{$\boldsymbol{E}$};
+  \node[above] at (1.4,0.65) {$S$};
+  \node[above] at (-1.4,0.65) {$S$};
+\end{tikzpicture}
+\figcaption{图 5-23\quad 无限大均匀带电平面及其高斯面}
+\end{center}
+
+\sol 由对称性，无限大均匀带电平面两侧的电场垂直于该平面，且与平面等距离处场强大小相等、方向背离平面（$\sigma>0$）。
+
+取一圆柱形高斯面，其轴线垂直于平面，两底面分别位于平面两侧且与平面平行，底面积为 $S$，柱体穿过平面。圆柱侧面的法线与 $\boldsymbol{E}$ 垂直，通过侧面的电通量为零；两底面法线均与 $\boldsymbol{E}$ 平行，通过每个底面的电通量为 $ES$，总通量为 $2ES$。高斯面所包围的电荷为 $\sigma S$。由高斯定理
+\[
+  2ES=\frac{\sigma S}{\varepsilon_0},
+\]
+得
+\[
+  E=\frac{\sigma}{2\varepsilon_0}.
+\]
+方向垂直于平面并指向两侧，与场点到平面的距离 $r$ 无关，故无限大均匀带电平面两侧附近的电场为均匀电场。
+
+利用这一结果可求两带等量异号电荷的无限大平行平面间的场强。设两平面 $A$、$B$ 的电荷面密度分别为 $+\sigma$ 和 $-\sigma$，各自产生的场强大小均为 $\dfrac{\sigma}{2\varepsilon_0}$。在两平面之间，两场强方向相同，由叠加原理得
+\[
+  E=\frac{\sigma}{2\varepsilon_0}+\frac{\sigma}{2\varepsilon_0}
+  =\frac{\sigma}{\varepsilon_0},
+\]
+方向由带正电平面指向带负电平面。在两平面外侧，两场强方向相反、大小相等，故
+\[
+  E=0.
+\]
+因此两无限大均匀带等量异号电荷平行平面之间的电场为均匀电场，场强为 $\sigma/\varepsilon_0$，这就是平行板电容器内部电场的基本模型。
+
+\exa{5.7}（教材 \S5-3 例 5）地球大气中电场强度的大小随高度的增加而减小。若在地面上方 $h_1=200\,\mathrm{m}$ 处，$E_1=100\,\mathrm{N\cdot C^{-1}}$，在 $h_2=300\,\mathrm{m}$ 处，$E_2=50\,\mathrm{N\cdot C^{-1}}$，$E$ 的方向均垂直指向地面。试估算在此范围内地球大气中的平均电荷体密度。
+
+\sol 设地球半径为 $R$，分别取半径为 $R+h_1$ 和 $R+h_2$ 的同心球形高斯面。两高斯面上电场方向均指向地心，即沿半径向内；规定外法线沿半径向外，故在半径为 $R+h$ 的球面上
+\[
+  \oint\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}=-E\cdot4\pi(R+h)^2.
+\]
+设两高斯面内包围的总电荷分别为 $Q_1$、$Q_2$，由高斯定理
+\[
+  -E_1\cdot4\pi(R+h_1)^2=\frac{Q_1}{\varepsilon_0},
+  \qquad
+  -E_2\cdot4\pi(R+h_2)^2=\frac{Q_2}{\varepsilon_0}.
+\]
+两式相减，并考虑到 $R\gg h_1,h_2$，得
+\[
+  -4\pi R^2(E_2-E_1)
+  \approx\frac{Q_2-Q_1}{\varepsilon_0}.
+\]
+两高斯面之间的体积约为 $4\pi R^2(h_2-h_1)$，设其内平均电荷体密度为 $\bar\rho$，则
+\[
+  Q_2-Q_1\approx\bar\rho\cdot4\pi R^2(h_2-h_1).
+\]
+代入得
+\[
+  \bar\rho
+  =\varepsilon_0\frac{E_1-E_2}{h_2-h_1}
+  =8.85\times10^{-12}\times\frac{100-50}{300-200}\,\mathrm{C\cdot m^{-3}}
+  \approx4.43\times10^{-12}\,\mathrm{C\cdot m^{-3}}.
+\]
+由于 $\bar\rho>0$，表明该高度范围内大气带正电荷。
+
+\subsection*{课件例题}
+
+\exac{5.7}（课件 5-4 例 2$'$）设有一半径为 $R$、均匀带电 $Q$ 的球体，求球体内外任意点的电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[blue!10] (0,0) circle (1.35);
+  \draw[thick] (0,0) circle (1.35);
+  \draw[dashed] (0,0) circle (0.75);
+  \draw[dashed] (2.05,0) circle (0.35);
+  \fill (0,0) circle (1pt); \node[below left] at (0,0) {$O$};
+  \draw[->] (0,0)--(55:1.35) node[midway,above left=-1pt]{$R$};
+  \draw[->] (0,0)--(-35:0.75) node[pos=0.75,below right=-1pt]{$r$};
+  \draw[->] (2.05,0)--++(0.35,0) node[right]{$r$};
+  \node at (1.05,0.65) {$Q$};
+\end{tikzpicture}
+\figcaption{图 5-C7\quad 均匀带电球体及其高斯面}
+\end{center}
+
+\sol 电荷 $Q$ 均匀分布在半径为 $R$ 的球体内，电荷体密度为
+\[
+  \rho=\frac{Q}{\dfrac43\pi R^3}=\frac{3Q}{4\pi R^3}.
+\]
+电荷分布具有球对称性，电场也是球对称的：场强方向沿径矢，与球心等距的各点场强大小相等。
+
+（1）球体内任一点（$r<R$）：作半径为 $r$ 的同心球面为高斯面。面内电荷为
+\[
+  \sum q^{\mathrm{in}}=\rho\cdot\frac43\pi r^3
+  =\frac{Qr^3}{R^3}.
+\]
+由高斯定理
+\[
+  E\cdot4\pi r^2=\frac{1}{\varepsilon_0}\frac{Qr^3}{R^3},
+\]
+得
+\[
+  E=\frac{Qr}{4\pi\varepsilon_0 R^3}\qquad(r<R),
+\]
+方向沿径矢向外（$Q>0$），即 $\boldsymbol{E}=\dfrac{Q}{4\pi\varepsilon_0R^3}\boldsymbol{r}$。场强大小与 $r$ 成正比，球心处为零。
+
+（2）球体外任一点（$r>R$）：作半径为 $r$ 的同心球面为高斯面，面内包围全部电荷 $Q$。由高斯定理
+\[
+  E\cdot4\pi r^2=\frac{Q}{\varepsilon_0},
+\]
+得
+\[
+  E=\frac{Q}{4\pi\varepsilon_0 r^2}\qquad(r>R),
+\]
+方向沿径矢向外，与电荷全部集中在球心时的点电荷电场相同。
+
+在 $r=R$ 处，两式给出的场强相等，均为 $\dfrac{Q}{4\pi\varepsilon_0R^2}$，场强连续。
+
+\exac{5.8}（补充例题 4）一半径为 $R$ 的无限长均匀带电圆柱体，体电荷密度为 $\rho$，求圆柱体内距离轴线为 $r$ 处的电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-1.1,-1.4)--(-1.1,1.4);
+  \draw[thick] (1.1,-1.4)--(1.1,1.4);
+  \draw[thick] (0,1.4) ellipse (1.1 and 0.35);
+  \draw[thick] (-1.1,-1.4) arc (180:360:1.1 and 0.35);
+  \draw[dashed] (-1.1,-1.4) arc (180:0:1.1 and 0.35);
+  \draw[dashed] (-0.55,-1.4)--(-0.55,1.4);
+  \draw[dashed] (0.55,-1.4)--(0.55,1.4);
+  \draw[dashed] (0,1.4) ellipse (0.55 and 0.18);
+  \draw[->] (0,1.4)--(0.55,1.4) node[midway,above]{$r$};
+  \draw[->] (1.1,0)--(1.75,0) node[right]{$\boldsymbol{E}$};
+  \draw[<->] (-1.45,-1.4)--(-1.45,1.4) node[midway,left]{$L$};
+  \node at (0,0) {$\rho$};
+\end{tikzpicture}
+\figcaption{图 5-C8\quad 无限长均匀带电圆柱体及其高斯面}
+\end{center}
+
+\sol 由于电荷分布具有轴对称性，电场方向垂直于轴线沿径向，与轴线等距的各点场强大小相等。作与圆柱体同轴、半径为 $r$（$r<R$）、长为 $L$ 的圆柱形高斯面。高斯面两底面与 $\boldsymbol{E}$ 垂直，通量为零；侧面通量为 $E\cdot2\pi rL$。高斯面内包围的电荷为
+\[
+  \sum q^{\mathrm{in}}=\rho\pi r^2 L.
+\]
+由高斯定理
+\[
+  E\cdot2\pi rL=\frac{\rho\pi r^2L}{\varepsilon_0},
+\]
+得
+\[
+  E=\frac{\rho r}{2\varepsilon_0}\qquad(r<R),
+\]
+方向沿径向向外（$\rho>0$），即 $\boldsymbol{E}=\dfrac{\rho}{2\varepsilon_0}\boldsymbol{r}$。当场点位于圆柱体外（$r>R$）时，只需将上式中的 $r$ 换为 $R$、面内电荷换为 $\rho\pi R^2L$，得 $E=\dfrac{\rho R^2}{2\varepsilon_0r}$，与无限长均匀带电直线的场强形式相同。
+
+\subsection*{课件习题}
+
+\xitic{课5-4}（补充习题第 4 题）设在半径为 $R$ 的球体内，电荷为球对称分布，电荷体密度为
+\[
+  \rho=
+  \begin{cases}
+    kr, & 0\le r\le R,\\
+    0, & r>R,
+  \end{cases}
+\]
+$k$ 为一常量。试分别用高斯定理和电场强度叠加原理求电场强度 $\boldsymbol{E}$ 与 $r$ 的关系。
+
+\sol （1）用高斯定理。电荷分布球对称，电场方向沿径矢，与球心等距处场强大小相等。取半径为 $r$ 的同心球面为高斯面。
+
+当 $r\le R$ 时，高斯面内的电荷为
+\[
+  q_{\mathrm{in}}=\int_0^r \rho(r')\cdot4\pi r'^2\,\mathrm{d}r'
+  =4\pi k\int_0^r r'^3\,\mathrm{d}r'
+  =\pi k r^4.
+\]
+由高斯定理 $E\cdot4\pi r^2=\dfrac{q_{\mathrm{in}}}{\varepsilon_0}$ 得
+\[
+  E=\frac{\pi k r^4}{4\pi\varepsilon_0 r^2}
+  =\frac{kr^2}{4\varepsilon_0}\qquad(r\le R).
+\]
+当 $r\ge R$ 时，高斯面内包围球体全部电荷
+\[
+  Q=\pi k R^4,
+\]
+由高斯定理得
+\[
+  E=\frac{Q}{4\pi\varepsilon_0r^2}
+  =\frac{kR^4}{4\varepsilon_0r^2}\qquad(r\ge R).
+\]
+写成矢量式（$\boldsymbol{e}_r$ 为径向单位矢量）：
+\[
+  \boldsymbol{E}=
+  \begin{cases}
+    \dfrac{kr^2}{4\varepsilon_0}\boldsymbol{e}_r, & r\le R,\\[6pt]
+    \dfrac{kR^4}{4\varepsilon_0r^2}\boldsymbol{e}_r, & r\ge R.
+  \end{cases}
+\]
+
+（2）用叠加原理。把带电球体分割成许多同心薄球壳。取半径为 $r'$、厚度为 $\mathrm{d}r'$ 的薄球壳，其电荷为
+\[
+  \mathrm{d}q=\rho(r')\cdot4\pi r'^2\,\mathrm{d}r'=4\pi k r'^3\,\mathrm{d}r'.
+\]
+均匀带电薄球壳在其内部产生的场强为零，在其外部产生的场强等于电荷集中在球心的点电荷场强：
+\[
+  \mathrm{d}E=
+  \begin{cases}
+    0, & r<r',\\[4pt]
+    \dfrac{\mathrm{d}q}{4\pi\varepsilon_0 r^2}, & r>r'.
+  \end{cases}
+\]
+当 $r\le R$ 时，只有 $r'<r$ 的薄球壳有贡献：
+\[
+  E=\int_0^r\frac{4\pi k r'^3\,\mathrm{d}r'}{4\pi\varepsilon_0 r^2}
+  =\frac{k}{{\varepsilon_0 r^2}}\cdot\frac{r^4}{4}
+  =\frac{kr^2}{4\varepsilon_0}.
+\]
+当 $r\ge R$ 时，所有薄球壳均有贡献：
+\[
+  E=\int_0^R\frac{4\pi k r'^3\,\mathrm{d}r'}{4\pi\varepsilon_0 r^2}
+  =\frac{k}{{\varepsilon_0 r^2}}\cdot\frac{R^4}{4}
+  =\frac{kR^4}{4\varepsilon_0r^2}.
+\]
+两种方法结果一致。
+
+\xitic{课5-5}（补充习题第 5 题）两个带有等量异号电荷的无限长同轴圆柱面，半径分别为 $R_1$ 和 $R_2$（$R_1<R_2$），单位长度上的电荷为 $\lambda$，求离轴线为 $r$ 处的电场强度：（1）$r<R_1$；（2）$R_1<r<R_2$；（3）$r>R_2$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick,dashed] (0,0) circle (0.9);
+  \node at (0.65,0.65) {$+\lambda$};
+  \node at (1.35,-1.1) {$-\lambda$};
+  \node[above] at (0,1.6) {$R_1$};
+  \node[below] at (0,-1.6) {$R_2$};
+  \fill (0,0) circle (1pt);
+  \foreach \a in {30,150,270}{\draw[->] (0,0)--(\a:1.5);}
+\end{tikzpicture}
+\figcaption{图 5-C9\quad 同轴圆柱面（俯视截面）}
+\end{center}
+
+\sol 设内圆柱面带电荷 $+\lambda$，外圆柱面带电荷 $-\lambda$（若符号相反，场强方向反向，大小不变）。由于轴对称性，电场方向垂直于轴线沿径向，与轴线等距处场强大小相等。取与圆柱面同轴、半径为 $r$、长为 $h$ 的圆柱形高斯面，由高斯定理
+\[
+  E\cdot2\pi rh=\frac{1}{\varepsilon_0}\sum q^{\mathrm{in}}.
+\]
+（1）$r<R_1$：高斯面内无电荷，$\sum q^{\mathrm{in}}=0$，故
+\[
+  E=0\qquad(r<R_1).
+\]
+（2）$R_1<r<R_2$：高斯面内包围内圆柱面的电荷 $\lambda h$，故
+\[
+  E\cdot2\pi rh=\frac{\lambda h}{\varepsilon_0},
+  \qquad
+  E=\frac{\lambda}{2\pi\varepsilon_0 r}\qquad(R_1<r<R_2),
+\]
+方向沿径向向外（内圆柱面带正电时），即 $\boldsymbol{E}=\dfrac{\lambda}{2\pi\varepsilon_0r}\boldsymbol{e}_r$。
+
+（3）$r>R_2$：高斯面内包围内、外两圆柱面的电荷，代数和 $\lambda h-\lambda h=0$，故
+\[
+  E=0\qquad(r>R_2).
+\]
+可见电场只存在于两圆柱面之间的区域。
+
+\xitic{课5-S3}（课件 5-4 思考题）由高斯定理可知，高斯面上的电场仅与高斯面内的电荷有关，而与高斯面外的电荷无关，你认为这种说法对吗？
+
+\sol 不对。高斯定理
+\[
+  \oint_S\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}=\frac{1}{\varepsilon_0}\sum q_i^{\mathrm{in}}
+\]
+说明通过闭合曲面的电场强度通量只由曲面内电荷的代数和决定，与曲面外电荷无关。但高斯面上各点的电场强度 $\boldsymbol{E}$ 是空间所有电荷共同产生的总场强，面内、面外电荷都有贡献。面外电荷在闭合曲面上产生的总通量为零（穿入与穿出的电场线相抵），但它会改变曲面上各处场强的分布。例如点电荷位于闭合曲面外时，曲面上各点场强不为零，而总通量为零。
+
+\xitic{课5-S4}（课件 5-4 不定项选择）关于静电场的高斯定理，以下说法正确的是（\quad）
+
+A. 若高斯面上的 $\boldsymbol{E}$ 处处为零，则该面内必无电荷\\
+B. 若高斯面上的 $\boldsymbol{E}$ 处处为零，则该面内电荷的代数和必为零\\
+C. 若高斯面上的电通量为零，则该面上各点的 $\boldsymbol{E}$ 必为零\\
+D. 若高斯面上的电通量不为零，则该面上各点的 $\boldsymbol{E}$ 均不为零
+
+\sol 选 B。若高斯面上 $\boldsymbol{E}$ 处处为零，则通过该面的电通量为零，由高斯定理可知面内电荷的代数和必为零，B 正确。A 错误：面内可以有等量异号电荷，使净电荷为零而面上总场强处处为零。C 错误：电通量为零只说明穿入与穿出的电场线条数相等，面上各点场强不一定为零。D 错误：电通量不为零只要求面积分不为零，面上某些点的场强仍可以为零。
+
+\xitic{课5-S5}（课件 5-4 单选题）如图所示，高斯面 $S$ 上某点的电场强度为 $\boldsymbol{E}$，高斯面内的电荷代数和为 $q_1$，高斯面外的电荷代数和为 $q_2$，则以下说法正确的是（\quad）
+
+A. $\boldsymbol{E}$ 由 $q_1$ 决定\qquad
+B. $\boldsymbol{E}$ 由 $q_2$ 决定\\
+C. $\boldsymbol{E}$ 由 $q_1$ 和 $q_2$ 共同决定\qquad
+D. $\boldsymbol{E}$ 的大小由 $q_1$ 决定
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \draw[thick] (0,0) ellipse (1.3 and 0.8);
+  \node at (1.45,0.55) {$S$};
+  \fill (-0.35,0.1) circle (1.4pt); \node[below] at (-0.35,0.1) {$q_1$};
+  \fill[red!70!black] (2.0,0.2) circle (1.4pt); \node[right] at (2.0,0.2) {$q_2$};
+  \fill[red!70!black] (-1.8,-0.4) circle (1.4pt);
+  \node[below] at (-1.75,-0.4) {$q_2$};
+\end{tikzpicture}
+\figcaption{图 5-C10\quad 高斯面内的电荷 $q_1$ 与面外的电荷 $q_2$}
+\end{center}
+
+\sol 选 C。高斯面上任一点的场强 $\boldsymbol{E}$ 是面内电荷 $q_1$ 与面外电荷 $q_2$ 共同激发的总场强，由叠加原理，二者都影响 $\boldsymbol{E}$ 的大小和方向。高斯定理只说明通过高斯面的电通量由面内电荷 $q_1$ 决定，不能由此推断面上场强只由 $q_1$ 决定。
+
+\xitic{课5-S6}（课件 5-4 单选题）电荷面密度均为 $+\sigma$ 的两块无限大均匀带电平行平板如图所示放置，其周围空间各点电场强度 $E$（设电场强度方向向右为正、向左为负）随位置坐标 $x$ 变化的关系曲线为（\quad）
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[orange!35] (-1.3,-1.1) rectangle (-1.1,1.1);
+  \fill[orange!35] (1.1,-1.1) rectangle (1.3,1.1);
+  \draw[thick] (-1.3,-1.1) rectangle (-1.1,1.1);
+  \draw[thick] (1.1,-1.1) rectangle (1.3,1.1);
+  \node[above,red!70!black] at (-1.2,1.12) {$+\sigma$};
+  \node[above,red!70!black] at (1.2,1.12) {$+\sigma$};
+  \draw[->] (-2.1,0)--(2.2,0) node[right]{$x$};
+  \node[below] at (-1.2,-1.15) {$-a$};
+  \node[below] at (1.2,-1.15) {$+a$};
+\end{tikzpicture}
+\figcaption{图 5-C11\quad 两块带同号电荷 $+\sigma$ 的无限大平行平板}
+\end{center}
+
+A. $|x|<a$ 时 $E=\dfrac{\sigma}{\varepsilon_0}$，$|x|>a$ 时 $E=0$\\
+B. $x<-a$ 时 $E=-\dfrac{\sigma}{\varepsilon_0}$，$|x|<a$ 时 $E=0$，$x>a$ 时 $E=\dfrac{\sigma}{\varepsilon_0}$\\
+C. $|x|<a$ 时 $E=\dfrac{\sigma}{\varepsilon_0}$，$|x|>a$ 时 $E=\dfrac{\sigma}{2\varepsilon_0}$\\
+D. $|x|>a$ 时 $E=\dfrac{\sigma}{\varepsilon_0}$，$|x|<a$ 时 $E=0$
+
+\sol 选 B。每块无限大均匀带电平板单独产生的场强大小为
+\[
+  E_0=\frac{\sigma}{2\varepsilon_0},
+\]
+方向垂直于板面向两侧（$\sigma>0$ 时背离板面）。
+
+在两板之间（$|x|<a$）：左板产生的场强向右，右板产生的场强向左，大小相等、方向相反，由叠加原理
+\[
+  E=0.
+\]
+在左板左侧（$x<-a$）：两板产生的场强均向左，故
+\[
+  E=-\frac{\sigma}{2\varepsilon_0}-\frac{\sigma}{2\varepsilon_0}
+  =-\frac{\sigma}{\varepsilon_0}.
+\]
+在右板右侧（$x>a$）：两板产生的场强均向右，故
+\[
+  E=+\frac{\sigma}{2\varepsilon_0}+\frac{\sigma}{2\varepsilon_0}
+  =+\frac{\sigma}{\varepsilon_0}.
+\]
+所以 $E$-$x$ 曲线在 $|x|<a$ 区间为 $0$，在 $x<-a$ 区间为 $-\sigma/\varepsilon_0$，在 $x>a$ 区间为 $+\sigma/\varepsilon_0$，阶跃变化位于 $x=\pm a$ 处，对应选项 B。
+
+\section{知识点 6：静电场的环路定理\quad 电势能}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 静电场力做功：试验电荷 $q_0$ 在电场中从 $A$ 沿任意路径移到 $B$，电场力做功为
+  \[
+    W_{AB}=q_0\int_{AB}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}.
+  \]
+  \item 点电荷电场中：$W_{AB}=\dfrac{qq_0}{4\pi\varepsilon_0}\left(\dfrac{1}{r_A}-\dfrac{1}{r_B}\right)$，只与起点、终点位置有关，与路径无关。
+  \item 任意点电荷系（或连续带电体）的电场等于各点电荷电场的叠加，各分电场力做功均与路径无关，故总功也与路径无关。
+  \item 静电场的环路定理：$\displaystyle\oint_l\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}=0$。即电场强度沿任意闭合路径的线积分（环流）为零。
+  \item 环路定理表明静电场是保守场（无旋场），静电场力是保守力；这一点与万有引力、弹性力相同。
+  \item 电势能：电荷在静电场中的势能属于电荷—电场系统。电场力做功等于电势能的减少：
+  \[
+    W_{AB}=E_{\mathrm pA}-E_{\mathrm pB}=-(E_{\mathrm pB}-E_{\mathrm pA}).
+  \]
+  \item 电势能零点可任选；若取 $B$ 点电势能为零，则
+  \[
+    E_{\mathrm pA}=q_0\int_{AB}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}.
+  \]
+  对于电荷分布在有限空间的电场，通常取无穷远处为电势能零点。
+  \item 电势能的单位为焦耳（$\mathrm{J}$）；电势能是相对量，谈到某点的电势能必须指明零势能点。
+  \item 计算电场力做功也可用 $W_{AB}=-\Delta E_{\mathrm p}$；外力做功（缓慢移动电荷）与电场力做功的关系由动能定理确定。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件习题}
+
+\xitic{课5-6}（补充习题第 6 题）如图，有三个点电荷 $Q_1,Q_2,Q_3$ 沿一条直线等间距分布，且 $Q_1=Q_3=Q$，已知其中任一点电荷所受合力均为零。求在固定 $Q_1,Q_3$ 的情况下，将 $Q_2$ 从 $O$ 点推到无穷远处外力所作的功。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \draw[thick] (-3.0,0)--(3.0,0);
+  \fill (-1.8,0) circle (2pt); \node[above] at (-1.8,0) {$Q_1$};
+  \fill (0,0) circle (2pt); \node[above] at (0,0) {$Q_2$}; \node[below] at (0,0) {$O$};
+  \fill (1.8,0) circle (2pt); \node[above] at (1.8,0) {$Q_3$};
+  \draw[<->] (-1.8,-0.55)--(0,-0.55) node[midway,below]{$d$};
+  \draw[<->] (0,-0.55)--(1.8,-0.55) node[midway,below]{$d$};
+\end{tikzpicture}
+\figcaption{图 5-C12\quad 等间距排列的三个点电荷}
+\end{center}
+
+\sol 由 $Q_1=Q_3=Q$ 及对称性，$Q_2$ 所受 $Q_1$ 与 $Q_3$ 的合力为零，自然满足条件。再对 $Q_1$ 列受力平衡方程：$Q_1$ 受 $Q_3$ 的斥力指向左侧，故 $Q_2$ 必须对 $Q_1$ 施加指向右侧的吸引力，即 $Q_2$ 与 $Q$ 异号。设 $|Q_2|=q_2'$，由
+\[
+  \frac{1}{4\pi\varepsilon_0}\frac{Qq_2'}{d^2}
+  =\frac{1}{4\pi\varepsilon_0}\frac{Q^2}{(2d)^2}
+\]
+得 $q_2'=\dfrac Q4$，故
+\[
+  Q_2=-\frac Q4.
+\]
+在 $O$ 点，$Q_1$ 与 $Q_3$ 产生的电势为
+\[
+  V_O=\frac{1}{4\pi\varepsilon_0}\frac{Q}{d}
+  +\frac{1}{4\pi\varepsilon_0}\frac{Q}{d}
+  =\frac{1}{2\pi\varepsilon_0}\frac{Q}{d}.
+\]
+$Q_2$ 在 $O$ 点的电势能为
+\[
+  E_{\mathrm pO}=Q_2V_O
+  =-\frac Q4\cdot\frac{1}{2\pi\varepsilon_0}\frac Qd
+  =-\frac{Q^2}{8\pi\varepsilon_0 d}.
+\]
+$Q_2$ 在无穷远处电势能为零。缓慢把 $Q_2$ 从 $O$ 推到无穷远，动能不变，外力做功等于电势能的增量：
+\[
+  W_{\text{ext}}=E_{\mathrm p\infty}-E_{\mathrm pO}
+  =0-\left(-\frac{Q^2}{8\pi\varepsilon_0d}\right)
+  =\frac{Q^2}{8\pi\varepsilon_0 d}
+  =\frac{kQ^2}{2d}.
+\]
+因 $Q_2$ 与 $Q_1,Q_3$ 异号，受到吸引力，故外力必须做正功。
+
+\section{知识点 7：电势\quad 电势叠加原理}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 电势：$V_A=\dfrac{E_{\mathrm pA}}{q_0}$。取无穷远处电势为零（电荷分布在有限空间）时，
+  \[
+    V_A=\int_{A\infty}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}
+    =-\int_{\infty A}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}.
+  \]
+  即某点电势等于把单位正试验电荷从该点移到无穷远处时静电场力所做的功。
+  \item 电势差：$U_{AB}=V_A-V_B=\displaystyle\int_{AB}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}$。电场力做功 $W_{AB}=qU_{AB}=q(V_A-V_B)$。
+  \item 电势是标量，有正负；单位为伏特（$\mathrm{V}$），$1\,\mathrm{V}=1\,\mathrm{J\cdot C^{-1}}$；$1\,\mathrm{eV}=1.60\times10^{-19}\,\mathrm{J}$。
+  \item 点电荷 $q$ 的电势：$V=\dfrac{1}{4\pi\varepsilon_0}\dfrac{q}{r}$（取 $V_\infty=0$）。$q>0$ 时各点电势为正，随 $r$ 增大而减小；$q<0$ 时各点电势为负。
+  \item 电势叠加原理：点电荷系在某点的电势等于各点电荷单独存在时在该点电势的代数和：
+  \[
+    V_A=\sum_{i=1}^{n}\frac{1}{4\pi\varepsilon_0}\frac{q_i}{r_i}.
+  \]
+  连续分布电荷：$V=\displaystyle\frac{1}{4\pi\varepsilon_0}\int\frac{\mathrm{d}q}{r}$。
+  \item 计算电势的两条途径：（1）已知场强分布，用 $V_A=\int_{A\infty}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}$；（2）已知电荷分布，用叠加原理 $V=\int\dfrac{\mathrm{d}q}{4\pi\varepsilon_0r}$。
+  \item 电势零点选取：有限空间电荷分布常取无穷远为零；无限长直线、无限大平面、无限长圆柱等电荷分布延展至无穷远，不能取无穷远为零，须取有限位置（如某半径处）为参考点。
+  \item 均匀带电球面（半径 $R$、电荷 $Q$）的电势：
+  \[
+    V(r)=\frac{1}{4\pi\varepsilon_0}\frac{Q}{r}\quad(r\ge R),
+    \qquad
+    V(r)=\frac{1}{4\pi\varepsilon_0}\frac{Q}{R}\quad(r\le R).
+  \]
+  球面内部电势处处相等，等于球面上的电势；球面是等势面。
+  \item 电势叠加是标量叠加（代数和），计算时直接代入电荷正负号，不必分解方向。
+  \item 沿电场线方向电势降低；电势高低与场强大小无必然对应关系（如均匀带电球面内部 $E=0$ 而 $V\ne0$）。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{5.8}（教材 \S5-6 例 1）在玻尔的氢原子模型中，处于最低能量状态的电子位于以原子核（一个质子）为中心的半径为 $0.529\times10^{-10}\,\mathrm{m}$ 的圆轨道上。求质子在该轨道处产生的电势和电子在此轨道上的电势能。
+
+\sol 电子在圆轨道上各点到核的距离 $r=0.529\times10^{-10}\,\mathrm{m}$。质子带电荷 $e$，它在轨道处产生的电势为
+\[
+  V=\frac{1}{4\pi\varepsilon_0}\frac{e}{r}
+  =\frac{1.60\times10^{-19}}
+  {4\times3.14\times8.85\times10^{-12}\times0.529\times10^{-10}}\,\mathrm{V}
+  \approx27.2\,\mathrm{V}.
+\]
+电子带电荷 $-e$，在该轨道上的电势能为
+\[
+  E_{\mathrm p}=(-e)V
+  =-1.60\times10^{-19}\times27.2\,\mathrm{J}
+  \approx-4.35\times10^{-18}\,\mathrm{J}.
+\]
+用电子伏表示：
+\[
+  E_{\mathrm p}=-27.2\,\mathrm{eV}.
+\]
+电势能为负，表示电子被质子束缚；在讨论电子等微观粒子时常用 $\mathrm{eV}$ 作为能量单位。
+
+\exa{5.9}（教材 \S5-6 例 2；课件 5-7 例 1）如图 5-29 所示，正电荷 $q$ 均匀地分布在半径为 $R$ 的细圆环上，环心在点 $O$。试计算在环的轴线上坐标为 $x$ 处点 $P$ 的电势。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,0) ellipse (0.5 and 1.45);
+  \fill (0,0) circle (1.1pt);
+  \node[below left] at (0,0) {$O$};
+  \draw[dashed] (0,0)--(0.5,0) node[midway,above]{$R$};
+  \draw[-{Stealth}] (0,0)--(4.1,0) node[right]{$x$};
+  \fill (3.4,0) circle (1.1pt);
+  \node[below] at (3.4,0) {$P$};
+  \node[below] at (1.7,0) {$x$};
+  \coordinate (dl) at (0.05,1.45);
+  \fill (dl) circle (1.1pt);
+  \node[above] at (dl) {$\mathrm{d}l$};
+  \draw[dashed] (dl)--(3.4,0) node[midway,above right=-1pt]{$r$};
+\end{tikzpicture}
+\figcaption{图 5-29\quad 均匀带电圆环轴线上点 $P$ 的电势}
+\end{center}
+
+\sol 设圆环位于 $yz$ 平面内，坐标原点与环心 $O$ 重合，$x$ 轴为圆环轴线。在圆环上取线元 $\mathrm{d}l$，其电荷线密度为
+\[
+  \lambda=\frac{q}{2\pi R},
+\]
+故电荷元 $\mathrm{d}q=\lambda\mathrm{d}l=\dfrac{q}{2\pi R}\mathrm{d}l$。圆环上各电荷元到点 $P$ 的距离均为
+\[
+  r=\sqrt{x^2+R^2}.
+\]
+由电势叠加原理式 $V=\dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\mathrm{d}q}{r}$：
+\[
+  V_P=\frac{1}{4\pi\varepsilon_0}\int_l\frac{q}{2\pi R}\frac{1}{r}\mathrm{d}l
+  =\frac{1}{4\pi\varepsilon_0}\frac{q}{2\pi R\,r}\int_0^{2\pi R}\mathrm{d}l
+  =\frac{1}{4\pi\varepsilon_0}\frac{q}{r}.
+\]
+即
+\[
+  V_P=\frac{1}{4\pi\varepsilon_0}\frac{q}{\sqrt{x^2+R^2}}.
+\]
+当 $x=0$ 时，$V_O=\dfrac{q}{4\pi\varepsilon_0R}$；当 $x\gg R$ 时，$V_P\approx\dfrac{q}{4\pi\varepsilon_0x}$，与点电荷电势相同。$V$ 随 $x$ 的增大而单调减小，$x=0$ 处电势最高。
+
+利用上述结果，容易计算出通过一均匀带电圆平面中心且垂直圆平面的轴线上任意点的电势。设圆平面半径为 $R$，电荷面密度为 $\sigma=Q/(\pi R^2)$，点 $P$ 距盘心为 $x$。把圆平面分成半径为 $r$、宽为 $\mathrm{d}r$ 的细圆环，其电荷为 $\mathrm{d}q=\sigma\cdot2\pi r\,\mathrm{d}r$。由本例结果，每个细圆环在 $P$ 点的电势为
+\[
+  \mathrm{d}V=\frac{1}{4\pi\varepsilon_0}\frac{\sigma2\pi r\,\mathrm{d}r}{\sqrt{x^2+r^2}}
+  =\frac{\sigma}{2\varepsilon_0}\frac{r\,\mathrm{d}r}{\sqrt{x^2+r^2}}.
+\]
+积分得
+\[
+  V=\frac{\sigma}{2\varepsilon_0}\int_0^R\frac{r\,\mathrm{d}r}{\sqrt{x^2+r^2}}
+  =\frac{\sigma}{2\varepsilon_0}\left(\sqrt{x^2+R^2}-x\right)\qquad(x\ge0).
+\]
+当 $x\gg R$ 时，$\sqrt{x^2+R^2}\approx x+\dfrac{R^2}{2x}$，故
+\[
+  V\approx\frac{\sigma}{2\varepsilon_0}\frac{R^2}{2x}
+  =\frac{1}{4\pi\varepsilon_0}\frac{\sigma\pi R^2}{x}
+  =\frac{1}{4\pi\varepsilon_0}\frac{Q}{x},
+\]
+即远处可将带电圆平面视为点电荷。
+
+\exa{5.10}（教材 \S5-6 例 3；课件 5-7 例 2）在真空中，有一电荷为 $Q$、半径为 $R$ 的均匀带电球面。试求：（1）球面外任意两点间的电势差；（2）球面内任意两点间的电势差；（3）球面外任意点的电势；（4）球面内任意点的电势。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.8]
+  \begin{scope}
+    \draw[thick] (0,0) circle (1.0);
+    \fill (0,0) circle (1pt); \node[below left] at (0,0) {$O$};
+    \draw[dashed] (0,0)--(2.4,0);
+    \fill (1.6,0) circle (1pt) node[below]{$A$};
+    \fill (2.4,0) circle (1pt) node[below]{$B$};
+    \draw[-{Stealth}] (0,0)--(55:1.0) node[midway,above left]{$R$};
+    \node at (0,-1.55) {(a)};
+  \end{scope}
+  \begin{scope}[xshift=4.2cm]
+    \draw[thick] (0,0) circle (1.2);
+    \fill (0,0) circle (1pt); \node[below left] at (0,0) {$O$};
+    \draw[dashed] (0,0)--(0.9,0);
+    \fill (0.4,0) circle (1pt) node[below]{$A$};
+    \fill (0.9,0) circle (1pt) node[below]{$B$};
+    \draw[-{Stealth}] (0,0)--(55:1.2) node[midway,above left]{$R$};
+    \node at (0,-1.55) {(b)};
+  \end{scope}
+\end{tikzpicture}
+\figcaption{图 5-31\quad 均匀带电球面外、内两点间的电势差}
+\end{center}
+
+\sol （1）由第 5-3 节例 5.4，均匀带电球面外任意点的电场强度为
+\[
+  \boldsymbol{E}=\frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}\boldsymbol{e}_r\qquad(r>R).
+\]
+在球外沿径向取 $A$、$B$ 两点，到球心距离分别为 $r_A$、$r_B$。由 $U_{AB}=V_A-V_B=\displaystyle\int_{A}^{B}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}$，沿径向路径 $\mathrm{d}\boldsymbol{l}=\mathrm{d}r\,\boldsymbol{e}_r$：
+\[
+  V_A-V_B
+  =\int_{r_A}^{r_B}\frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}\mathrm{d}r
+  =\frac{Q}{4\pi\varepsilon_0}\left(\frac{1}{r_A}-\frac{1}{r_B}\right).
+\]
+这与球面电荷全部集中在球心时的电势差相同。
+
+（2）由第 5-3 节例 5.4，均匀带电球面内部任意点的电场强度
+\[
+  \boldsymbol{E}=0\qquad(r<R).
+\]
+故球内 $A$、$B$ 两点间的电势差为
+\[
+  V_A-V_B=\int_{r_A}^{r_B}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}=0.
+\]
+即球面内各点电势相等，球面内部是等势区域，球面为等势面。
+
+（3）取 $B$ 点位于无穷远，$r_B\to\infty$，$V_\infty=0$。在球面外任一点 $r\ge R$：
+\[
+  V(r)=\frac{Q}{4\pi\varepsilon_0}\left(\frac1r-\frac{1}{\infty}\right)
+  =\frac{1}{4\pi\varepsilon_0}\frac{Q}{r}\qquad(r\ge R).
+\]
+即球面外任意点的电势与电荷全部集中在球心时的点电荷电势相同。
+
+（4）由于球面内各点电势相等，球内电势等于球面上的电势。球面（$r=R$）的电势为
+\[
+  V(R)=\frac{1}{4\pi\varepsilon_0}\frac{Q}{R}.
+\]
+故球面内任意点的电势为
+\[
+  V(r)=\frac{1}{4\pi\varepsilon_0}\frac{Q}{R}\qquad(r\le R).
+\]
+$V$-$r$ 曲线在 $r<R$ 段为水平直线，在 $r>R$ 段按 $1/r$ 衰减，在 $r=R$ 处连续。
+
+\exa{5.11}（教材 \S5-6 例 4；课件 5-7 例 3；补充例题 5）“无限长”带电直导线的电势。在第 5-3 节例 5.5 中，我们曾用高斯定理计算了电荷线密度为 $\lambda$ 的“无限长”均匀带电直导线的电场强度。这里来计算该带电直导线的电势。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,-1.8)--(0,1.8);
+  \foreach \y in {-1.5,-1.0,-0.5,0,0.5,1.0,1.5} \node at (0,\y) {$+$};
+  \node[above] at (0,1.9) {$+\lambda$};
+  \draw[-{Stealth}] (0,0)--(4.0,0) node[right]{$r$};
+  \fill (0,0) circle (1pt); \node[below] at (0,0) {$O$};
+  \fill (1.8,0) circle (1pt); \node[below] at (1.8,0) {$P$};
+  \fill (3.4,0) circle (1pt); \node[below] at (3.4,0) {$B$};
+  \draw[dotted] (0,0.35)--(1.8,0.35); \node[above] at (0.9,0.35) {$r$};
+  \draw[dotted] (0,0.7)--(3.4,0.7); \node[above] at (1.7,0.7) {$r_B$};
+\end{tikzpicture}
+\figcaption{图 5-33\quad 无限长均匀带电直导线的电势}
+\end{center}
+
+\sol 对无限长均匀带电直导线，电场强度为
+\[
+  \boldsymbol{E}=\frac{\lambda}{2\pi\varepsilon_0r}\boldsymbol{e}_r.
+\]
+若取“无限远”处为电势零点，则任一点的电势为
+\[
+  V(r)=\int_r^{\infty}\frac{\lambda}{2\pi\varepsilon_0r'}\mathrm{d}r'
+  =\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{\infty}{r},
+\]
+该积分发散，无法定义。这是因为“无限长”带电直导线的电荷分布延伸至无穷远，不属于电荷分布在有限空间的情形；同时也不能一面把导线伸至无穷远，一面又把无穷远处选作电势零点。因此必须另选有限距离处的参考点。
+
+设取图 5-33 中点 $B$（距导线 $r_B$）为电势零点，即 $V_B=0$。则点 $P$（距导线 $r<r_B$）的电势为
+\[
+  V_P=\int_{P}^{B}\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}
+  =\int_r^{r_B}\frac{\lambda}{2\pi\varepsilon_0r'}\mathrm{d}r'
+  =\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{r_B}{r}.
+\]
+即
+\[
+  V_P=\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{r_B}{r}\qquad(V_B=0).
+\]
+电势零点的具体数值随所选 $r_B$ 改变，但两点间的电势差与参考点选择无关：
+\[
+  V(r_1)-V(r_2)=\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{r_2}{r_1}.
+\]
+若 $r>r_B$，则 $\ln(r_B/r)<0$，电势为负，这不影响电势差的物理意义。
+
+补充：若把电荷 $q$ 从 $B$ 点移到 $P$ 点，电场力做功为
+\[
+  W_{BP}=qU_{BP}=q(V_B-V_P)
+  =\frac{q\lambda}{2\pi\varepsilon_0}\ln\frac{r}{r_B}.
+\]
+
+\subsection*{课件例题}
+
+\exac{5.9}（补充例题 6）一长为 $L$、均匀带电 $q$ 的细棒，求在其延长线上、距其一端为 $a$ 的 $P$ 点的电势。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[very thick] (0,0)--(3.0,0);
+  \draw[->] (0,0)--(5.3,0) node[right]{$x$};
+  \fill (0,0) circle (1pt); \node[below] at (0,0) {$O$};
+  \fill (3.0,0) circle (1pt); \node[below] at (3.0,0) {$L$};
+  \fill (4.5,0) circle (1.1pt); \node[below] at (4.5,0) {$P$};
+  \draw[very thick,fill=white] (1.1,0) rectangle (1.3,0.12);
+  \draw[->] (1.2,-0.35)--(1.2,-0.05);
+  \node[below] at (1.2,-0.38) {$\mathrm{d}x$};
+  \draw[<->] (3.0,0.6)--(4.5,0.6) node[midway,above]{$a$};
+  \node[above] at (1.2,0.55) {$q,\ L$};
+\end{tikzpicture}
+\figcaption{图 5-C13\quad 均匀带电细棒延长线上的电势}
+\end{center}
+
+\sol 取细棒左端为坐标原点，棒沿 $x$ 轴放置，电荷线密度 $\lambda=q/L$。在坐标 $x$ 处取电荷元 $\mathrm{d}q=\lambda\,\mathrm{d}x$，它到 $P$ 点（坐标 $L+a$）的距离为 $L+a-x$，在 $P$ 点产生的电势为
+\[
+  \mathrm{d}V=\frac{1}{4\pi\varepsilon_0}\frac{\mathrm{d}q}{L+a-x}
+  =\frac{q}{4\pi\varepsilon_0L}\frac{\mathrm{d}x}{L+a-x}.
+\]
+对整个细棒积分：
+\[
+  V=\int_0^L\frac{q}{4\pi\varepsilon_0L}\frac{\mathrm{d}x}{L+a-x}
+  =\frac{q}{4\pi\varepsilon_0L}\left[-\ln(L+a-x)\right]_0^L
+  =\frac{q}{4\pi\varepsilon_0L}\ln\frac{L+a}{a}.
+\]
+当 $a\gg L$ 时，$\ln\left(1+\dfrac La\right)\approx\dfrac La$，得
+\[
+  V\approx\frac{q}{4\pi\varepsilon_0 a},
+\]
+与点电荷的电势相同。
+
+\exac{5.10}（补充例题 7）真空中一半径为 $R$ 的半圆细环，均匀带电 $Q$。设无穷远处为电势零点，求圆心 $O$ 处的电势 $U_0$。若将一带电荷量为 $q$ 的点电荷从无穷远处移到圆心 $O$ 处，求电场力做的功 $W$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \draw[thick,fill=blue!8] (-1.4,0) arc (90:270:1.4);
+  \draw[dashed] (0,-1.6)--(0,1.6);
+  \fill (0,0) circle (1.1pt); \node[above right] at (0,0) {$O$};
+  \draw[->] (0,0)--(135:1.4) node[midway,above left]{$R$};
+  \node[above left] at (135:1.55) {$Q$};
+  \fill[red!70!black] (2.6,0) circle (2pt); \node[above] at (2.6,0) {$q$};
+  \draw[->,dashed] (2.6,0)--(0.15,0);
+  \node at (0,-1.9) {半圆细环位于左半平面，开口向右};
+\end{tikzpicture}
+\figcaption{图 5-C14\quad 半圆细环圆心处的电势}
+\end{center}
+
+\sol 半圆细环上所有电荷元到圆心 $O$ 的距离都等于 $R$。由电势叠加原理
+\[
+  U_0=\frac{1}{4\pi\varepsilon_0}\int\frac{\mathrm{d}q}{R}
+  =\frac{1}{4\pi\varepsilon_0R}\int\mathrm{d}q
+  =\frac{Q}{4\pi\varepsilon_0R}.
+\]
+取无穷远处电势为零，$U_\infty=0$。将点电荷 $q$ 从无穷远处移到圆心 $O$，电场力做功
+\[
+  W=qU_{\infty O}=q(U_\infty-U_0)
+  =-qU_0
+  =-\frac{qQ}{4\pi\varepsilon_0R}.
+\]
+若 $qQ>0$，电场力做负功，即需要外力克服排斥力做功 $\dfrac{qQ}{4\pi\varepsilon_0R}$。
+
+\exac{5.11}（补充例题 8）真空中有一均匀带电球面，半径为 $R$，总电荷量为 $Q$（$Q>0$）。今在球面上挖去一很小面积 $\mathrm{d}S$，设其余部分的电荷仍均匀分布，求挖去后球心处的电场强度和电势。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \fill[blue!12] (0,0) circle (1.4);
+  \draw[thick] (0,0) circle (1.4);
+  \fill[white] (1.4,0) ellipse (0.13 and 0.3);
+  \draw[red!70!black] (1.4,0) ellipse (0.13 and 0.3);
+  \node[right,red!70!black] at (1.65,0) {$\mathrm{d}S$};
+  \node[above] at (0,1.42) {$Q$};
+  \fill (0,0) circle (1pt); \node[below left] at (0,0) {$O$};
+  \draw[->] (0,0)--(135:1.4) node[midway,above left]{$R$};
+  \draw[->,dashed] (0,0)--(0.9,0);
+  \node[below] at (0.6,0) {$E$};
+\end{tikzpicture}
+\figcaption{图 5-C15\quad 球面挖去小面积 $\mathrm{d}S$ 后的球心场强}
+\end{center}
+
+\sol 完整均匀带电球面的电荷面密度为
+\[
+  \sigma=\frac{Q}{4\pi R^2}.
+\]
+挖去的小面积 $\mathrm{d}S$ 所带电荷量为
+\[
+  \mathrm{d}q=\sigma\,\mathrm{d}S
+  =\frac{Q\,\mathrm{d}S}{4\pi R^2}.
+\]
+完整球面在球心处的场强为零。设挖去的小面元在球心产生的场强为 $\mathrm{d}\boldsymbol{E}$，则剩余球面在球心产生的场强 $\boldsymbol{E}$ 满足
+\[
+  \boldsymbol{E}+\mathrm{d}\boldsymbol{E}=0
+  \quad\Longrightarrow\quad
+  \boldsymbol{E}=-\mathrm{d}\boldsymbol{E}.
+\]
+小面元在球心处的场强大小为
+\[
+  \mathrm{d}E=\frac{\mathrm{d}q}{4\pi\varepsilon_0R^2}
+  =\frac{Q\,\mathrm{d}S}{16\pi^2\varepsilon_0R^4},
+\]
+方向由小面元指向球心。故挖去后球心处场强大小为
+\[
+  E=\frac{Q\,\mathrm{d}S}{16\pi^2\varepsilon_0R^4},
+\]
+方向由球心指向小孔（小面元 $O$ 处）。
+
+电势是标量，可直接相减。完整球面在球心的电势为 $\dfrac{Q}{4\pi\varepsilon_0R}$，挖去的小面元在球心的电势为 $\dfrac{\mathrm{d}q}{4\pi\varepsilon_0R}$，故剩余球面在球心处的电势为
+\[
+  U=\frac{Q-\mathrm{d}q}{4\pi\varepsilon_0R}
+  =\frac{Q-\sigma\,\mathrm{d}S}{4\pi\varepsilon_0R}
+  =\frac{Q}{4\pi\varepsilon_0R}\left(1-\frac{\mathrm{d}S}{4\pi R^2}\right).
+\]
+
+\exac{5.12}（补充例题 9）已知一匀强电场的电场强度表达式为 $\boldsymbol{E}=(400\boldsymbol{i}+600\boldsymbol{j})\,\mathrm{V\cdot m^{-1}}$，求点 $a(3,2)$ 和点 $b(1,0)$ 间的电势差 $U_{ab}$。
+
+\sol 匀强电场中电势差与路径无关，取沿 $x$、$y$ 轴的折线路径积分。坐标以 $\mathrm{m}$ 为单位，由
+\[
+  U_{ab}=V_a-V_b=\int_a^b\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{l}
+  =E_x(x_b-x_a)+E_y(y_b-y_a)
+\]
+代入数据：
+\[
+  U_{ab}=400\times(1-3)+600\times(0-2)
+  =400\times(-2)+600\times(-2)
+  =-2000\,\mathrm{V}.
+\]
+即 $U_{ab}=-2000\,\mathrm{V}$，表明 $a$ 点电势比 $b$ 点低 $2000\,\mathrm{V}$（$V_b-V_a=2000\,\mathrm{V}$）。
+
+\subsection*{课件习题}
+
+\xitic{课5-8}（补充习题第 8 题）两个同心球面的半径分别为 $R_1$ 和 $R_2$（$R_1<R_2$），各自带有电荷 $Q_1$ 和 $Q_2$，求：（1）各区域电势的分布，并画出分布曲线；（2）两球面的电势差为多少？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[->] (0,0)--(3.4,0) node[right]{$r$};
+  \draw[->] (0,0)--(0,2.2) node[above]{$V$};
+  \draw[very thick] (0,1.55)--(1.0,1.55);
+  \draw[very thick] plot[smooth] coordinates {(1.0,1.55) (1.25,1.15) (1.8,0.75) (2.6,0.5) (3.15,0.38)};
+  \draw[dashed] (0,1.55)--(1.0,1.55);
+  \draw[dashed] (1.0,0)--(1.0,1.55);
+  \node[below] at (1.0,0) {$R_1$};
+  \draw[dashed] (2.1,0)--(2.1,0.6);
+  \node[below] at (2.1,0) {$R_2$};
+  \node[left] at (0,1.55) {\small $\dfrac{Q_1}{4\pi\varepsilon_0R_1}+\dfrac{Q_2}{4\pi\varepsilon_0R_2}$};
+  \node[left] at (0,0.5) {\small $O$};
+\end{tikzpicture}
+\figcaption{图 5-C16\quad 两同心带电球面的电势分布（取 $Q_1,Q_2>0$ 示意）}
+\end{center}
+
+\sol 设 $R_1<R_2$，内球面带电荷 $Q_1$，外球面带电荷 $Q_2$，取无穷远处为电势零点。由高斯定理，各区域场强为
+\[
+  E=
+  \begin{cases}
+    0, & r<R_1,\\[4pt]
+    \dfrac{Q_1}{4\pi\varepsilon_0r^2}, & R_1<r<R_2,\\[6pt]
+    \dfrac{Q_1+Q_2}{4\pi\varepsilon_0r^2}, & r>R_2.
+  \end{cases}
+\]
+（1）分段积分求电势：
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item $r>R_2$：
+  \[
+    V(r)=\int_r^\infty\frac{Q_1+Q_2}{4\pi\varepsilon_0r'^2}\,\mathrm{d}r'
+    =\frac{Q_1+Q_2}{4\pi\varepsilon_0r}.
+  \]
+  \item $R_1\le r\le R_2$：
+  \begin{equation*}
+  \begin{aligned}
+    V(r)&=\int_r^{R_2}\frac{Q_1}{4\pi\varepsilon_0r'^2}\,\mathrm{d}r'+V(R_2)\\
+    &=\frac{Q_1}{4\pi\varepsilon_0}\left(\frac1r-\frac1{R_2}\right)
+    +\frac{Q_1+Q_2}{4\pi\varepsilon_0R_2}\\
+    &=\frac{Q_1}{4\pi\varepsilon_0r}+\frac{Q_2}{4\pi\varepsilon_0R_2}.
+  \end{aligned}
+  \end{equation*}
+  \item $r<R_1$：球内场强为零，电势等于内球面上的电势，
+  \[
+    V(r)=V(R_1)=\frac{Q_1}{4\pi\varepsilon_0R_1}+\frac{Q_2}{4\pi\varepsilon_0R_2}.
+  \]
+\end{itemize}
+分布曲线如图 5-C16 所示：$r<R_1$ 段为水平直线，$R_1<r<R_2$ 与 $r>R_2$ 两段均按 $1/r$ 规律下降，在 $r=R_1$、$r=R_2$ 处连续。
+
+（2）两球面的电势差为
+\[
+  U_{12}=V(R_1)-V(R_2)
+  =\frac{Q_1}{4\pi\varepsilon_0R_1}+\frac{Q_2}{4\pi\varepsilon_0R_2}
+  -\frac{Q_1+Q_2}{4\pi\varepsilon_0R_2}
+  =\frac{Q_1}{4\pi\varepsilon_0}\left(\frac{1}{R_1}-\frac{1}{R_2}\right).
+\]
+外球面电荷 $Q_2$ 在空间产生的电势在内球面和外球面上相同，对两球面间的电势差无贡献。
+
+\xitic{课5-9}（补充习题第 9 题）一半径为 $R$ 的无限长带电细棒，其内部的电荷均匀分布，电荷体密度为 $\rho$，现在取棒表面为零电势，求空间电势分布并画出电势分布曲线。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[->] (0,-1.5)--(0,1.9) node[above]{$V$};
+  \draw[->] (0,0)--(3.3,0) node[right]{$r$};
+  \draw[very thick] plot[smooth,domain=0:1.0] (\x,{1.55*(1-\x*\x)});
+  \draw[very thick] plot[smooth,domain=1.0:3.1] (\x,{-0.75*ln(\x)});
+  \draw[dashed] (1.0,0)--(1.0,0.0);
+  \node[below] at (1.0,-0.12) {$R$};
+  \node[left] at (0,1.55) {\small $\dfrac{\rho R^2}{4\varepsilon_0}$};
+  \node[below] at (0,0) {$O$};
+\end{tikzpicture}
+\figcaption{图 5-C17\quad 均匀带电圆柱体（表面电势为零）的电势分布}
+\end{center}
+
+\sol 由高斯定理（见例 5.8 的方法），圆柱体内、外场强为
+\[
+  E=
+  \begin{cases}
+    \dfrac{\rho r}{2\varepsilon_0}, & r\le R,\\[6pt]
+    \dfrac{\rho R^2}{2\varepsilon_0r}, & r\ge R,
+  \end{cases}
+\]
+方向沿径向向外（$\rho>0$）。取棒表面 $r=R$ 处为电势零点，$V(R)=0$。
+
+（1）$r\le R$：
+\[
+  V(r)=\int_r^R E\,\mathrm{d}r'
+  =\int_r^R\frac{\rho r'}{2\varepsilon_0}\,\mathrm{d}r'
+  =\frac{\rho}{4\varepsilon_0}(R^2-r^2).
+\]
+棒轴线上 $r=0$ 处电势最高，$V(0)=\dfrac{\rho R^2}{4\varepsilon_0}$。
+
+（2）$r\ge R$：
+\[
+  V(r)=-\int_R^r E\,\mathrm{d}r'
+  =-\int_R^r\frac{\rho R^2}{2\varepsilon_0r'}\,\mathrm{d}r'
+  =-\frac{\rho R^2}{2\varepsilon_0}\ln\frac rR
+  =\frac{\rho R^2}{2\varepsilon_0}\ln\frac Rr.
+\]
+曲线如图 5-C17 所示：$r<R$ 段为开口向下的抛物线，$r=R$ 处 $V=0$，$r>R$ 段按对数规律下降并趋于 $-\infty$（因无限长带电体不能取无穷远为电势零点）。
+
+\xitic{课5-10}（补充习题第 10 题）一圆盘半径 $R=3.00\times10^{-2}\,\mathrm{m}$，圆盘均匀带电，电荷面密度 $\sigma=2.00\times10^{-5}\,\mathrm{C\cdot m^{-2}}$。（1）求轴线上的电势分布；（2）根据电场强度和电势梯度的关系求电场分布；（3）计算离盘心 $30.0\,\mathrm{cm}$ 处的电势和电场强度。
+
+\sol （1）把圆盘分成半径为 $r$、宽为 $\mathrm{d}r$ 的细圆环，环上电荷 $\mathrm{d}q=\sigma\cdot2\pi r\,\mathrm{d}r$。由例 5.9 的结果，该圆环在轴线上距盘心 $x$ 处产生的电势为
+\[
+  \mathrm{d}V=\frac{1}{4\pi\varepsilon_0}\frac{\sigma2\pi r\,\mathrm{d}r}{\sqrt{x^2+r^2}}
+  =\frac{\sigma}{2\varepsilon_0}\frac{r\,\mathrm{d}r}{\sqrt{x^2+r^2}}.
+\]
+积分得轴线上电势分布（$x\ge0$）
+\[
+  V(x)=\frac{\sigma}{2\varepsilon_0}\int_0^R\frac{r\,\mathrm{d}r}{\sqrt{x^2+r^2}}
+  =\frac{\sigma}{2\varepsilon_0}\left(\sqrt{x^2+R^2}-x\right).
+\]
+由对称性 $V(-x)=V(x)$，即一般地 $V(x)=\dfrac{\sigma}{2\varepsilon_0}\left(\sqrt{x^2+R^2}-|x|\right)$。在盘心 $x=0$ 处，$V_0=\dfrac{\sigma R}{2\varepsilon_0}$。
+
+（2）由 $\boldsymbol{E}=-\nabla V$，轴线上只有 $x$ 分量：
+\[
+  E_x=-\frac{\mathrm{d}V}{\mathrm{d}x}
+  =-\frac{\sigma}{2\varepsilon_0}\left(\frac{x}{\sqrt{x^2+R^2}}-1\right)
+  =\frac{\sigma}{2\varepsilon_0}\left(1-\frac{x}{\sqrt{x^2+R^2}}\right)\qquad(x\ge0).
+\]
+对于 $x<0$，由对称性 $E_x(-x)=-E_x(x)$，电场方向背离圆盘；统一写作
+\[
+  E_x=\frac{\sigma}{2\varepsilon_0}\,\mathrm{sgn}(x)
+  \left(1-\frac{|x|}{\sqrt{x^2+R^2}}\right).
+\]
+（3）$x=30.0\,\mathrm{cm}=0.300\,\mathrm{m}$ 处，$R=3.00\times10^{-2}\,\mathrm{m}$，$\sqrt{x^2+R^2}=\sqrt{0.300^2+0.0300^2}=0.3015\,\mathrm{m}$。系数
+\[
+  \frac{\sigma}{2\varepsilon_0}
+  =\frac{2.00\times10^{-5}}{2\times8.85\times10^{-12}}\,\mathrm{V\cdot m^{-1}}
+  \approx1.13\times10^{6}\,\mathrm{V\cdot m^{-1}}.
+\]
+\[
+  V=\frac{\sigma}{2\varepsilon_0}\left(\sqrt{x^2+R^2}-x\right)
+  \approx1.13\times10^6\times(0.3015-0.300)\,\mathrm{V}
+  \approx1.69\times10^{3}\,\mathrm{V}.
+\]
+\[
+\begin{aligned}
+  E&=\frac{\sigma}{2\varepsilon_0}\left(1-\frac{x}{\sqrt{x^2+R^2}}\right)\\
+  &\approx1.13\times10^6\times\left(1-\frac{0.300}{0.3015}\right)\,\mathrm{V\cdot m^{-1}}
+  \approx5.61\times10^{3}\,\mathrm{V\cdot m^{-1}}.
+\end{aligned}
+\]
+方向沿轴线背离圆盘。
+
+\xitic{课5-11}（补充习题第 11 题）两个很长的同轴圆柱面（$R_1=3.00\times10^{-2}\,\mathrm{m}$，$R_2=0.10\,\mathrm{m}$），带有等量异号的电荷，两者的电势差为 $450\,\mathrm{V}$，求：（1）圆柱面单位长度上带有多少电荷？（2）两圆柱面之间的电场强度。
+
+\sol 设内圆柱面带电荷 $+\lambda$，外圆柱面带电荷 $-\lambda$。由例 5.5 的结果，两圆柱面之间（$R_1<r<R_2$）的场强为
+\[
+  E=\frac{\lambda}{2\pi\varepsilon_0r}.
+\]
+两圆柱面间的电势差为
+\[
+  U=\int_{R_1}^{R_2}E\,\mathrm{d}r
+  =\frac{\lambda}{2\pi\varepsilon_0}\ln\frac{R_2}{R_1}.
+\]
+（1）由此解得单位长度电荷
+\[
+  \lambda=\frac{2\pi\varepsilon_0U}{\ln(R_2/R_1)}
+  =\frac{2\pi\times8.85\times10^{-12}\times450}{\ln(0.10/0.03)}\,\mathrm{C\cdot m^{-1}}
+  \approx2.08\times10^{-8}\,\mathrm{C\cdot m^{-1}}.
+\]
+（2）两圆柱面之间的电场强度随 $r$ 变化：
+\[
+  E(r)=\frac{\lambda}{2\pi\varepsilon_0r}
+  =\frac{U}{r\ln(R_2/R_1)}
+  =\frac{450}{1.204\,r}\,\mathrm{V\cdot m^{-1}}
+  \approx\frac{3.74\times10^{2}}{r}\,\mathrm{V\cdot m^{-1}}.
+\]
+在内圆柱面处（$r=R_1=0.0300\,\mathrm{m}$）：
+\[
+  E_1=\frac{450}{0.0300\times1.204}\,\mathrm{V\cdot m^{-1}}
+  \approx1.25\times10^{4}\,\mathrm{V\cdot m^{-1}};
+\]
+在外圆柱面处（$r=R_2=0.10\,\mathrm{m}$）：
+\[
+  E_2=\frac{450}{0.10\times1.204}\,\mathrm{V\cdot m^{-1}}
+  \approx3.74\times10^{3}\,\mathrm{V\cdot m^{-1}}.
+\]
+电场方向由内圆柱面垂直指向外圆柱面（内柱带正电时），大小与 $r$ 成反比。
+
+\xitic{课5-12}（补充习题第 12 题）在玻尔的氢原子模型中，电子沿半径为 $r=0.53\times10^{-10}\,\mathrm{m}$ 的圆周绕原子核旋转。（1）若把电子从原子中拉出来需要克服电场力作多少功？（2）电子的电离能为多少？
+
+\sol 原子核（质子）在电子轨道处产生的电势为
+\[
+  V=\frac{1}{4\pi\varepsilon_0}\frac{e}{r}
+  =\frac{9.0\times10^9\times1.60\times10^{-19}}{0.53\times10^{-10}}\,\mathrm{V}
+  \approx27.2\,\mathrm{V}.
+\]
+电子带电荷 $-e$，它在轨道上的电势能为
+\[
+  E_{\mathrm p}=-eV
+  =-1.60\times10^{-19}\times27.2\,\mathrm{J}
+  \approx-4.35\times10^{-18}\,\mathrm{J}
+  =-27.2\,\mathrm{eV}.
+\]
+（1）把电子从轨道缓慢移到无穷远处，电势能从 $E_{\mathrm p}=-27.2\,\mathrm{eV}$ 增加到零，电场力做功
+\[
+  W_{\mathrm{e}}=E_{\mathrm p,i}-E_{\mathrm p,f}
+  =-27.2\,\mathrm{eV}-0=-27.2\,\mathrm{eV},
+\]
+即电场力做负功。因此克服电场力做功为
+\[
+  W_{\text{against}}=-W_{\mathrm{e}}=27.2\,\mathrm{eV}
+  =4.35\times10^{-18}\,\mathrm{J}.
+\]
+（2）在玻尔模型中，电子做圆周运动的动能
+\[
+  E_{\mathrm k}=\frac12\frac{e^2}{4\pi\varepsilon_0r}
+  =13.6\,\mathrm{eV},
+\]
+原子总能量 $E=E_{\mathrm k}+E_{\mathrm p}=13.6\,\mathrm{eV}-27.2\,\mathrm{eV}=-13.6\,\mathrm{eV}$。电离能是把电子移到无穷远处并使其静止所需的最小能量：
+\[
+  E_{\mathrm{ion}}=0-E=-E=13.6\,\mathrm{eV}
+  =2.18\times10^{-18}\,\mathrm{J}.
+\]
+即克服电场力做功使电势能增加 $27.2\,\mathrm{eV}$，其中 $13.6\,\mathrm{eV}$ 由电子原有的动能提供，外界只需再提供 $13.6\,\mathrm{eV}$。
+
+\xitic{课5-S7}（课件 静电场环路定理与电势 单选题）下列说法正确的是（\quad）
+
+A. 电场场强为零的点，电势也一定为零\\
+B. 电场强度不为零的点，电势也一定不为零\\
+C. 电势为零的点，电场强度也一定为零\\
+D. 将一点电荷从 $A$ 点移到 $B$ 点，静电场做功为零，则 $A$、$B$ 两点电势必定相等
+
+\sol 选 D。电场力做功 $W_{AB}=q(V_A-V_B)$。当 $q\ne0$ 且 $W_{AB}=0$ 时，必有 $V_A=V_B$，D 正确。
+
+A、B、C 都把场强与电势混为一谈，二者大小之间没有必然联系。例如：均匀带电球面内部场强处处为零，但电势为 $\dfrac{Q}{4\pi\varepsilon_0R}\ne0$，故 A 错；电偶极子中垂面上电势为零，但场强不为零，故 C 错；$B$ 也可由“场强为零处电势可以不为零”及电势零点的任意性说明其不成立（如点电荷场中取某等势面为电势零点，则该面外场强不为零而电势有正有负，某些点场强不为零但电势可为零）。正确选项为 D。
+
+\xitic{课5-S8}（课件 静电场环路定理与电势 单选题）半径为 $R$、带电量为 $q$ 的均匀带电圆环，其环心处的电势大小为（\quad）
+
+A. $\dfrac{q}{4\pi\varepsilon_0R}$\qquad
+B. $\dfrac{q}{4\pi\varepsilon_0R^2}$\qquad
+C. $\dfrac{q^2}{4\pi\varepsilon_0R}$\qquad
+D. $0$
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.8]
+  \draw[thick,blue!60!black] (0,0) circle (1.1);
+  \fill (0,0) circle (1pt); \node[below left] at (0,0) {$O$};
+  \draw[->] (0,0)--(50:1.1) node[midway,above left]{$R$};
+  \node[above] at (0,1.15) {$q$};
+\end{tikzpicture}
+\figcaption{图 5-C18\quad 均匀带电圆环}
+\end{center}
+
+\sol 选 A。取无穷远处为电势零点，圆环上电荷元 $\mathrm{d}q$ 到环心 $O$ 的距离均为 $R$，由电势叠加原理
+\[
+  V_O=\int\frac{1}{4\pi\varepsilon_0}\frac{\mathrm{d}q}{R}
+  =\frac{1}{4\pi\varepsilon_0R}\int\mathrm{d}q
+  =\frac{q}{4\pi\varepsilon_0R}.
+\]
+注意区分：环心处电势不为零，而环心处电场强度为零（见课5-S2）。
+
+\xitic{课5-S9}（课件 静电场环路定理与电势 单选题）如图有一半径为 $R$、均匀带电 $Q$ 的球面，则空间电势 $V(r)$（$r$ 为空间某点到球心的距离）的变化曲线为（\quad）
+
+A. $r<R$ 时 $V$ 随 $r$ 线性增大，$r>R$ 时 $V$ 按 $1/r$ 减小\\
+B. $r<R$ 时 $V=\dfrac{Q}{4\pi\varepsilon_0R}$ 保持不变（水平直线），$r>R$ 时 $V$ 按 $1/r$ 减小，在 $r=R$ 处连续\\
+C. $r<R$ 时 $V=0$，$r=R$ 处跃变为 $\dfrac{Q}{4\pi\varepsilon_0R}$，$r>R$ 时按 $1/r$ 减小\\
+D. $r<R$ 时 $V$ 按 $1/r$ 发散，$r>R$ 时按 $1/r$ 减小，在 $r=R$ 处连续
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[->] (0,0)--(3.3,0) node[right]{$r$};
+  \draw[->] (0,0)--(0,2.0) node[above]{$V$};
+  \draw[very thick] (0,1.45)--(1.1,1.45);
+  \draw[very thick] plot[smooth] coordinates {(1.1,1.45) (1.35,1.05) (1.8,0.72) (2.5,0.48) (3.1,0.36)};
+  \draw[dashed] (0,1.45)--(1.1,1.45);
+  \draw[dashed] (1.1,0)--(1.1,1.45);
+  \node[below] at (1.1,0) {$R$};
+  \node[left] at (0,1.45) {\small $\dfrac{Q}{4\pi\varepsilon_0R}$};
+\end{tikzpicture}
+\figcaption{图 5-C19\quad 均匀带电球面的 $V$-$r$ 曲线}
+\end{center}
+
+\sol 选 B。由高斯定理，均匀带电球面内部（$r<R$）场强为零，外部（$r>R$）场强为 $\dfrac{Q}{4\pi\varepsilon_0r^2}$。内部场强为零说明内部电势处处相等；球面电势为 $\dfrac{Q}{4\pi\varepsilon_0R}$，故 $r<R$ 时
+\[
+  V(r)=\frac{Q}{4\pi\varepsilon_0R};
+\]
+$r>R$ 时
+\[
+  V(r)=\frac{Q}{4\pi\varepsilon_0r}.
+\]
+两式在 $r=R$ 处均给出 $\dfrac{Q}{4\pi\varepsilon_0R}$，电势连续。曲线应先为水平直线，后按 $1/r$ 衰减，即选项 B 的图形。
+
+\subsection*{作业题}
+
+\xiti{5-28}\hwtag（补充习题第 7 题）一个球形雨滴半径为 $0.40\,\mathrm{mm}$，带有电荷量 $1.6\,\mathrm{pC}$，它表面的电势有多大？两个这样的雨滴相遇后合并为一个较大的雨滴，这个雨滴表面的电势又是多大？
+
+\sol 球形雨滴的电荷分布在球面上，其表面电势为
+\[
+  V=\frac{1}{4\pi\varepsilon_0}\frac{q}{r}.
+\]
+代入 $q=1.6\times10^{-12}\,\mathrm{C}$、$r=0.40\times10^{-3}\,\mathrm{m}$：
+\[
+  V_1=\frac{8.99\times10^{9}\times1.6\times10^{-12}}{0.40\times10^{-3}}\,\mathrm{V}
+  \approx36\,\mathrm{V}.
+\]
+两雨滴合并时，电荷相加，体积相加。设合并后雨滴半径为 $R$，由体积守恒
+\[
+  \frac43\pi R^3=2\cdot\frac43\pi r^3
+  \;\Longrightarrow\;
+  R=2^{1/3}r.
+\]
+合并后总电荷为 $Q=2q$，表面电势为
+\[
+  V_2=\frac{1}{4\pi\varepsilon_0}\frac{2q}{R}
+  =\frac{1}{4\pi\varepsilon_0}\frac{2q}{2^{1/3}r}
+  =2^{2/3}V_1.
+\]
+代入 $V_1\approx36\,\mathrm{V}$：
+\[
+  V_2=2^{2/3}\times36\,\mathrm{V}
+  \approx1.587\times36\,\mathrm{V}
+  \approx57\,\mathrm{V}.
+\]
+故原来雨滴表面电势约 $36\,\mathrm{V}$，合并后约 $57\,\mathrm{V}$。
+
+\xiti{5-39}\hwtag 如图所示，在 $Oxy$ 平面上倒扣着半径为 $R$ 的半球面，在半球面上电荷均匀分布，其电荷面密度为 $\sigma$。点 $A$ 的坐标为 $(0,R/2)$，点 $B$ 的坐标为 $(3R/2,0)$，求电势差 $U_{AB}$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \fill[blue!12] (0,0) ellipse (1.25 and 0.45);
+  \draw[thick,blue!60!black] (0,0) ellipse (1.25 and 0.45);
+  \fill[blue!18] (-1.25,0) arc (180:0:1.25) -- cycle;
+  \draw[thick,blue!60!black] (-1.25,0) arc (180:0:1.25);
+  \draw[-{Stealth}] (-1.9,-0.35)--(2.1,-0.35) node[right]{$y$};
+  \draw[-{Stealth}] (0,-0.35)--(0,1.65) node[above]{$z$};
+  \fill (0,0) circle (1.1pt); \node[below] at (0,0) {$O$};
+  \fill (0,0.45) circle (1.1pt); \node[right] at (0,0.45) {$A$};
+  \fill (1.5,-0.35) circle (1.1pt); \node[below] at (1.5,-0.35) {$B$};
+  \draw[-{Stealth}] (0,0)--(1.25,0) node[midway,below]{$R$};
+\end{tikzpicture}
+\figcaption{题图 5-39\quad 倒扣在 $Oxy$ 平面上的均匀带电半球面}
+\end{center}
+
+\sol 设半球面的球心为 $O$，半径为 $R$，电荷面密度为 $\sigma$。将它补成一个完整的均匀带电球面（半径 $R$、电荷面密度 $\sigma$）。对 $Oxy$ 平面（$z=0$ 平面）上的任意点，半球面上每个面积元与下半球面上对应的镜像面积元到该点的距离相等。由对称性，半球面与该下半球面在该点产生的电势相等，故半球面在 $Oxy$ 平面上任意点产生的电势等于完整球面电势的一半。
+
+完整均匀带电球面总电荷 $Q=\sigma\cdot4\pi R^2$，其电势分布为：
+\[
+  V_{\text{full}}(r)=
+  \begin{cases}
+    \dfrac{Q}{4\pi\varepsilon_0R}=\dfrac{\sigma R}{\varepsilon_0}, & r\le R,\\[6pt]
+    \dfrac{Q}{4\pi\varepsilon_0r}=\dfrac{\sigma R^2}{\varepsilon_0r}, & r\ge R,
+  \end{cases}
+\]
+其中 $r$ 为场点到球心 $O$ 的距离。
+
+因此半球面在 $Oxy$ 平面上产生的电势为
+\[
+  V(r)=\frac12V_{\text{full}}(r)=
+  \begin{cases}
+    \dfrac{\sigma R}{2\varepsilon_0}, & r\le R,\\[6pt]
+    \dfrac{\sigma R^2}{2\varepsilon_0r}, & r\ge R.
+  \end{cases}
+\]
+点 $A(0,R/2)$ 到球心距离 $r_A=R/2<R$，所以
+\[
+  V_A=\frac{\sigma R}{2\varepsilon_0}.
+\]
+点 $B(3R/2,0)$ 到球心距离 $r_B=3R/2>R$，所以
+\[
+  V_B=\frac{\sigma R^2}{2\varepsilon_0\cdot(3R/2)}
+  =\frac{\sigma R}{3\varepsilon_0}.
+\]
+故电势差
+\[
+  U_{AB}=V_A-V_B
+  =\frac{\sigma R}{2\varepsilon_0}-\frac{\sigma R}{3\varepsilon_0}
+  =\frac{\sigma R}{6\varepsilon_0}.
+\]
+
+\section{知识点 8：等势面\quad 电场强度与电势梯度}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 等势面：电场中电势相等的点所构成的面。当电荷沿等势面移动时，电场力不做功（$\boldsymbol{E}\perp\mathrm{d}\boldsymbol{l}$）。
+  \item 等势面与电场线的关系：等势面与电场线处处垂直；电场线由高电势指向低电势。等势面越密集处电场强度越大；等势面不相交。
+  \item 电势沿任意方向的变化率与场强分量：$E_l=-\dfrac{\mathrm{d}V}{\mathrm{d}l}$。即场强沿任一方向 $l$ 的分量等于电势沿该方向变化率的负值。
+  \item 沿等势面法线方向（$\boldsymbol{e}_n$ 由低电势指向高电势）：
+  \[
+    E=-\frac{\mathrm{d}V}{\mathrm{d}l_n},
+    \qquad
+    \boldsymbol{E}=-\frac{\mathrm{d}V}{\mathrm{d}l_n}\boldsymbol{e}_n.
+  \]
+  负号表示 $\boldsymbol{E}$ 的方向与 $\boldsymbol{e}_n$ 相反，即由高电势指向低电势；$|\mathrm{d}V/\mathrm{d}l_n|$ 是电势空间变化率的最大值。
+  \item 直角坐标系中：
+  \[
+    E_x=-\frac{\partial V}{\partial x},\qquad
+    E_y=-\frac{\partial V}{\partial y},\qquad
+    E_z=-\frac{\partial V}{\partial z}.
+  \]
+  \[
+    \boldsymbol{E}=-\left(\frac{\partial V}{\partial x}\boldsymbol{i}
+    +\frac{\partial V}{\partial y}\boldsymbol{j}
+    +\frac{\partial V}{\partial z}\boldsymbol{k}\right).
+  \]
+  \item 电势梯度：$\mathrm{grad}\,V=\nabla V=\dfrac{\partial V}{\partial x}\boldsymbol{i}+\dfrac{\partial V}{\partial y}\boldsymbol{j}+\dfrac{\partial V}{\partial z}\boldsymbol{k}$；电场强度等于电势梯度的负值：$\boldsymbol{E}=-\mathrm{grad}\,V=-\nabla V$。
+  \item 计算思路：电势是标量，通常先求电势分布 $V(x,y,z)$，再求偏导数得场强各分量，常比直接对矢量 $\mathrm{d}\boldsymbol{E}$ 积分简便。
+  \item 常见对应关系：均匀电场中 $V$ 沿场强方向线性降低；点电荷电场中 $V\propto1/r$、$E\propto1/r^2$；均匀带电球面内部 $V$ 为常量、$E=0$。
+  \item 注意：$V$ 是标量，$E$ 是矢量；由 $V$ 求 $\boldsymbol{E}$ 时必须对坐标求偏导，并保留负号与各分量方向。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{5.12}（教材 \S5-7 例 1；课件 5-8 例 1）用电场强度与电势的关系，求均匀带电细圆环轴线上一点的电场强度。
+
+\sol 在第 5-6 节例 5.9 中，已求得均匀带电细圆环（半径 $R$、电荷 $q$）轴线上距环心 $x$ 处点 $P$ 的电势为
+\[
+  V=\frac{1}{4\pi\varepsilon_0}\frac{q}{\sqrt{x^2+R^2}}
+  =\frac{1}{4\pi\varepsilon_0}\frac{q}{(x^2+R^2)^{1/2}}.
+\]
+由对称性，轴线上电场强度只有 $x$ 分量。由 $E_x=-\dfrac{\partial V}{\partial x}$：
+\begin{equation*}
+\begin{aligned}
+  E=E_x
+  &=-\frac{\partial}{\partial x}
+  \left[\frac{1}{4\pi\varepsilon_0}\frac{q}{(x^2+R^2)^{1/2}}\right]\\
+  &=-\frac{q}{4\pi\varepsilon_0}\left(-\frac12\right)(x^2+R^2)^{-3/2}\cdot2x
+  =\frac{1}{4\pi\varepsilon_0}\frac{qx}{(x^2+R^2)^{3/2}}.
+\end{aligned}
+\end{equation*}
+即
+\[
+  \boldsymbol{E}=\frac{1}{4\pi\varepsilon_0}\frac{qx}{(x^2+R^2)^{3/2}}\boldsymbol{i}.
+\]
+该结果与第 5-2 节例 5.1 用场强叠加原理积分所得结果完全相同，但计算过程简便得多。这说明在电场计算中，先求标量电势再求梯度往往比直接作矢量积分更方便。
+
+\exa{5.13}（教材 \S5-7 例 2；课件 5-8 例 2）求电偶极子电场中任意一点 $A$ 的电势和电场强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[-{Stealth}] (-1.8,0)--(2.4,0) node[right]{$x$};
+  \draw[-{Stealth}] (0,-0.3)--(0,2.2) node[above]{$y$};
+  \fill (-0.7,0) circle (1.2pt); \node[below] at (-0.7,0) {$-q$};
+  \fill (0.7,0) circle (1.2pt); \node[below] at (0.7,0) {$+q$};
+  \fill (0,0) circle (1.2pt); \node[below] at (0,0) {$O$};
+  \coordinate (A) at (1.9,1.65);
+  \fill (A) circle (1.2pt); \node[right] at (A) {$A$};
+  \draw[dashed] (-0.7,0)--(A);
+  \draw[dashed] (0.7,0)--(A);
+  \draw[dashed] (0,0)--(A);
+  \node at (0.45,0.95) {$r_-$};
+  \node at (1.42,0.85) {$r_+$};
+  \node at (1.12,0.95) {$r$};
+  \draw (0.55,0) arc (0:41:0.55);
+  \node at (0.72,0.32) {$\theta$};
+  \draw[<->] (-0.7,-0.55)--(0.7,-0.55);
+  \node[below] at (0,-0.55) {$r_0$};
+\end{tikzpicture}
+\figcaption{图 5-37\quad 电偶极子电场中任意点 $A$ 的电势与场强}
+\end{center}
+
+\sol 如图 5-37，电偶极子的电偶极矩为 $p=qr_0$，方向由 $-q$ 指向 $+q$（沿 $x$ 轴正方向），中心为 $O$。点 $A$ 与 $+q$、$-q$ 同在 $Oxy$ 平面内，点 $A$ 到 $-q$、$+q$ 的距离分别为 $r_-$、$r_+$，到中心 $O$ 的距离为 $r$，$r$ 与 $x$ 轴（即 $\boldsymbol{p}$ 方向）的夹角为 $\theta$。
+
+（1）电势。$+q$ 和 $-q$ 在点 $A$ 的电势分别为
+\[
+  V_+=\frac{1}{4\pi\varepsilon_0}\frac{q}{r_+},
+  \qquad
+  V_-=-\frac{1}{4\pi\varepsilon_0}\frac{q}{r_-}.
+\]
+由电势叠加原理：
+\[
+  V=V_++V_-
+  =\frac{q}{4\pi\varepsilon_0}\left(\frac{1}{r_+}-\frac{1}{r_-}\right)
+  =\frac{q}{4\pi\varepsilon_0}\frac{r_--r_+}{r_+r_-}.
+\]
+对电偶极子，$r_0\ll r$，故近似有
+\[
+  r_--r_+\approx r_0\cos\theta,
+  \qquad
+  r_+r_-\approx r^2.
+\]
+代入得
+\begin{equation*}
+  V\approx\frac{q}{4\pi\varepsilon_0}\frac{r_0\cos\theta}{r^2}
+  =\frac{1}{4\pi\varepsilon_0}\frac{p\cos\theta}{r^2}.
+  \tag{1}
+\end{equation*}
+这表明，在电偶极子的电场中，远离电偶极子一点的电势与电偶极矩 $p$ 的大小成正比，与 $\cos\theta$ 成正比，与 $r^2$ 成反比。
+
+（2）电场强度。取电偶极子中心为原点、$\boldsymbol{p}$ 沿 $x$ 轴，则 $x=r\cos\theta$、$y=r\sin\theta$，式（1）可写成
+\[
+  V=\frac{p}{4\pi\varepsilon_0}\frac{x}{(x^2+y^2)^{3/2}}.
+\]
+由式（5-37）求偏导，得点 $A$ 处场强的 $x$、$y$ 分量：
+\[
+  E_x=-\frac{\partial V}{\partial x}
+  =-\frac{p}{4\pi\varepsilon_0}\frac{y^2-2x^2}{(x^2+y^2)^{5/2}},
+\]
+\[
+  E_y=-\frac{\partial V}{\partial y}
+  =\frac{p}{4\pi\varepsilon_0}\frac{3xy}{(x^2+y^2)^{5/2}}.
+\]
+于是点 $A$ 的电场强度大小为
+\begin{equation*}
+  E=\sqrt{E_x^2+E_y^2}
+  =\frac{p}{4\pi\varepsilon_0}
+  \frac{\sqrt{4x^2+y^2}}{(x^2+y^2)^2}.
+  \tag{2}
+\end{equation*}
+特例：
+当 $y=0$ 时，点 $A$ 在电偶极子的轴线上，
+\begin{equation*}
+  E=\frac{p}{4\pi\varepsilon_0}\frac{\sqrt{4x^2}}{x^4}
+  =\frac{1}{4\pi\varepsilon_0}\frac{2p}{x^3},
+  \tag{3}
+\end{equation*}
+方向沿 $x$ 轴（与 $\boldsymbol{p}$ 同向，$x>0$）。
+当 $x=0$ 时，点 $A$ 在电偶极子的中垂线上，
+\begin{equation*}
+  E=\frac{p}{4\pi\varepsilon_0}\frac{1}{y^3},
+  \tag{4}
+\end{equation*}
+方向与 $\boldsymbol{p}$ 相反。
+式（3）（4）与第 5-2 节由场强叠加原理所得结果相同。
+

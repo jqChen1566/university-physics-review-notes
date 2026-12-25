@@ -1,0 +1,70 @@
+% ============================================================
+%  style.sty — 大学物理（全一册）期末复习资料 公共样式
+%  配合科学出版社模板文档类 scipub.cls 使用（XeLaTeX 编译）
+%  文档类写法：\documentclass[ttf]{scipub}
+% ============================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{style}[2026/12/17 University Physics Final Review style (scipub)]
+
+% ---------- 宏包 ----------
+\RequirePackage{amsmath,amssymb,bm,mathtools}
+\RequirePackage{enumitem}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns,decorations.pathmorphing,decorations.markings,angles,quotes,3d,shapes.geometric,shapes.misc,backgrounds}
+\RequirePackage{booktabs}
+\RequirePackage{multicol}
+\RequirePackage{graphicx}
+
+% ---------- 超链接（hyperref 已由 scipub.cls 载入） ----------
+\pdfstringdefDisableCommands{\def\quad{ }}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!45!black,
+  urlcolor=blue!45!black,
+  citecolor=blue!45!black,
+  bookmarksnumbered=true,
+  bookmarksopen=true,
+  pdftitle={大学物理（全一册）期末复习资料}
+}
+
+% ---------- 目录与编号：章编号、知识点小节不编号 ----------
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+
+% ---------- 版式微调 ----------
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{2em}
+
+% ---------- 知识点“核心要点”框 ----------
+\newtcolorbox{keypoints}[1][核心要点]{
+  breakable,
+  enhanced,
+  colback=blue!4!white,
+  colframe=blue!45!black,
+  coltitle=white,
+  fonttitle=\bfseries,
+  boxrule=0.7pt,
+  arc=2mm,
+  left=2.5mm, right=2.5mm, top=1.5mm, bottom=1.5mm,
+  title={#1}
+}
+
+% ---------- 题头宏 ----------
+% 用法：\exa{1.1} 例题正文……  \xiti{1-5} 习题正文……
+\newcommand{\exa}[1]{\par\medskip\noindent\textcolor{blue!45!black}{\textbf{例\,#1}}\quad\ignorespaces}
+\newcommand{\xiti}[1]{\par\medskip\noindent\textcolor{green!40!black}{\textbf{习题\,#1}}\quad\ignorespaces}
+% 课件例题与课件习题（2026-12-25 新版增补）
+% 用法：\exac{1-1}（课件 1-1 例 2）……  \xitic{1}（课件补充习题第 1 题）……
+\newcommand{\exac}[1]{\par\medskip\noindent\textcolor{blue!45!black}{\textbf{课件例\,#1}}\quad\ignorespaces}
+\newcommand{\xitic}[1]{\par\medskip\noindent\textcolor{green!40!black}{\textbf{课件题\,#1}}\quad\ignorespaces}
+\newcommand{\sol}{\par\smallskip\noindent\textbf{解}\quad\ignorespaces}
+\newcommand{\analysis}{\par\smallskip\noindent\textbf{分析}\quad\ignorespaces}
+
+% ---------- 作业题标记（任课教师布置过的习题，考试重点） ----------
+% 用法：\xiti{1-19}\hwtag
+\newcommand{\hwtag}{\,\textcolor{red!65!black}{\small\textbf{（作业题）}}}
+
+% ---------- 插图辅助 ----------
+\newcommand{\figcaption}[1]{\par\vspace{-0.3em}{\centering\small #1\par}}
+\newcommand{\figlabel}[1]{{\small #1}}

@@ -1,0 +1,76 @@
+\documentclass[ttf]{scipub}
+\usepackage{style}
+
+\begin{document}
+
+\frontmatter
+
+\begin{titlepage}
+\thispagestyle{empty}
+\centering
+\vspace*{2.6cm}
+{\songti\sihao 大学物理（全一册）\par}
+\vspace{1.0cm}
+{\heiti\yihao 期末复习资料\par}
+\vspace{1.4cm}
+{\songti\xiaosi 课件例题详解\quad 教材例题详解\quad 课件习题详解\quad 作业题详解\par}
+\vfill
+{\songti\wuhao 2026 年 12 月\par}
+\vspace{1.0cm}
+\end{titlepage}
+
+\chapter*{编写说明}
+\addcontentsline{toc}{chapter}{编写说明}
+
+本资料为《大学物理（全一册）》期末复习用书，覆盖第 1 章至第 11 章。全书按章、按知识点组织，每个知识点包含核心要点、例题与习题详解。例题与习题均给出完整解答。
+
+\begin{itemize}[leftmargin=2em]
+  \item 第 12 至 15 章（气体动理论、热力学基础、相对论、量子物理）不在本资料范围。
+  \item 例题分为「教材例题」与「课件例题」：教材例题取自旧版上册（第 1 至 8 章）与下册（第 9 至 11 章）资料；课件例题取自任课教师课件正文中的例题以及各章补充例题。同一题目在多个课件文件中重复出现时只收录一次，并在题后注明出处。
+  \item 课件习题取自各章补充习题，另含课件正文中出现的课堂练习题；题号沿用课件原编号并加「课」字前缀，便于与课件对照。
+  \item 标注「作业题」的题目为旧版资料中任课教师布置过的平时作业，第 1 至 11 章共 41 道，按章列于「作业题索引」，解答含思路分析、完整步骤、关键结论与易错点。
+  \item 配有插图的题目优先用 TikZ 重绘；复杂原图保留课件切图。解答均经独立验算，数值、符号、方向与单位以最终结论为准。
+\end{itemize}
+
+\chapter*{作业题索引}
+\addcontentsline{toc}{chapter}{作业题索引}
+
+书中标注「作业题」的题目为任课教师布置过的平时作业，共 41 道，按章列于下表，供复习时优先安排。
+
+\begin{center}
+\begin{tabular}{cl}
+\toprule
+章 & 作业题编号 \\
+\midrule
+第 1 章 & 1-19，1-22，1-31 \\
+第 2 章 & 2-6，2-14，2-18，2-25 \\
+第 3 章 & 3-6，3-28，3-32 \\
+第 4 章 & 4-12，4-18，4-27，4-32 \\
+第 5 章 & 5-11，5-14，5-28，5-39 \\
+第 6 章 & 6-15，6-28，6-34 \\
+第 7 章 & 7-9，7-17，7-36 \\
+第 8 章 & 8-7，8-14，8-19，8-28 \\
+第 9 章 & 9-11，9-31，9-41 \\
+第 10 章 & 10-14，10-23，10-27，10-30 \\
+第 11 章 & 11-12，11-20，11-26，11-30，11-31，11-39 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\tableofcontents
+
+\mainmatter
+
+\input{chapters/ch01}
+\input{chapters/ch02}
+\input{chapters/ch03}
+\input{chapters/ch04}
+\input{chapters/ch05}
+\input{chapters/ch06}
+\input{chapters/ch07}
+\input{chapters/ch08}
+\input{chapters/ch09}
+\input{chapters/ch10}
+\input{chapters/ch11}
+
+\end{document}

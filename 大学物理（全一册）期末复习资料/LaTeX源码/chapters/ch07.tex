@@ -1,0 +1,1835 @@
+\chapter{恒定磁场}
+
+\section{知识点 1：电流\quad 电流密度}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 电流是由大量电荷作定向运动形成的。金属导体中的载流子是自由电子；电解质中的载流子可以是正、负离子。由带电粒子定向运动形成的电流称为传导电流；带电物体作机械运动形成的电流称为运流电流。
+  \item 规定正电荷从高电势向低电势移动的方向为电流的方向；金属中自由电子的定向移动方向与电流方向相反。电流是标量，不是矢量。
+  \item 电流：$I=\dfrac{\mathrm{d}q}{\mathrm{d}t}$。若电流不随时间变化，称为恒定电流。单位：安培（$\mathrm{A}$），$1\,\mathrm{A}=1\,\mathrm{C\cdot s^{-1}}$。
+  \item 电流密度 $\boldsymbol{j}$：矢量。方向为该点正电荷运动的方向；大小等于单位时间内通过该点附近垂直于正电荷运动方向的单位面积的电荷：
+  \[
+    j=\frac{\Delta I}{\Delta S\cos\alpha},
+    \qquad
+    \Delta I=\boldsymbol{j}\cdot\Delta\boldsymbol{S},
+    \qquad
+    I=\int_S\boldsymbol{j}\cdot\mathrm{d}\boldsymbol{S}.
+  \]
+  单位：$\mathrm{A\cdot m^{-2}}$。
+  \item 金属中电流的微观描述：自由电子数密度为 $n$、漂移速度为 $v_{\mathrm d}$ 时，
+  \[
+    I=nev_{\mathrm d}S,
+    \qquad
+    j=nev_{\mathrm d},
+  \]
+  漂移速度方向与电场强度（及电流密度）方向相反。漂移速率通常很小（约 $10^{-4}\,\mathrm{m\cdot s^{-1}}$ 量级）。
+  \item 电流线：仿照电场线用带箭头的曲线表示电流分布，电流线的疏密表示电流密度的大小。
+  \item 计算电流或电流密度时注意：$I=\int\boldsymbol{j}\cdot\mathrm{d}\boldsymbol{S}$ 中 $\mathrm{d}\boldsymbol{S}$ 的方向为所选面的法线方向；若 $\boldsymbol{j}$ 与法线成角 $\alpha$，则有效截面积为 $S\cos\alpha$。
+  \item 说明：教材中标 * 的“电流的连续性方程 恒定电流条件”及“欧姆定律的微分形式”属于选学内容，本资料不收录。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{7.1}（教材 \S7-1 例 1）（1）设每个铜原子贡献一个自由电子，问铜导线中自由电子的数密度为多少？（2）在一般家用线路中，容许的电流最大值为 $15\,\mathrm{A}$，铜导线的半径为 $0.81\,\mathrm{mm}$。试问在这种情况下，自由电子的漂移速率是多少？（3）若铜导线中电流密度是均匀的，则电流密度的值是多少？
+
+\sol （1）设铜的质量密度 $\rho=8.95\times10^{3}\,\mathrm{kg\cdot m^{-3}}$，摩尔质量 $M=63.5\times10^{-3}\,\mathrm{kg\cdot mol^{-1}}$，阿伏伽德罗常量 $N_{\mathrm A}=6.02\times10^{23}\,\mathrm{mol^{-1}}$。每个铜原子贡献一个自由电子，故自由电子数密度为
+\[
+  n=\frac{N_{\mathrm A}\rho}{M}
+  =\frac{6.02\times10^{23}\times8.95\times10^{3}}{63.5\times10^{-3}}\,\mathrm{m^{-3}}
+  \approx8.48\times10^{28}\,\mathrm{m^{-3}}.
+\]
+（2）铜导线半径 $r=0.81\,\mathrm{mm}=8.1\times10^{-4}\,\mathrm{m}$，横截面积
+\[
+  S=\pi r^2=\pi\times(8.1\times10^{-4})^2\,\mathrm{m^2}
+  \approx2.06\times10^{-6}\,\mathrm{m^2}.
+\]
+由 $I=nev_{\mathrm d}S$，自由电子的漂移速率为
+\[
+\begin{aligned}
+v_{\mathrm d}&=\frac{I}{enS}\\
+&=\frac{15}{1.60\times10^{-19}\times8.48\times10^{28}\times2.06\times10^{-6}}\,\mathrm{m\cdot s^{-1}}\\
+&\approx5.36\times10^{-4}\,\mathrm{m\cdot s^{-1}}
+\approx2\,\mathrm{m\cdot h^{-1}}.
+\end{aligned}
+\]
+（3）电流密度为
+\[
+  j=\frac{I}{S}
+  =\frac{15}{\pi\times(8.1\times10^{-4})^2}\,\mathrm{A\cdot m^{-2}}
+  \approx7.28\times10^{6}\,\mathrm{A\cdot m^{-2}}.
+\]
+可见自由电子定向漂移的速率非常小（比蜗牛爬行还慢），而电流密度可达 $10^{6}\,\mathrm{A\cdot m^{-2}}$ 量级，这是因为自由电子数密度极大。
+
+\subsection*{课件习题}
+
+\xitic{课7-S1}（课件 7-1 课堂单选）两根截面不相同而材料相同的金属导体 A、B 如图所示串接在一起，则通过它们的电流密度关系正确的是（\quad）
+
+A.\ $J_A>J_B$\qquad B.\ $J_A<J_B$\qquad C.\ $J_A=J_B$\qquad D.\ 不知长度，无法判断
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (-2.2,0)--(-0.9,0);
+  \draw[thick] (-2.2,0.25)--(-0.9,0.25);
+  \draw[thick] (-2.2,0.125) ellipse (0.08 and 0.125);
+  \draw[thick] (-0.9,-0.35)--(1.6,-0.35);
+  \draw[thick] (-0.9,0.6)--(1.6,0.6);
+  \draw[thick] (-0.9,0.125) ellipse (0.18 and 0.475);
+  \draw[thick] (1.6,0.125) ellipse (0.18 and 0.475);
+  \node[above] at (-1.55,0.42) {$A$};
+  \node[above] at (0.4,0.72) {$B$};
+  \draw[<->] (-2.2,-0.75)--(1.6,-0.75) node[midway,below]{$U$};
+\end{tikzpicture}
+\figcaption{图 课7-S1\quad 串联的两段不同截面导体}
+\end{center}
+
+\sol 答案 A。两导体串联，电流处处相等，$I_A=I_B=I$。由电流密度 $J=I/S$，A 的截面积较小（$S_A<S_B$），故 $J_A>J_B$。电流密度与导体长度无关；材料相同仅说明两段导体的电导率相同，只影响电阻与电压分配，不改变电流密度的比较，D 错。
+
+\section{知识点 2：电源\quad 电动势}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 维持恒定电流需要恒定电势差；仅靠静电力和导体无法维持，必须依靠非静电力把正电荷从负极板经电源内部移到正极板，这种提供非静电力的装置称为电源。
+  \item 非静电电场强度 $\boldsymbol{E}_{\mathrm k}$：作用在单位正电荷上的非静电力；在电源内部 $\boldsymbol{E}_{\mathrm k}$ 的方向与静电场 $\boldsymbol{E}$ 的方向相反（由负极指向正极）。
+  \item 电动势：单位正电荷绕闭合回路一周时非静电力所做的功，
+  \[
+    \mathcal{E}=\frac{W}{q}=\oint_l\boldsymbol{E}_{\mathrm k}\cdot\mathrm{d}\boldsymbol{l}
+    =\int_{\mbox{内}}\boldsymbol{E}_{\mathrm k}\cdot\mathrm{d}\boldsymbol{l}.
+  \]
+  \item 电动势的方向：规定为电源内部电势升高的方向，即从负极经电源内部到正极的方向。电动势是标量，单位与电势相同（$\mathrm{V}$）。
+  \item 物理意义：电动势是描述电源把其他形式能量转化为电能本领的物理量；其大小只取决于电源本身的性质（如化学组成、结构等），与外电路无关。
+  \item 闭合回路中，电源的非静电力做正功，把非静电能转化为电能；外电路中静电力做功，把电能转化为其他形式能量。
+  \item 注意区分：电动势 $\mathcal{E}$ 与静电场强度 $\boldsymbol{E}$ 无关；电动势的积分是除静电力外的非静电力做功，不是静电场环流（静电场环流恒为零）。
+\end{itemize}
+\end{keypoints}
+
+\section{知识点 3：磁场\quad 磁感强度}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 磁场：存在于运动电荷（电流）周围空间的一种特殊物质；磁铁、电流、运动电荷之间的相互作用都是通过磁场传递的。
+  \item 磁感强度 $\boldsymbol{B}$ 的定义：从磁场对运动电荷的作用力引入。正电荷 $q$ 以速度 $\boldsymbol{v}$ 经过磁场中某点：
+  （1）若不受磁场力（$\boldsymbol{F}=0$），则规定此时 $\boldsymbol{v}$ 的方向为 $\boldsymbol{B}$ 的方向（与小磁针 N 极指向一致）；
+  （2）当 $\boldsymbol{v}\perp\boldsymbol{B}$ 时磁场力最大，$B=\dfrac{F_{\perp}}{qv}$。
+  \item 磁场力（洛伦兹磁场力）：
+  \[
+    \boldsymbol{F}=q\boldsymbol{v}\times\boldsymbol{B},
+  \qquad
+    F=qvB\sin\theta,
+  \]
+  $\theta$ 为 $\boldsymbol{v}$ 与 $\boldsymbol{B}$ 的夹角。当 $\boldsymbol{v}\parallel\boldsymbol{B}$（$\theta=0$ 或 $\pi$）时 $\boldsymbol{F}=0$；当 $\boldsymbol{v}\perp\boldsymbol{B}$ 时 $\boldsymbol{F}$ 最大且 $\boldsymbol{F}=\boldsymbol{v}\times\boldsymbol{B}\,q$，方向由右手螺旋定则确定。
+  \item 洛伦兹力始终垂直于 $\boldsymbol{v}$，故磁场力不做功，只改变速度方向，不改变速率。
+  \item 磁感强度单位：特斯拉（$\mathrm{T}$），$1\,\mathrm{T}=1\,\mathrm{N\cdot A^{-1}\cdot m^{-1}}=1\,\mathrm{N\cdot s\cdot C^{-1}\cdot m^{-1}}$。
+  \item 磁感强度是矢量，是空间位置的函数；某区域内各点 $\boldsymbol{B}$ 大小相等、方向相同则为均匀磁场，否则为非均匀磁场。
+  \item 运动电荷在磁场中的受力与电荷正负有关：正电荷受力沿 $\boldsymbol{v}\times\boldsymbol{B}$ 方向，负电荷受力反向。
+\end{itemize}
+\end{keypoints}
+
+\section{知识点 4：毕奥-萨伐尔定律及其应用\quad 磁矩}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 电流元 $I\mathrm{d}\boldsymbol{l}$：把载流导线分成许多线元，电流 $I$ 与线元矢量 $\mathrm{d}\boldsymbol{l}$ 的乘积；$\mathrm{d}\boldsymbol{l}$ 的方向取电流流向。
+  \item 毕奥-萨伐尔定律：真空中电流元 $I\mathrm{d}\boldsymbol{l}$ 在距其 $\boldsymbol{r}$ 处激发的磁感强度为
+  \[
+    \mathrm{d}\boldsymbol{B}=\frac{\mu_0}{4\pi}\frac{I\mathrm{d}\boldsymbol{l}\times\boldsymbol{e}_r}{r^2}
+    =\frac{\mu_0}{4\pi}\frac{I\mathrm{d}\boldsymbol{l}\times\boldsymbol{r}}{r^3},
+  \]
+  大小 $\mathrm{d}B=\dfrac{\mu_0}{4\pi}\dfrac{I\mathrm{d}l\sin\theta}{r^2}$；方向垂直于 $\mathrm{d}\boldsymbol{l}$ 与 $\boldsymbol{r}$ 所决定的平面，由右手螺旋定则（$\mathrm{d}\boldsymbol{l}\times\boldsymbol{r}$）确定。
+  \item 真空磁导率 $\mu_0=4\pi\times10^{-7}\,\mathrm{N\cdot A^{-2}}$（或 $\mathrm{T\cdot m\cdot A^{-1}}$）。
+  \item 磁场叠加原理：任意载流导线在点 $P$ 的磁场为各电流元磁场的矢量和：
+  \[
+    \boldsymbol{B}=\int\mathrm{d}\boldsymbol{B}
+    =\int_l\frac{\mu_0 I}{4\pi}\frac{\mathrm{d}\boldsymbol{l}\times\boldsymbol{e}_r}{r^2}.
+  \]
+  \item 载流长直导线的磁场：
+  \[
+    B=\frac{\mu_0I}{4\pi r_0}(\cos\theta_1-\cos\theta_2)
+  \]
+  （$\theta_1,\theta_2$ 为始、末端电流方向与到场点矢径的夹角）。无限长直导线：$B=\dfrac{\mu_0I}{2\pi r_0}$。
+  \item 圆形载流导线轴线上的磁场：
+  \[
+    B=\frac{\mu_0IR^2}{2(R^2+x^2)^{3/2}},
+  \]
+  方向沿轴线，与电流成右手螺旋关系。圆心处 $B=\dfrac{\mu_0I}{2R}$；远处 $x\gg R$ 时 $B\approx\dfrac{\mu_0IR^2}{2x^3}=\dfrac{\mu_0m}{2\pi x^3}$。
+  \item 载流直螺线管轴线上的磁场：
+  \[
+    B=\frac{\mu_0nI}{2}(\cos\beta_2-\cos\beta_1),
+  \]
+  $n=N/l$ 为单位长度匝数。无限长螺线管内部 $B=\mu_0nI$，端部 $B=\dfrac12\mu_0nI$，外部 $B\approx0$。
+  \item 磁矩：平面载流线圈的磁矩 $\boldsymbol{m}=IS\boldsymbol{e}_n$，$S$ 为线圈面积，$\boldsymbol{e}_n$ 为线圈平面正法线单位矢量，其方向与电流流向满足右手螺旋定则；$m$ 的大小为 $IS$，单位 $\mathrm{A\cdot m^2}$。
+  \item 解题步骤：取电流元 → 由毕奥-萨伐尔定律写出 $\mathrm{d}\boldsymbol{B}$ → 由对称性分析确定积分分量 → 统一变量积分；注意各电流元的磁场方向。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{7.2}（教材 \S7-4 例 1）载流长直导线的磁场。在真空中有一通有电流 $I$ 的长直导线 CD，试求此长直导线附近任意一点 $P$ 处的磁感强度 $\boldsymbol{B}$。已知点 $P$ 与长直导线间的垂直距离为 $r_0$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick,-{Stealth}] (0,-1.9) -- (0,1.9) node[above]{$z$};
+  \node[below] at (0,-1.9) {$C$};
+  \node[above] at (0.15,1.9) {$D$};
+  \node[left] at (0,0.9) {$I$};
+  \draw[-{Stealth}] (0,0.1)--(0,-0.3);
+  \draw[-{Stealth}] (0,0)--(2.4,0) node[right]{$y$};
+  \fill (1.5,0) circle (1.1pt); \node[below] at (1.5,0) {$P$};
+  \draw[dashed] (0,1.0)--(1.5,0);
+  \node at (0.55,0.75) {$r$};
+  \draw[dashed] (0,0)--(1.5,0) node[midway,below]{$r_0$};
+  \draw (0,0.35) arc (90:145:0.35);
+  \node at (-0.2,0.35) {$\theta$};
+  \fill (0,1.0) circle (1pt);
+  \draw[-{Stealth}] (0,1.0)--(0,0.6);
+  \node[left] at (0,0.35) {$\mathrm{d}z$};
+  \draw[-{Stealth},blue!60!black] (1.5,0)--(1.5,-0.8) node[below]{$\mathrm{d}\boldsymbol{B}$};
+  \node[below left] at (0,0) {$O$};
+\end{tikzpicture}
+\figcaption{图 7-12\quad 载流长直导线的磁场}
+\end{center}
+
+\sol 选取图示坐标系：$z$ 轴沿载流长直导线 CD，$y$ 轴通过场点 $P$，$O$ 为 $y$ 轴与导线的垂足。在导线 $z$ 处取电流元 $I\mathrm{d}z\,\boldsymbol{k}$，它到 $P$ 的矢量为 $\boldsymbol{r}$，大小为 $r=r_0/\sin\theta$。由毕奥-萨伐尔定律，此电流元在 $P$ 点产生的磁感强度大小为
+\[
+  \mathrm{d}B=\frac{\mu_0}{4\pi}\frac{I\mathrm{d}z\sin\theta}{r^2},
+\]
+方向垂直于 $z$ 轴与 $\boldsymbol{r}$ 所构成的平面（$yOz$ 平面），沿 $x$ 轴负方向。各电流元在 $P$ 点产生的 $\mathrm{d}\boldsymbol{B}$ 方向均相同，故
+\[
+  B=\int\mathrm{d}B=\frac{\mu_0I}{4\pi}\int_{CD}\frac{\mathrm{d}z\sin\theta}{r^2}.
+\]
+由几何关系
+\[
+  z=-r_0\cot\theta,\qquad r=\frac{r_0}{\sin\theta},
+\]
+求微分得
+\[
+  \mathrm{d}z=\frac{r_0}{\sin^2\theta}\mathrm{d}\theta,
+\]
+于是
+\[
+  \mathrm{d}z\sin\theta/r^2
+  =\frac{r_0\mathrm{d}\theta}{\sin^2\theta}\sin\theta
+  \cdot\frac{\sin^2\theta}{r_0^2}
+  =\frac{\sin\theta}{r_0}\mathrm{d}\theta.
+\]
+代入积分，积分限由导线两端 C、D 对应的 $\theta_1$、$\theta_2$ 确定：
+\[
+  B=\frac{\mu_0I}{4\pi r_0}\int_{\theta_1}^{\theta_2}\sin\theta\,\mathrm{d}\theta
+  =\frac{\mu_0I}{4\pi r_0}(\cos\theta_1-\cos\theta_2).
+\]
+$\theta_1$、$\theta_2$ 分别为直导线始点 C、终点 D 处电流流向与该处到 $P$ 的矢径 $\boldsymbol{r}$ 间的夹角，方向沿 $x$ 轴负向（由图和右手螺旋定则确定）。
+
+若载流长直导线可视为“无限长”，则 $\theta_1=0$、$\theta_2=\pi$，得
+\[
+  B=\frac{\mu_0I}{2\pi r_0}.
+\]
+即无限长载流直导线附近的磁感强度与电流 $I$ 成正比，与场点到导线的垂直距离 $r_0$ 成反比；磁感线是以导线为轴、与导线垂直的同心圆，方向由右手螺旋定则确定。
+
+\exa{7.3}（教材 \S7-4 例 2）圆形载流导线轴线上的磁场。设在真空中，有一半径为 $R$ 的载流导线，通过的电流为 $I$，这通常称为圆电流。试求通过圆心并垂直于圆形导线平面的轴线上任意点 $P$ 处的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) ellipse (0.5 and 1.4);
+  \fill (0,0) circle (1.1pt); \node[below left] at (0,0) {$O$};
+  \draw[dashed] (0,0)--(0.5,0) node[midway,above]{$R$};
+  \draw[-{Stealth}] (0,0)--(4.1,0) node[right]{$x$};
+  \fill (3.3,0) circle (1.1pt); \node[below] at (3.3,0) {$P$};
+  \node[below] at (1.65,0) {$x$};
+  \coordinate (dl) at (0.05,1.4);
+  \fill (dl) circle (1pt); \node[above] at (dl) {$I\mathrm{d}l$};
+  \draw[dashed] (dl)--(3.3,0) node[midway,above right=-1pt]{$r$};
+  \draw[-{Stealth},thick,blue!60!black] (3.3,0)--++(-55:0.9) node[below right]{$\mathrm{d}\boldsymbol{B}$};
+  \draw[-{Stealth}] (3.3,0)--++(0:0.7) node[below]{$\mathrm{d}B_x$};
+  \draw[-{Stealth}] (3.3,0)--++(-90:0.6) node[below]{$\mathrm{d}B_\perp$};
+  \node at (2.55,0.28) {$\alpha$};
+\end{tikzpicture}
+\figcaption{图 7-13\quad 圆电流轴线上的磁场}
+\end{center}
+
+\sol 取圆心 $O$ 为原点，$x$ 轴沿圆导线平面法线并通过点 $P$。在圆形导线上任取电流元 $I\mathrm{d}\boldsymbol{l}$，它到 $P$ 的矢量为 $\boldsymbol{r}$，大小为 $r=\sqrt{R^2+x^2}$。由于 $\mathrm{d}\boldsymbol{l}\perp\boldsymbol{r}$（$\theta=90^\circ$），该电流元在 $P$ 点激发的磁感强度大小为
+\[
+  \mathrm{d}B=\frac{\mu_0}{4\pi}\frac{I\mathrm{d}l}{r^2},
+\]
+方向垂直于 $\mathrm{d}\boldsymbol{l}$ 与 $\boldsymbol{r}$ 所决定的平面，与 $x$ 轴夹角为 $\alpha$（$\cos\alpha=R/r$）。
+
+将 $\mathrm{d}\boldsymbol{B}$ 分解为沿 $x$ 轴的分量 $\mathrm{d}B_x=\mathrm{d}B\cos\alpha$ 和垂直于 $x$ 轴的分量 $\mathrm{d}B_\perp=\mathrm{d}B\sin\alpha$。由圆电流关于 $x$ 轴的对称性，直径两端对称的电流元产生的 $\mathrm{d}B_\perp$ 大小相等、方向相反，互相抵消，即
+\[
+  \int\mathrm{d}B_\perp=0.
+\]
+所有电流元的 $\mathrm{d}B_x$ 方向相同（沿 $x$ 轴正向），故
+\[
+  B=\int_l\mathrm{d}B_x
+  =\int_l\frac{\mu_0}{4\pi}\frac{I\mathrm{d}l}{r^2}\cos\alpha
+  =\frac{\mu_0I}{4\pi}\frac{R}{r^3}\int_0^{2\pi R}\mathrm{d}l
+  =\frac{\mu_0I}{2}\frac{R^2}{(R^2+x^2)^{3/2}}.
+\]
+方向沿 $x$ 轴正向（由右手螺旋定则确定：右手四指顺电流方向弯曲，大拇指指向磁场方向）。
+
+讨论：
+（1）圆心处 $x=0$：
+\[
+  B=\frac{\mu_0I}{2R}.
+\]
+（2）远处 $x\gg R$：
+\[
+  B\approx\frac{\mu_0IR^2}{2x^3}
+  =\frac{\mu_0}{2\pi}\frac{IS}{x^3}
+  =\frac{\mu_0}{2\pi}\frac{m}{x^3},
+\]
+其中 $m=IS=I\pi R^2$ 为圆电流的磁矩。写成矢量形式 $\boldsymbol{B}=\dfrac{\mu_0}{2\pi}\dfrac{\boldsymbol{m}}{x^3}$。
+
+\exa{7.4}（教材 \S7-4 例 3）载流直螺线管内部的磁场。如图 7-15 所示，有一长为 $l$、半径为 $R$ 的载流密绕直螺线管，螺线管的总匝数为 $N$，通有电流 $I$。设把螺线管放在真空中，求管内轴线上一点处的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) ellipse (0.42 and 0.95);
+  \draw[thick] (3.6,0) ellipse (0.42 and 0.95);
+  \draw[thick] (-0.42,-0.95)--(0.42,-0.95);
+  \draw[thick] (3.6,-0.95)--(4.02,-0.95);
+  \draw[thick] (-0.42,0.95)--(0.42,0.95);
+  \draw[thick] (3.6,0.95)--(4.02,0.95);
+  \foreach \x in {0.5,0.9,1.3,1.7,2.1,2.5,2.9,3.3}
+    \draw[thick] (\x,-0.95)--(\x,0.95);
+  \draw[-{Stealth}] (-1.0,0)--(5.0,0) node[right]{$x$};
+  \fill (1.8,0) circle (1.1pt); \node[below] at (1.8,0) {$P$};
+  \node[above] at (0.2,1.15) {$R$};
+  \node[below] at (1.8,-1.35) {$l$};
+  \draw[-{Stealth},blue!60!black] (2.2,0.25)--(2.9,0.25) node[right]{$\boldsymbol{B}$};
+\end{tikzpicture}
+\figcaption{图 7-15\quad 载流直螺线管}
+\end{center}
+
+\sol 由于线圈密绕，每匝线圈可近似看成闭合圆电流。轴线上点 $P$ 的磁场为各圆电流磁场的叠加。
+
+以点 $P$ 为坐标原点，轴线为 $x$ 轴。在距 $P$ 为 $x$ 处取长为 $\mathrm{d}x$ 的一小段螺线管，其匝数为 $\mathrm{d}N=\dfrac{N}{l}\mathrm{d}x=n\,\mathrm{d}x$（$n=N/l$ 为单位长度匝数），相当于一个电流为 $In\,\mathrm{d}x$ 的圆电流。由例 7.3，它在 $P$ 点产生的磁感强度为
+\[
+  \mathrm{d}B=\frac{\mu_0}{2}\frac{R^2 In\,\mathrm{d}x}{(R^2+x^2)^{3/2}}.
+\]
+各小段在 $P$ 点产生的磁场方向均沿 $x$ 轴正向，故
+\[
+  B=\int_{x_1}^{x_2}\mathrm{d}B
+  =\frac{\mu_0nI}{2}\int_{x_1}^{x_2}\frac{R^2\,\mathrm{d}x}{(R^2+x^2)^{3/2}}.
+\]
+引入角变量 $\beta$：$\beta$ 为轴线上点 $P$ 到各小段线圈的连线与 $x$ 轴间的夹角。由几何关系
+\[
+  x=R\cot\beta,\qquad
+  R^2+x^2=R^2\csc^2\beta,\qquad
+  \mathrm{d}x=-R\csc^2\beta\,\mathrm{d}\beta.
+\]
+代入积分：
+\[
+  B=-\frac{\mu_0nI}{2}\int_{\beta_1}^{\beta_2}\sin\beta\,\mathrm{d}\beta
+  =\frac{\mu_0nI}{2}(\cos\beta_2-\cos\beta_1).
+\]
+讨论：
+（1）若点 $P$ 在管内轴线中点，$\beta_1=\pi-\beta_2$，$\cos\beta_1=-\cos\beta_2$，且 $\cos\beta_2=\dfrac{l/2}{\sqrt{(l/2)^2+R^2}}$，则
+\[
+  B=\mu_0nI\cos\beta_2
+  =\frac{\mu_0nI}{2}\frac{l}{\sqrt{l^2/4+R^2}}.
+\]
+当 $l\gg R$ 时，$B\approx\mu_0nI$。
+（2）对无限长螺线管，$\beta_1=\pi$，$\beta_2=0$，由上式得
+\[
+  B=\mu_0nI.
+\]
+管内为非轴线处磁场也与轴线上相等，为均匀磁场；管外磁场为零。
+（3）若点 $P$ 在半无限长螺线管端面处，$\beta_1=\pi/2$，$\beta_2=0$（或 $\beta_1=\pi$，$\beta_2=\pi/2$），得
+\[
+  B=\frac12\mu_0nI.
+\]
+即端面处磁感强度只有管内中部的一半。
+
+\subsection*{课件例题}
+
+\exac{7.1}（课件 7-4 例）如图所示，电流元 $I\mathrm{d}\boldsymbol{l}$ 位于半径为 $R$ 的圆周中心，方向向上；圆周上 8 个点等分圆周，点 1 在正上方、3 在正右方、5 在正下方、7 在正左方。判断各点由该电流元产生的磁感强度 $\mathrm{d}\boldsymbol{B}$ 的方向和大小。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[dashed] (0,0) circle (1.5);
+  \foreach \a/\n in {90/1,45/2,0/3,-45/4,-90/5,-135/6,180/7,135/8} {
+    \draw[dashed] (0,0)--(\a:1.5);
+    \node at (\a:1.76) {\small $\n$};
+    \fill (\a:1.5) circle (1.4pt);
+  }
+  \draw[->,very thick,red!70!black] (0,0)--(0,0.78) node[right]{$I\mathrm{d}\boldsymbol{l}$};
+  \node at (0.35,-0.5) {$R$};
+\end{tikzpicture}
+\figcaption{图 课7-1\quad 电流元与圆周上 8 个场点}
+\end{center}
+
+\sol 由毕奥-萨伐尔定律 $\mathrm{d}\boldsymbol{B}=\dfrac{\mu_0}{4\pi}\dfrac{I\mathrm{d}\boldsymbol{l}\times\boldsymbol{r}}{r^3}$，大小为 $\mathrm{d}B=\dfrac{\mu_0}{4\pi}\dfrac{I\mathrm{d}l\sin\theta}{R^2}$，其中 $\theta$ 为 $\mathrm{d}\boldsymbol{l}$ 与矢径 $\boldsymbol{r}$ 的夹角；方向垂直于 $\mathrm{d}\boldsymbol{l}$ 与 $\boldsymbol{r}$ 所确定的平面，由右手螺旋定则确定。
+
+（1）点 1、5 位于电流元的延长线上，$\theta=0$ 或 $\pi$，$\sin\theta=0$，故 $\mathrm{d}B=0$。
+
+（2）点 3、7 的矢径与 $\mathrm{d}\boldsymbol{l}$ 垂直，$\theta=\pi/2$，故
+\[
+  \mathrm{d}B=\frac{\mu_0}{4\pi}\frac{I\mathrm{d}l}{R^2}.
+\]
+点 3 在电流元右侧，$\mathrm{d}\boldsymbol{l}\times\boldsymbol{r}$ 垂直纸面向里（$\otimes$）；点 7 在左侧，垂直纸面向外（$\odot$）。
+
+（3）点 2、4、6、8 的矢径与 $\mathrm{d}\boldsymbol{l}$ 成 $45^\circ$ 或 $135^\circ$，故
+\[
+  \mathrm{d}B=\frac{\mu_0}{4\pi}\frac{I\mathrm{d}l}{R^2}\sin45^\circ
+  =\frac{\sqrt2\,\mu_0I\mathrm{d}l}{8\pi R^2}.
+\]
+方向：点 2、4 垂直纸面向里，点 6、8 垂直纸面向外。
+
+\exac{7.2}（补充例题 第 1 题）如图所示，一圆形导线被两个接头分为圆心角为 $\theta$ 的小弧和圆心角为 $2\pi-\theta$ 的大弧，两支路并联后接在右侧电源上。小弧中电流为 $I_1$，大弧中电流为 $I_2$，圆半径为 $R$。求环心 $O$ 处的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=1.0]
+  \draw[thick] (0,0) circle (1.5);
+  \coordinate (A) at (25:1.5);
+  \coordinate (B) at (-25:1.5);
+  \fill (A) circle (1.5pt); \fill (B) circle (1.5pt);
+  \draw[thick] (A)--(2.6,{1.5*sin(25)})--(2.6,{-1.5*sin(25)})--(B);
+  \draw[thick] (2.42,0.12)--(2.78,0.12);
+  \draw[thick] (2.52,-0.12)--(2.68,-0.12);
+  \draw[dashed] (0,0)--(A); \draw[dashed] (0,0)--(B);
+  \node[left] at (0,0) {$O$};
+  \draw[->,thick,red!70!black] (-25:1.5) arc (-25:25:1.5);
+  \draw[->,thick,red!70!black] (200:1.5) arc (200:160:1.5);
+  \node at (0:1.85) {$I_1$};
+  \node at (180:1.9) {$I_2$};
+  \draw (10:0.45) arc (10:-10:0.45);
+  \node at (0.62,0) {$\theta$};
+  \draw[dashed] (0,0)--(115:1.5);
+  \node at (115:1.8) {$R$};
+\end{tikzpicture}
+\figcaption{图 课7-2\quad 并联的大小两段圆弧}
+\end{center}
+
+\sol 两段圆弧并联，两端电压相同；导线粗细均匀，电阻与长度成正比。小弧长 $l_1=R\theta$，大弧长 $l_2=R(2\pi-\theta)$，故电流分配满足
+\[
+  \frac{I_1}{I_2}=\frac{l_2}{l_1}=\frac{2\pi-\theta}{\theta}.
+\]
+小弧中电流逆时针（右侧向上），在 $O$ 点产生的磁场垂直纸面向外，大小为
+\[
+  B_1=\frac{\mu_0I_1}{2R}\cdot\frac{\theta}{2\pi};
+\]
+大弧中电流顺时针（左侧向上），在 $O$ 点产生的磁场垂直纸面向里，大小为
+\[
+  B_2=\frac{\mu_0I_2}{2R}\cdot\frac{2\pi-\theta}{2\pi}.
+\]
+两径向引线沿半径方向，其延长线通过 $O$ 点，在 $O$ 点产生的磁场为零。于是
+\[
+  \frac{B_1}{B_2}=\frac{I_1}{I_2}\cdot\frac{\theta}{2\pi-\theta}=1,
+\]
+且 $B_1$ 与 $B_2$ 方向相反，故 $B_O=B_1-B_2=0$。
+
+\exac{7.3}（补充例题 第 2 题）如图所示，无限长直导线载有电流 $I$，在 $P$ 点处弯成半径为 $R$ 的圆（圆与直导线相切于 $P$），之后继续沿原方向延伸。求圆心 $O$ 处的磁感强度大小和方向。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \draw[thick] (-2.4,-1.2)--(2.4,-1.2);
+  \draw[->,thick,red!70!black] (-1.8,-1.2)--(-1.1,-1.2);
+  \draw[->,thick,red!70!black] (1.1,-1.2)--(1.8,-1.2);
+  \draw[thick] (0,0) circle (1.2);
+  \draw[->,thick,red!70!black] (195:1.2) arc (195:165:1.2);
+  \draw[->,thick,red!70!black] (15:1.2) arc (15:-15:1.2);
+  \fill (0,0) circle (1.2pt); \node[left] at (0,0) {$O$};
+  \draw[dashed] (0,0)--(50:1.2) node[midway,above left=-1pt]{$R$};
+  \fill (0,-1.2) circle (1.2pt); \node[below] at (0,-1.35) {$P$};
+  \node[below left] at (-1.3,-1.2) {$I$};
+\end{tikzpicture}
+\figcaption{图 课7-3\quad 直导线在 $P$ 处弯成圆再延伸}
+\end{center}
+
+\sol 将导线看成无限长直导线与半径为 $R$ 的圆电流的叠加（圆在 $P$ 点与直导线相切，电流方向切向连续）。圆电流为顺时针方向，在圆心 $O$ 产生的磁感强度
+\[
+  B_1=\frac{\mu_0I}{2R},
+\]
+方向垂直纸面向里；无限长直导线在距其为 $R$ 的 $O$ 点产生的磁感强度
+\[
+  B_2=\frac{\mu_0I}{2\pi R},
+\]
+方向垂直纸面向外（电流向右，$O$ 在导线上方）。两者方向相反，故
+\[
+  B=B_1-B_2=\frac{\mu_0I}{2R}-\frac{\mu_0I}{2\pi R}
+  =\frac{\mu_0I}{2R}\left(1-\frac1\pi\right)
+  \approx0.341\,\frac{\mu_0I}{R}.
+\]
+因 $B_1>B_2$，合磁场方向垂直纸面向里。
+
+\exac{7.4}（补充例题 第 3 题）如图所示，将一根无限长载流直导线在同一平面内弯成图示形状（中间为半径为 $a$ 的半圆，两端为沿直径方向向外的半无限长直导线），并通以电流 $I$。求圆心 $O$ 处的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \draw[thick] (-2.5,0)--(-1,0);
+  \draw[thick] (1,0)--(2.5,0);
+  \draw[very thick,blue!45!black] (-1,0) arc (180:0:1);
+  \draw[->,thick,red!70!black] (-1.9,0)--(-1.3,0);
+  \draw[->,thick,red!70!black] (1.3,0)--(1.9,0);
+  \draw[->,thick,red!70!black] (125:1) arc (125:75:1);
+  \fill (0,0) circle (1.2pt); \node[below] at (0,-0.05) {$O$};
+  \draw[dashed] (0,0)--(45:1) node[midway,above left=-1pt]{$a$};
+  \node[below left] at (-2.0,0) {$I$};
+\end{tikzpicture}
+\figcaption{图 课7-4\quad 半圆与两端半无限长直导线}
+\end{center}
+
+\sol 导线由三段组成：左、右两段半无限长直导线和中间半径为 $a$ 的半圆弧。左、右直导线均沿通过 $O$ 点的直线，其上电流元 $\mathrm{d}\boldsymbol{l}$ 与到 $O$ 的矢径共线，$\mathrm{d}\boldsymbol{l}\times\boldsymbol{r}=0$，故两直导线在 $O$ 点的磁场均为零。
+
+半圆弧的电流自左向右（顺时针），可视为完整圆电流的一半，故
+\[
+  B=\frac12\cdot\frac{\mu_0I}{2a}=\frac{\mu_0I}{4a},
+\]
+方向由右手螺旋定则确定，垂直纸面向里。
+
+\exac{7.5}（补充例题 第 4 题）一载有电流 $I$ 的细导线分别均匀密绕在半径为 $R$ 和 $r$ 的长直圆管上，形成两个螺线管，且 $R=2r$；两螺线管单位长度上的匝数相等。两螺线管中的磁感强度大小应满足（\quad）
+
+A.\ $B_R=2B_r$\qquad B.\ $B_R=B_r$\qquad C.\ $2B_R=B_r$\qquad D.\ $B_R=4B_r$
+
+\sol 答案 B。无限长密绕螺线管内部的磁感强度 $B=\mu_0nI$，只由单位长度匝数 $n$ 和电流 $I$ 决定，与管的半径无关。两螺线管 $n$、$I$ 相同，故 $B_R=B_r$。半径不同只影响总磁通、自感等量，不改变管内磁感强度。
+
+\exac{7.6}（补充例题 第 7 题）如图，在 $xy$ 平面内有两根互相绝缘、相互垂直的长直导线，分别通有电流 $\sqrt3 I$（沿 $y$ 轴正向）和 $I$（沿 $x$ 轴正向），两导线交于原点 $O$。求 $xy$ 平面内磁感强度为零的点的轨迹方程。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[->,thick] (-1.8,0)--(1.8,0) node[right]{$x$};
+  \draw[->,thick] (0,-1.8)--(0,1.8) node[above]{$y$};
+  \node at (-0.33,1.45) {$\sqrt3I$};
+  \node at (1.45,0.25) {$I$};
+  \node[below left] at (0,0) {$O$};
+  \fill (0.95,0.75) circle (1.3pt); \node[above right] at (0.95,0.75) {$P(x,y)$};
+  \draw[dashed] (0.95,0.75)--(0.95,0) node[midway,right]{$y$};
+  \draw[dashed] (0.95,0.75)--(0,0.75) node[midway,above]{$x$};
+\end{tikzpicture}
+\figcaption{图 课7-6\quad 两根垂直载流直导线}
+\end{center}
+
+\sol 设场点为 $P(x,y)$，$x\ne0$、$y\ne0$。沿 $y$ 轴的 $\sqrt3I$ 在 $P$ 点产生的磁场大小为 $\dfrac{\mu_0\sqrt3 I}{2\pi|x|}$：$x>0$ 时沿 $-z$（垂直纸面向里），$x<0$ 时沿 $+z$（向外）。沿 $x$ 轴的 $I$ 在 $P$ 点产生的磁场大小为 $\dfrac{\mu_0 I}{2\pi|y|}$：$y>0$ 时沿 $+z$（向外），$y<0$ 时沿 $-z$（向里）。
+
+合磁场为零要求两磁场大小相等、方向相反：
+\[
+  \frac{\mu_0\sqrt3 I}{2\pi|x|}=\frac{\mu_0 I}{2\pi|y|}
+  \;\Longrightarrow\;
+  |y|=\frac{|x|}{\sqrt3}.
+\]
+方向相反对要求 $x$、$y$ 同号：若 $x>0$、$y>0$，$\sqrt3I$ 产生的磁场向里、$I$ 产生的磁场向外，可以抵消；若 $x$、$y$ 异号，两磁场同向，不能抵消。故轨迹为第一、三象限内的两条射线
+\[
+  y=\frac{x}{\sqrt3}\qquad (x>0\ \text{或}\ x<0).
+\]
+若两电流之一反向，则轨迹位于第二、四象限，方程为 $y=-\dfrac{x}{\sqrt3}$（$x,y$ 异号）。
+
+\exac{7.7}（补充例题 第 8 题）有一无限长通电的扁平铜片，宽度为 $a$，厚度不计，电流 $I$ 在铜片上均匀分布。求铜片外与铜片共面、离铜片边缘为 $b$ 的点 $P$ 的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[orange!25] (-0.7,-1.5) rectangle (0.7,1.5);
+  \draw[thick] (-0.7,-1.5) rectangle (0.7,1.5);
+  \draw[->,very thick,cyan!70!black] (0,-0.9)--(0,0.9);
+  \node at (0.38,0) {$I$};
+  \fill (1.35,0) circle (1.3pt); \node[right] at (1.4,0) {$P$};
+  \draw[<->] (0.7,-0.18)--(1.35,-0.18) node[midway,below]{$b$};
+  \draw[<->] (-0.7,-1.75)--(0.7,-1.75) node[midway,below]{$a$};
+\end{tikzpicture}
+\figcaption{图 课7-7\quad 通电平直铜片与共面点 $P$}
+\end{center}
+
+\sol 在铜片平面内取垂直于边缘的方向为 $x$ 轴，原点在 $P$，铜片占据 $b\le x\le a+b$，电流沿 $+y$ 方向。将铜片分成许多与电流平行的无限长细条，宽 $\mathrm{d}x$、电流 $\mathrm{d}I=\dfrac{I}{a}\mathrm{d}x$。细条在 $P$ 点产生的磁场大小为
+\[
+  \mathrm{d}B=\frac{\mu_0\mathrm{d}I}{2\pi x}
+  =\frac{\mu_0I}{2\pi a}\,\frac{\mathrm{d}x}{x},
+\]
+各细条产生的磁场方向相同（电流向上、$P$ 在细条右侧，磁场垂直纸面向里）。积分得
+\[
+  B=\int_b^{a+b}\frac{\mu_0I}{2\pi a}\,\frac{\mathrm{d}x}{x}
+  =\frac{\mu_0I}{2\pi a}\ln\frac{a+b}{b},
+\]
+方向垂直铜片平面向里。
+
+\exac{7.8}（补充例题 第 9 题）将半径为 $R$ 的无限长导体薄壁管（厚度不计）沿轴向割去一宽度为 $h$（$h\ll R$）的无限长狭缝后，沿轴向均匀通有电流，面电流密度为 $i$。求管轴线上的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[thick] (0,1.35) ellipse (0.95 and 0.25);
+  \draw[thick] (-0.95,1.35)--(-0.95,-1.35);
+  \draw[thick] (0.95,1.35)--(0.95,-1.35);
+  \draw[thick] (-0.95,-1.35) arc (180:360:0.95 and 0.25);
+  \draw[dashed] (0.95,-1.35) arc (0:180:0.95 and 0.25);
+  \draw[thick,dashed] (0,1.65)--(0,-1.65);
+  \fill[white] (-0.12,-1.5) rectangle (0.12,1.45);
+  \draw[thick] (-0.12,1.45)--(-0.12,-1.5); \draw[thick] (0.12,1.45)--(0.12,-1.5);
+  \draw[->,thick,red!70!black] (-0.55,-0.6)--(-0.55,0.6);
+  \node at (-0.78,0) {$i$};
+  \draw[dashed] (-0.12,-1.55)--(-0.12,-1.95);
+  \draw[dashed] (0.12,-1.55)--(0.12,-1.95);
+  \draw[<->] (-0.45,-1.85)--(0.45,-1.85);
+  \node[below] at (0,-1.88) {$h$};
+  \draw[->] (0,1.35)--(0.95,1.35) node[midway,above]{$R$};
+\end{tikzpicture}
+\figcaption{图 课7-8\quad 沿轴向开狭缝的载流薄壁管}
+\end{center}
+
+\sol 用补偿法。若薄壁管完整无狭缝，且沿轴向均匀通有面电流密度 $i$，由对称性与安培环路定理知管内（含轴线）磁感强度为零。割去宽 $h$ 的狭缝，相当于在完整管上叠加一条与其余电流反向的窄条电流；该窄条宽 $h\ll R$，可视为位于半径 $R$ 处、电流 $I'=ih$ 的无限长直导线。完整管在轴线处 $B=0$，故剩余管在轴线处的磁场与“补齐狭缝”的窄条电流产生的磁场等大反向：
+\[
+  B=\frac{\mu_0I'}{2\pi R}=\frac{\mu_0ih}{2\pi R}.
+\]
+方向由右手螺旋定则确定：垂直于轴线与狭缝的连线，与窄条电流单独产生的磁场反向。
+
+\exac{7.9}（补充例题 第 10 题）如图，一半径为 $R$ 的无限长半圆柱面导体，沿长度方向的电流 $I$ 在柱面上均匀分布。求半圆柱面轴线 $OO'$ 上的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-1.6,0)--(1.6,0);
+  \draw[very thick,blue!45!black] (1.6,0) arc (0:180:1.6);
+  \fill (0,0) circle (1.3pt); \node[below] at (0,-0.05) {$O$};
+  \draw[dashed] (0,0)--(40:1.6);
+  \node at (0.78,0.42) {$R$};
+  \draw (0.55,0) arc (0:40:0.55); \node at (0.78,0.18) {$\theta$};
+  \fill (40:1.6) circle (1.5pt);
+  \node at (0.9,1.45) {$I$};
+  \node at (1.85,0) {$x$}; \node at (0,1.9) {$y$};
+\end{tikzpicture}
+\nopagebreak
+\figcaption{图 课7-9\quad 载流半圆柱面横截面}
+\end{center}
+
+\sol 取横截面：半圆柱面位于 $y\ge0$（$0\le\theta\le\pi$），设电流沿 $z$ 轴正向（垂直纸面向外；若向里则结果反向）。在 $\theta$ 处取宽 $R\,\mathrm{d}\theta$ 的窄条，其电流
+\[
+  \mathrm{d}I=\frac{I}{\pi R}\cdot R\,\mathrm{d}\theta=\frac{I\,\mathrm{d}\theta}{\pi}.
+\]
+窄条可视为无限长直导线，在轴线处产生的磁场大小为
+\[
+  \mathrm{d}B=\frac{\mu_0\mathrm{d}I}{2\pi R}
+  =\frac{\mu_0I}{2\pi^2R}\mathrm{d}\theta,
+\]
+方向垂直于半径。将其分解：$x$ 分量 $\mathrm{d}B_x=\mathrm{d}B\sin\theta$，$y$ 分量 $\mathrm{d}B_y=\mathrm{d}B\cos\theta$。由对称性 $\int_0^\pi\cos\theta\,\mathrm{d}\theta=0$，$y$ 分量抵消，故
+\[
+  B=B_x=\int_0^\pi\frac{\mu_0I}{2\pi^2R}\sin\theta\,\mathrm{d}\theta
+  =\frac{\mu_0I}{\pi^2R}.
+\]
+方向垂直于直径平面，沿 $+x$ 方向（由右手螺旋定则确定；电流垂直纸面向外时指向 $+x$）。
+
+\subsection*{作业题}
+
+\xiti{7-9}\hwtag 已知地球北极地磁场磁感强度 $B$ 的大小为 $6.0\times10^{-5}\,\mathrm{T}$，如图所示。假设此地磁场是由地球赤道上一个圆电流所激发的，则此电流有多大？流向如何？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) circle (1.7);
+  \draw[thick,blue!60!black] (0,0) ellipse (1.7 and 0.45);
+  \draw[dashed] (-1.7,0) arc (180:360:1.7 and 0.45);
+  \draw[-{Stealth}] (0,1.75)--(0,2.55) node[above]{N};
+  \node at (0,0.15) {$R$};
+  \draw[-{Stealth}] (0,0)--(-1.3,0.55) node[left]{$R$};
+\end{tikzpicture}
+\figcaption{题图 7-9\quad 赤道圆电流激发地磁场}
+\end{center}
+
+\analysis 把地磁场等效为赤道平面内半径为地球半径 $R$ 的圆电流；地球北极位于该圆电流的轴线上，距圆心距离 $x=R$。先由圆电流轴线上磁场公式 $B=\dfrac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}$ 求出电流 $I$，再由右手螺旋定则判断流向。注意北极到圆电流上各点的距离为 $\sqrt{R^2+R^2}=\sqrt2R$，不是 $R$。
+
+\sol 把地球视为半径 $R$ 的球，赤道圆电流半径为 $R$。北极位于该圆电流的中心轴线上，距圆心距离 $x=R$。圆电流轴线上距圆心 $x$ 处的磁感强度为
+\[
+  B=\frac{\mu_0IR^2}{2(R^2+x^2)^{3/2}}.
+\]
+取 $x=R$：
+\[
+  B=\frac{\mu_0IR^2}{2(2R^2)^{3/2}}
+  =\frac{\mu_0I}{4\sqrt2\,R}.
+\]
+故
+\[
+  I=\frac{4\sqrt2 RB}{\mu_0}.
+\]
+取 $R=6.37\times10^6\,\mathrm{m}$、$B=6.0\times10^{-5}\,\mathrm{T}$、$\mu_0=4\pi\times10^{-7}\,\mathrm{N\cdot A^{-2}}$：
+\[
+  I=\frac{4\times1.414\times6.37\times10^6\times6.0\times10^{-5}}
+  {4\pi\times10^{-7}}\,\mathrm{A}
+  \approx1.73\times10^{9}\,\mathrm{A}.
+\]
+流向由右手螺旋定则确定：若北极处磁场指向地面（向下），则从北极上方俯视，赤道圆电流沿顺时针方向流动，即自东向西；若取磁场向上，则流向相反。不计地磁场的复杂极性与非偶极成分时，数量级为 $10^{9}\,\mathrm{A}$。
+
+\textbf{关键结论与易错点}\quad 关键结论：$I=\dfrac{4\sqrt2\,RB}{\mu_0}\approx1.73\times10^{9}\,\mathrm{A}$，方向由右手螺旋定则确定。易错点：（1）误用无限长直导线公式 $B=\mu_0I/(2\pi R)$；（2）误把 $x$ 取为 $0$ 或 $2R$，而本题北极到场点到圆电流圆心的轴向距离恰为 $x=R$；（3）忘记圆电流轴线上场强分母为 $2(R^2+x^2)^{3/2}$ 中的因子 2；（4）讨论电流流向时须结合所取地磁场方向，若北极磁场向上则电流绕向相反。
+
+\section{知识点 5：运动电荷的磁场}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 电流的磁场本质上是运动电荷产生的磁场。设电流元截面积 $S$，载流子数密度 $n$，每个电荷 $q$ 以速度 $\boldsymbol{v}$ 定向运动，则 $I\mathrm{d}\boldsymbol{l}=nq\boldsymbol{v}S\mathrm{d}l=nq\boldsymbol{v}\mathrm{d}V$。
+  \item 一个以速度 $\boldsymbol{v}$ 运动的点电荷 $q$（$v\ll c$）在距它 $\boldsymbol{r}$ 处产生的磁感强度为
+  \[
+    \boldsymbol{B}=\frac{\mu_0}{4\pi}\frac{q\boldsymbol{v}\times\boldsymbol{e}_r}{r^2}
+    =\frac{\mu_0}{4\pi}\frac{q\boldsymbol{v}\times\boldsymbol{r}}{r^3},
+  \]
+  大小 $B=\dfrac{\mu_0}{4\pi}\dfrac{qv\sin\theta}{r^2}$，$\theta$ 为 $\boldsymbol{v}$ 与 $\boldsymbol{r}$ 的夹角。
+  \item 方向：$\boldsymbol{B}$ 垂直于 $\boldsymbol{v}$ 与 $\boldsymbol{r}$ 组成的平面；$q>0$ 时沿 $\boldsymbol{v}\times\boldsymbol{r}$ 方向，$q<0$ 时与 $\boldsymbol{v}\times\boldsymbol{r}$ 相反。
+  \item 适用条件：$v\ll c$ 的非相对论情形；高速运动电荷需考虑相对论效应。
+  \item 匀速圆周运动带电体（如旋转带电圆盘）：先求电荷元 $\mathrm{d}q$ 对应的等效电流 $\mathrm{d}I=\dfrac{\omega}{2\pi}\mathrm{d}q$，再按圆电流磁场积分；也可直接用运动电荷公式积分。
+  \item 关系：运动电荷的磁场与电场满足
+  \[
+    \boldsymbol{B}=\mu_0\varepsilon_0\boldsymbol{v}\times\boldsymbol{E}
+    =\frac{1}{c^2}\boldsymbol{v}\times\boldsymbol{E}
+  \]
+  （对匀速运动电荷，在 $v\ll c$ 及相对论情形均成立）。
+  \item 注意：教材中标 * 的“直线运动电荷的磁场”例题为选学内容，本资料不收录；但运动电荷磁场公式仍用于普通习题。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{7.5}（教材 \S7-4 例 4）设半径为 $R$ 的带电薄圆盘的电荷面密度为 $\sigma$，并以角速度 $\omega$ 绕通过盘心且垂直盘面的轴转动，求圆盘中心处的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) ellipse (1.4 and 0.55);
+  \draw[thick] (0,0) ellipse (0.7 and 0.28);
+  \fill (0,0) circle (1.1pt); \node[below left] at (0,0) {$O$};
+  \draw[-{Stealth}] (0,0)--(1.4,0) node[midway,above]{$R$};
+  \draw[dashed] (0,0)--(0.7,0) node[midway,below]{$r$};
+  \draw[-{Stealth}] (90:0.75 and 0.3) arc (90:30:0.75 and 0.3);
+  \node at (0.9,0.55) {$\omega$};
+  \node at (-0.9,-0.35) {$\sigma$};
+\end{tikzpicture}
+\figcaption{图 7-18\quad 绕轴旋转的均匀带电圆盘}
+\end{center}
+
+\sol 设圆盘带正电荷，且绕轴 $O$ 逆时针旋转（$\omega$ 沿盘面法线向外）。
+
+解 1：在圆盘上取半径分别为 $r$ 和 $r+\mathrm{d}r$ 的细环带，其电荷为
+\[
+  \mathrm{d}q=\sigma\cdot2\pi r\,\mathrm{d}r.
+\]
+圆盘以角速度 $\omega$ 绕轴旋转，转速 $n=\omega/(2\pi)$，该环带相当于一圆电流
+\[
+  \mathrm{d}I=n\,\mathrm{d}q
+  =\frac{\omega}{2\pi}\cdot\sigma2\pi r\,\mathrm{d}r
+  =\sigma\omega r\,\mathrm{d}r.
+\]
+由例 7.3，半径为 $r$ 的圆电流在圆心处产生的磁感强度为 $\mathrm{d}B=\dfrac{\mu_0\mathrm{d}I}{2r}$，故
+\[
+  \mathrm{d}B=\frac{\mu_0}{2r}\sigma\omega r\,\mathrm{d}r
+  =\frac{\mu_0\sigma\omega}{2}\mathrm{d}r.
+\]
+整个圆盘在盘心 $O$ 产生的磁场为
+\[
+  B=\int_0^R\mathrm{d}B
+  =\frac{\mu_0\sigma\omega}{2}\int_0^R\mathrm{d}r
+  =\frac{\mu_0\omega\sigma R}{2}.
+\]
+方向垂直盘面向外（由右手螺旋定则，与 $\omega$ 呈右手螺旋关系）。
+
+解 2：利用运动电荷磁场公式。环带上电荷 $\mathrm{d}q$ 以线速度 $v=r\omega$ 作圆周运动，其磁场沿轴线；由
+\[
+  \mathrm{d}B=\frac{\mu_0}{4\pi}\frac{\mathrm{d}qv}{r^2}
+  =\frac{\mu_0}{4\pi}\frac{\sigma2\pi r\,\mathrm{d}r\cdot r\omega}{r^2}
+  =\frac{\mu_0\sigma\omega}{2}\mathrm{d}r
+\]
+与式（1）相同，积分亦得 $B=\dfrac{\mu_0\omega\sigma R}{2}$。
+
+\subsection*{课件习题}
+
+\xitic{课7-S2}（课件 7-4 填空思考题）如图所示，在直角坐标系中，正电荷 $+q_1$ 位于 $y$ 轴正半轴，以速度 $v_1$ 沿 $y$ 轴正向运动；负电荷 $-q_2$ 位于 $z$ 轴正半轴，以速度 $v_2$ 沿 $z$ 轴正向运动。则：
+
+（1）$q_1$ 在 $q_2$ 处产生的磁场沿\underline{\qquad}方向；
+
+（2）$q_2$ 受到 $q_1$ 的洛伦兹力沿\underline{\qquad}方向；
+
+（3）$q_2$ 在 $q_1$ 处的磁场沿\underline{\qquad}方向；
+
+（4）$q_1$ 受到 $q_2$ 的洛伦兹力沿\underline{\qquad}方向。
+
+（填带 $\pm$ 号的 $x$、$y$ 或 $z$）
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[->] (0,0)--(0,2.1) node[above]{$z$};
+  \draw[->] (0,0)--(2.6,0) node[right]{$y$};
+  \draw[->] (0,0)--(-1.5,-1.0) node[below left]{$x$};
+  \fill (0,1.25) circle (2pt); \node[right] at (0,1.25) {$-q_2$};
+  \draw[->,thick,red!70!black] (0,1.25)--(0,1.85) node[left]{$v_2$};
+  \fill (1.75,0) circle (2pt); \node[above] at (1.75,0.1) {$+q_1$};
+  \draw[->,thick,red!70!black] (1.75,0)--(2.35,0) node[below]{$v_1$};
+\end{tikzpicture}
+\figcaption{图 课7-S2\quad 沿 $y$、$z$ 轴运动的正负电荷}
+\end{center}
+
+\sol 答案：（1）$+x$；（2）$-y$；（3）$+x$；（4）$-z$。
+
+设 $q_1$ 位于 $(0,a,0)$，$q_2$ 位于 $(0,0,b)$，$a,b>0$。
+
+（1）$q_1$ 到 $q_2$ 的矢径 $\boldsymbol{r}_{12}=(0,-a,b)$，速度 $\boldsymbol{v}_1=v_1\boldsymbol{j}$，则
+\[
+  \boldsymbol{v}_1\times\boldsymbol{r}_{12}
+  =v_1\boldsymbol{j}\times(-a\boldsymbol{j}+b\boldsymbol{k})
+  =v_1b\,\boldsymbol{i}.
+\]
+$q_1>0$，由运动电荷磁场公式 $\boldsymbol{B}=\dfrac{\mu_0}{4\pi}\dfrac{q\boldsymbol{v}\times\boldsymbol{r}}{r^3}$，$q_1$ 在 $q_2$ 处的磁场沿 $+x$ 方向。
+
+（2）$q_2$ 带负电，受力 $\boldsymbol{F}_2=-q_2\boldsymbol{v}_2\times\boldsymbol{B}_{12}$。$\boldsymbol{v}_2=v_2\boldsymbol{k}$，$\boldsymbol{B}_{12}\parallel\boldsymbol{i}$，故
+\[
+  \boldsymbol{F}_2=-q_2v_2B\,\boldsymbol{k}\times\boldsymbol{i}
+  =-q_2v_2B\,\boldsymbol{j},
+\]
+沿 $-y$ 方向。
+
+（3）$q_2$ 到 $q_1$ 的矢径 $\boldsymbol{r}_{21}=(0,a,-b)$，
+\[
+  (-q_2)\boldsymbol{v}_2\times\boldsymbol{r}_{21}
+  =(-q_2)\,v_2\boldsymbol{k}\times(a\boldsymbol{j}-b\boldsymbol{k})
+  =(-q_2)v_2a(-\boldsymbol{i})
+  =+q_2v_2a\,\boldsymbol{i},
+\]
+故 $q_2$ 在 $q_1$ 处的磁场沿 $+x$ 方向。
+
+（4）$q_1$ 受力 $\boldsymbol{F}_1=q_1\boldsymbol{v}_1\times\boldsymbol{B}_{21}$，
+\[
+  \boldsymbol{F}_1=q_1v_1B\,\boldsymbol{j}\times\boldsymbol{i}
+  =-q_1v_1B\,\boldsymbol{k},
+\]
+沿 $-z$ 方向。
+
+讨论：两个运动电荷之间的磁场力并不等大反向（这里分别沿 $-y$ 与 $-z$），似乎违反牛顿第三定律、动量不守恒。事实上电磁相互作用通过场传递，运动电荷激发的磁场随时间变化并携带电磁场动量；把电荷与电磁场的总动量考虑在内，系统总动量守恒。这一点在理解“两个运动电荷的磁场力不满足牛顿第三定律”时需要注意。
+
+\xitic{课7-3}（补充习题 第 3 题）如图，半径为 $R$ 的圆片均匀带电，电荷面密度为 $\sigma$。令圆片以角速度 $\omega$ 绕通过其中心且垂直于圆平面的轴旋转，求轴线上距圆片中心为 $x$ 处的 $P$ 点的磁感强度，以及旋转圆片的磁矩。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) ellipse (0.5 and 1.4);
+  \fill (0,0) circle (1.2pt); \node[left] at (0,0) {$O$};
+  \draw[-{Stealth}] (0,0)--(3.4,0) node[right]{$x$};
+  \fill (2.9,0) circle (1.2pt); \node[below] at (2.9,0) {$P$};
+  \draw[dashed] (0,0)--(0,1.4) node[midway,left]{$R$};
+  \draw[->,thick] (-0.55,0.9) arc (150:200:0.55 and 1.4);
+  \node at (-0.9,0.75) {$\omega$};
+  \node at (1.5,0.25) {$x$};
+\end{tikzpicture}
+\figcaption{图 课7-3\quad 绕轴旋转的均匀带电圆片}
+\end{center}
+
+\sol 取圆片上半径 $r$、宽 $\mathrm{d}r$ 的细圆环，其电荷 $\mathrm{d}q=\sigma\cdot2\pi r\,\mathrm{d}r$。圆片以角速度 $\omega$ 旋转时，该环相当于圆电流
+\[
+  \mathrm{d}I=\frac{\omega}{2\pi}\mathrm{d}q=\sigma\omega r\,\mathrm{d}r.
+\]
+由圆电流轴线上磁场公式，该环在 $P$ 点产生的磁场大小为
+\[
+  \mathrm{d}B=\frac{\mu_0\,\mathrm{d}I\,r^2}{2(r^2+x^2)^{3/2}}
+  =\frac{\mu_0\sigma\omega}{2}\frac{r^3\,\mathrm{d}r}{(r^2+x^2)^{3/2}},
+\]
+方向沿轴线，与 $\omega$ 满足右手螺旋关系。整个圆片产生的磁场为
+\[
+  B=\frac{\mu_0\sigma\omega}{2}\int_0^R\frac{r^3\,\mathrm{d}r}{(r^2+x^2)^{3/2}}.
+\]
+令 $u=r^2+x^2$，则 $r\,\mathrm{d}r=\mathrm{d}u/2$，$r^2=u-x^2$，故
+\[
+  \int_0^R\frac{r^3\,\mathrm{d}r}{(r^2+x^2)^{3/2}}
+  =\frac12\int_{x^2}^{R^2+x^2}\frac{u-x^2}{u^{3/2}}\,\mathrm{d}u
+  =\left[\sqrt{u}+\frac{x^2}{\sqrt{u}}\right]_{x^2}^{R^2+x^2}
+  =\frac{R^2+2x^2}{\sqrt{R^2+x^2}}-2x.
+\]
+于是
+\begin{equation*}
+  B=\frac{\mu_0\sigma\omega}{2}
+  \left[\frac{R^2+2x^2}{\sqrt{R^2+x^2}}-2x\right],
+  \tag{7-1}
+\end{equation*}
+方向沿轴线（$\sigma>0$ 时与 $\omega$ 成右手螺旋关系）。讨论：$x=0$ 时 $B=\dfrac{\mu_0\sigma\omega R}{2}$，与教材例 7.5 一致；$x\gg R$ 时 $B\approx\dfrac{\mu_0\sigma\omega R^4}{8x^3}$。
+
+磁矩：细环的磁矩 $\mathrm{d}m=\mathrm{d}I\cdot\pi r^2=\pi\sigma\omega r^3\,\mathrm{d}r$，故
+\[
+  m=\int_0^R\pi\sigma\omega r^3\,\mathrm{d}r
+  =\frac{\pi\sigma\omega R^4}{4},
+\]
+方向沿轴线，由右手螺旋定则确定（与 $\omega$ 同向）。检验：$x\gg R$ 时 $B\approx\dfrac{\mu_0m}{2\pi x^3}$，与圆磁偶极子的远场一致。
+
+\section{知识点 6：磁通量\quad 磁场的高斯定理}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 磁感线：线上每点的切线方向为该点磁感强度 $\boldsymbol{B}$ 的方向，疏密程度表示 $B$ 的大小；磁感线是人为画出的，不是真实存在的线。
+  \item 磁感线的性质：（1）磁感线不相交；（2）载流导线周围的磁感线是围绕电流的无头无尾闭合曲线，没有起点也没有终点（与静电场电场线不同）。
+  \item 右手螺旋定则：长直电流的磁感线为以电流为轴的同心圆，右手握住导线、大拇指指向电流方向，四指弯曲方向即磁感线方向；圆电流或螺线管内部磁感线方向由右手四指沿电流方向、大拇指指向确定。
+  \item 磁通量：通过磁场中某一曲面的磁感线条数，
+  \[
+    \Phi=\int_S\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{S}
+    =\int_SB\cos\theta\,\mathrm{d}S,
+  \]
+  匀强磁场中平面：$\Phi=BS\cos\theta=\boldsymbol{B}\cdot\boldsymbol{S}$。单位：韦伯（$\mathrm{Wb}$），$1\,\mathrm{Wb}=1\,\mathrm{T\cdot m^2}$。
+  \item 磁场的高斯定理：
+  \[
+    \oint_S\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{S}=0.
+  \]
+  通过任意闭合曲面的磁通量恒为零。它说明磁感线是闭合的，自然界不存在单独磁极（磁单极子），磁场是无源场。
+  \item 与静电场高斯定理比较：$\oint\boldsymbol{E}\cdot\mathrm{d}\boldsymbol{S}=\sum q/\varepsilon_0$ 可以不为零，而 $\oint\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{S}$ 恒为零；磁场是有旋无源场。
+  \item 闭合曲面法线取外法线方向；磁感线穿出曲面处磁通为正，穿入处为负；总磁通为零。
+  \item 计算磁通量步骤：求 $\boldsymbol{B}(\boldsymbol{r})$ → 取面积元 $\mathrm{d}S$（法线方向）→ 写出 $\mathrm{d}\Phi=\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{S}$ → 在积分域上积分；非均匀场或斜面需注意 $\theta$ 的变化。
+  \item 常见应用：匀强磁场中通过半球面（或任意开口曲面）的磁通量等于通过其底面的磁通量；无限大平面的磁通量计算等。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件习题}
+
+\xitic{课7-1}（补充习题 第 1 题；补充例题 第 6 题；课件 7-5 例）如图所示，载流长直导线的电流为 $I$，试求通过图中矩形面积的磁通量。矩形高为 $l$，两竖直边到直导线的距离分别为 $d_1$ 和 $d_2$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick,dashed] (0,-1.6)--(0,1.6);
+  \draw[->,very thick] (0,-1.2)--(0,1.3) node[right]{$I$};
+  \draw[thick] (0.8,-0.8) rectangle (2.0,0.8);
+  \node at (1.35,1.0) {$l$};
+  \draw[<->] (0,-1.2)--(0.8,-1.2) node[midway,below]{$d_1$};
+  \draw[<->] (0,-1.5)--(2.0,-1.5) node[midway,below]{$d_2$};
+\end{tikzpicture}
+\figcaption{图 课7-1\quad 长直导线旁矩形面的磁通量}
+\end{center}
+
+\sol 无限长直导线在距其 $r$ 处的磁感强度
+\[
+  B=\frac{\mu_0I}{2\pi r},
+\]
+方向垂直纸面向里（矩形在导线右侧）。在矩形内取距导线 $r$、宽 $\mathrm{d}r$、高 $l$ 的竖直窄条，面积元 $\mathrm{d}S=l\,\mathrm{d}r$，其法线向里（与 $\boldsymbol{B}$ 同向），故
+\[
+  \mathrm{d}\Phi=B\,\mathrm{d}S=\frac{\mu_0I}{2\pi r}l\,\mathrm{d}r.
+\]
+积分得
+\[
+  \Phi=\int_{d_1}^{d_2}\frac{\mu_0Il}{2\pi}\,\frac{\mathrm{d}r}{r}
+  =\frac{\mu_0Il}{2\pi}\ln\frac{d_2}{d_1}.
+\]
+磁场非均匀，不能直接用 $\Phi=BS$；结果单位 $\mathrm{Wb}$。
+
+\xitic{课7-S3}（课件 7-5 课堂单选）测量一均匀的条形磁铁，得到其 N 极处的磁感强度为 $5\times10^{-2}\,\mathrm{T}$，该磁铁的横截面积为 $5\,\mathrm{cm^2}$。如果用一闭合曲面将此条形磁铁包起来，则通过此闭合曲面的磁通量是（\quad）
+
+A.\ $0.25\,\mathrm{Wb}$\qquad B.\ $2.5\times10^{-5}\,\mathrm{Wb}$\qquad C.\ $100\,\mathrm{Wb}$\qquad D.\ $0$
+
+\sol 答案 D。由磁场的高斯定理，通过任意闭合曲面的总磁通量恒为零：
+\[
+  \oint_S\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{S}=0.
+\]
+条形磁铁外部磁感线从 N 极出发回到 S 极，磁感线为闭合曲线。闭合曲面把整块磁铁包住后，穿入与穿出的磁感线数目相等，代数和为零，故总磁通为零。B 项 $2.5\times10^{-5}\,\mathrm{Wb}$ 是 $B\cdot S=5\times10^{-2}\times5\times10^{-4}$ 的数值，只对应 N 极截面处一小块面积的磁通，并非闭合曲面的总磁通；A、C 量级无依据。
+
+\section{知识点 7：安培环路定理及其应用}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 安培环路定理：真空中恒定磁场中，磁感强度沿任意闭合路径的线积分（环流）等于 $\mu_0$ 乘以该闭合路径所包围的各电流的代数和：
+  \[
+    \oint_l\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}
+    =\mu_0\sum_{i=1}^{n}I_i.
+  \]
+  \item 符号规定：若电流流向与积分回路绕行方向满足右手螺旋关系，电流取正值；反之取负值。不穿过回路的电流对该环流无贡献。
+  \item 物理意义：$\boldsymbol{B}$ 的环流一般不为零，恒定磁场是涡旋场（有旋场），与静电场（保守场，环流为零）本质不同。
+  \item 注意：$\oint\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}=0$ 只说明回路所围电流代数和为零，并不意味着回路上各点 $B=0$；不包围电流的外部电流对环流无贡献，但对回路上各点的 $\boldsymbol{B}$ 有贡献。
+  \item 应用条件：要求电流分布具有足够对称性（轴对称、面对称等），使 $\boldsymbol{B}$ 大小在安培回路上相等、方向沿回路切线或垂直。
+  \item 典型结果：
+  （1）无限长直导线：$B=\dfrac{\mu_0I}{2\pi r}$；
+  （2）无限长均匀载流圆柱体（半径 $R$、总电流 $I$）：
+  \[
+    B=\frac{\mu_0Ir}{2\pi R^2}\quad(r<R),\qquad
+    B=\frac{\mu_0I}{2\pi r}\quad(r>R);
+  \]
+  （3）螺绕环（$N$ 匝、电流 $I$）：环内 $B=\dfrac{\mu_0NI}{2\pi r}$，环外 $B=0$；中心线处 $B=\mu_0nI$；
+  （4）无限长密绕螺线管：管内 $B=\mu_0nI$，管外 $B=0$；
+  （5）无限大均匀载流平面（面电流密度 $j$）：两侧 $B=\dfrac12\mu_0j$；两平行反向载流平面之间 $B=\mu_0j$，外侧 $B=0$。
+  \item 解题步骤：判断对称性 → 选取合适的闭合安培回路（圆、矩形等）→ 计算环流 $\oint\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}$ → 求出回路所包围电流代数和 → 应用定理求 $B$。
+  \item 均匀载流圆柱体内电流只计算半径为 $r$ 的圆内部分（$I'=I r^2/R^2$）；同轴电缆外层反向电流需按环形面积比例扣除。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{7.6}（教材 \S7-6 例 1）载流螺绕环内的磁场。图 7-25(a) 为一螺绕环，环内为真空，环上均匀地密绕有 $N$ 匝线圈，线圈中的电流为 $I$。由于环上的线圈绕得很密集，环外的磁场很微弱，可以略去不计，磁场几乎全部集中在螺绕环内。求环内的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-1.7,0) ellipse (1.7 and 1.1);
+  \draw[thick] (-1.7,0) ellipse (1.0 and 0.6);
+  \draw[thick] (1.7,0) ellipse (1.7 and 1.1);
+  \draw[thick] (1.7,0) ellipse (1.0 and 0.6);
+  \foreach \a in {20,50,80,110,140,170,200,230,260,290,320,340}
+    \draw[thick] (\a:1.55 and 1.0) -- (\a:1.15 and 0.67);
+  \draw[dashed] (0,0) circle (1.38);
+  \fill (0,0) circle (1pt); \node[below left] at (0,0) {$O$};
+  \fill (-1.38,0) circle (1pt); \node[above] at (-1.38,0.05) {$P$};
+  \draw[-{Stealth}] (0,0)--(-1.38,0) node[midway,below]{$r$};
+  \node at (0.9,1.1) {$I$};
+\end{tikzpicture}
+\figcaption{图 7-25\quad 螺绕环及其内部磁场}
+\end{center}
+
+\sol 由于线圈密绕且电流分布均匀对称，螺绕环内的磁感线是一系列以环中心轴为轴的同心圆，同一圆周上各点 $B$ 的大小相等、方向沿圆周切线（与电流满足右手螺旋关系）。
+
+在环内过点 $P$ 以半径 $r$ 作一圆形安培回路（图 7-25(b) 中半径 $r$），环路上各点 $\boldsymbol{B}$ 与 $\mathrm{d}\boldsymbol{l}$ 同向：
+\[
+  \oint_l\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}=B\cdot2\pi r.
+\]
+该回路所包围的电流为 $N$ 匝线圈的电流总和 $NI$。由安培环路定理
+\[
+  B\cdot2\pi r=\mu_0NI,
+\]
+得
+\[
+  B=\frac{\mu_0NI}{2\pi r}.
+\]
+可见螺绕环内横截面上各点 $B$ 不同，与 $r$ 成反比。若用 $L$ 表示环中心线的周长，则中心线上 $B=\mu_0NI/L=\mu_0nI$（$n=N/L$ 为单位长度匝数）。当环中心线半径远大于环截面半径（$2r\gg d$）时，环内磁场可近似看作均匀磁场，$B\approx\mu_0nI$。环外 $B\approx0$。
+
+\exa{7.7}（教材 \S7-6 例 2）无限长载流圆柱体的磁场。设在半径为 $R$ 的圆柱形导体中，电流沿轴向流动，且电流在截面上的分布是均匀的。求导体内、外的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) circle (1.25);
+  \draw[dashed] (0,0) circle (0.65);
+  \fill (0,0) circle (1pt); \node[below left] at (0,0) {$O$};
+  \draw[-{Stealth}] (0,0)--(45:1.25) node[midway,above left=-1pt]{$R$};
+  \fill (0.65,0) circle (1.1pt); \node[below] at (0.65,0) {$P$};
+  \draw[-{Stealth}] (0,0)--(0.65,0) node[midway,above]{$r$};
+  \draw[-{Stealth},thick,blue!60!black] (0.65,0)--(0.65,0.75) node[above]{$\boldsymbol{B}$};
+\end{tikzpicture}
+\figcaption{图 7-26\quad 无限长均匀载流圆柱体的磁场}
+\end{center}
+
+\sol 电流沿轴向均匀分布，磁场具有轴对称性：磁感线是与圆柱同轴、垂直于轴线的同心圆；同一圆周上各点 $B$ 大小相等，方向沿圆周切线。
+
+（1）圆柱体外（$r>R$）：过场点 $P$ 作半径 $r$ 的同心圆为安培回路，回路包围全部电流 $I$：
+\[
+  \oint_l\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}=B\cdot2\pi r=\mu_0I,
+\]
+得
+\[
+  B=\frac{\mu_0I}{2\pi r}\qquad(r>R).
+\]
+这与无限长载流直导线的磁场相同。
+
+（2）圆柱体内（$r<R$）：过场内点作半径 $r$ 的同心圆为安培回路。电流密度 $j=I/(\pi R^2)$，回路所包围的电流为
+\[
+  \sum I_i=j\cdot\pi r^2=\frac{Ir^2}{R^2}.
+\]
+由安培环路定理
+\[
+  B\cdot2\pi r=\mu_0\frac{Ir^2}{R^2},
+\]
+得
+\[
+  B=\frac{\mu_0Ir}{2\pi R^2}\qquad(r<R).
+\]
+$B$ 随 $r$ 线性增大，在 $r=R$ 处达到最大值 $\mu_0I/(2\pi R)$；$r>R$ 时按 $1/r$ 衰减。
+
+\subsection*{课件例题}
+
+\exac{7.10}（课件 7-6 例 1）半径为 $R$ 的无限长载流密绕直螺线管，单位长度匝数为 $n$，通有电流 $I$。设螺线管在真空中，求管内的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[cyan!10] (-1.9,-0.55) rectangle (1.9,0.55);
+  \draw[thick] (-1.9,-0.55) rectangle (1.9,0.55);
+  \foreach \x/\s in {-1.6/1,-1.1/1,-0.6/1,-0.1/1,0.4/1,0.9/1,1.4/1} {
+    \draw[thick] (\x,-0.55)--++(0.28,0.55);
+  }
+  \draw[dashed,thick,red!70!black] (-0.9,-0.25) rectangle (1.1,0.25);
+  \node at (-0.9,0.42) {\small $a$}; \node at (1.1,0.42) {\small $b$};
+  \node at (1.1,-0.42) {\small $c$}; \node at (-0.9,-0.42) {\small $d$};
+  \draw[<->] (-0.9,-0.22)--(1.1,-0.22) node[midway,below]{$l$};
+  \node at (2.15,0) {$B$};
+  \draw[->,thick,blue!60!black] (0.2,0)--(0.9,0);
+\end{tikzpicture}
+\figcaption{图 课7-10\quad 长直螺线管与矩形安培回路}
+\end{center}
+
+\sol 对称性分析：密绕无限长螺线管内部磁感线平行于轴线、均匀分布；管外磁场近似为零。作矩形安培回路 $abcd$，$ab$ 边在管内沿轴线长为 $l$，$cd$ 边在管外平行于轴线，$bc$、$da$ 边垂直轴线。
+
+管外 $B\approx0$，$cd$ 边无贡献；$bc$、$da$ 边与管内 $\boldsymbol{B}$ 垂直，点积为零；只有 $ab$ 边有贡献：
+\[
+  \oint_l\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}=Bl.
+\]
+回路包围的电流为 $l$ 长度内的匝数 $N=nl$ 乘以 $I$，由安培环路定理
+\[
+  Bl=\mu_0NI=\mu_0nlI,
+\]
+故
+\[
+  B=\mu_0nI,
+\]
+方向沿轴线，与电流绕向满足右手螺旋关系。管内为均匀磁场（端口附近存在边缘效应，上述结果适用于远离端口的管内区域）。
+
+\exac{7.11}（课件 7-6 例 4）无限大均匀载流平面，面电流密度（单位宽度上的电流）为 $i$。求平面两侧的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-1.8,0)--(1.8,0);
+  \foreach \x in {-1.4,-0.8,-0.2,0.4,1.0,1.5} \node at (\x,0) {$\odot$};
+  \node at (2.0,0.15) {$i$};
+  \draw[dashed,thick,red!70!black] (-0.7,-0.7) rectangle (0.7,0.7);
+  \node at (-0.7,-0.82) {\small $a$}; \node at (0.7,-0.82) {\small $b$};
+  \node at (0.7,0.82) {\small $c$}; \node at (-0.7,0.82) {\small $d$};
+  \draw[<->] (-0.7,-0.55)--(0.7,-0.55) node[midway,above]{$l$};
+  \draw[->,thick,blue!60!black] (-0.7,0.55)--(-1.2,0.55);
+  \draw[->,thick,blue!60!black] (0.7,-0.55)--(1.2,-0.55);
+\end{tikzpicture}
+\figcaption{图 课7-11\quad 无限大载流平面与矩形安培回路}
+\end{center}
+
+\sol 由对称性，平面两侧的磁场大小相等、方向相反，且平行于平面、垂直于电流方向；场强与到平面的距离无关。作矩形安培回路 $abcd$，两长边 $ab$、$cd$ 分别位于平面两侧，长均为 $l$，平行于平面并垂直于电流；两短边平行于电流、垂直于 $\boldsymbol{B}$，无贡献。于是
+\[
+  \oint_l\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}=2Bl=\mu_0il,
+\]
+得
+\[
+  B=\frac{\mu_0i}{2},
+\]
+两侧磁场方向相反，由右手螺旋定则确定（若电流垂直纸面向外，则平面上侧磁场向左、下侧向右，如图）。
+
+\subsection*{作业题}
+
+\xiti{7-17}\hwtag 有一同轴电缆，其尺寸如图所示。两导体中的电流均为 $I$，但电流的流向相反，导体的磁性可不考虑。试计算以下各处的磁感强度：（1）$r<R_1$；（2）$R_1<r<R_2$；（3）$R_2<r<R_3$；（4）$r>R_3$。画出 $B$-$r$ 图线。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[cyan!20] (0,0) circle (0.55);
+  \draw[thick] (0,0) circle (0.55);
+  \draw[thick] (0,0) circle (1.25);
+  \draw[thick] (0,0) circle (1.6);
+  \fill[cyan!20] (0,0) circle (1.6);
+  \fill[white] (0,0) circle (1.25);
+  \fill[white] (0,0) circle (0.55);
+  \draw[thick] (0,0) circle (1.25);
+  \fill (0,0) circle (1pt);
+  \node at (0.75,-0.05) {$R_1$};
+  \node at (1.05,-0.65) {$R_2$};
+  \node at (1.25,-1.05) {$R_3$};
+  \draw[dashed] (0,0)--(45:0.55);
+  \draw[dashed] (0,0)--(45:1.25);
+  \draw[dashed] (0,0)--(45:1.6);
+\end{tikzpicture}
+\figcaption{题图 7-17\quad 同轴电缆横截面}
+\end{center}
+
+\analysis 同轴电缆具有轴对称性，磁感线是以轴线为心的同心圆。分四个区域，取半径为 $r$ 的同心圆为安培回路，由 $\oint B\cdot\mathrm{d}l=B\cdot2\pi r=\mu_0\sum I_i$ 求解。关键是正确计算各回路包围的电流代数和：内导体中 $r<R_1$ 时只包围部分电流，按面积比 $r^2/R_1^2$ 计算；外层导体（$R_2<r<R_3$）电流方向相反且均匀分布在圆环截面上，半径 $r$ 的回路只包围其中一部分返回电流，须按环形面积比例 $\dfrac{r^2-R_2^2}{R_3^2-R_2^2}$ 扣除，而不能把外层电流全部计入或全部忽略。
+
+\sol 由轴对称性，磁感线是以电缆轴为心的同心圆，同一圆周上 $B$ 大小相等、方向沿切线。取半径 $r$ 的圆周为安培回路：
+
+（1）$r<R_1$：回路包围内导体中半径 $r$ 以内的电流：
+\[
+  \sum I_i=I\frac{\pi r^2}{\pi R_1^2}=I\frac{r^2}{R_1^2}.
+\]
+由 $B\cdot2\pi r=\mu_0\sum I_i$：
+\[
+  B=\frac{\mu_0Ir}{2\pi R_1^2}\qquad(r<R_1).
+\]
+（2）$R_1<r<R_2$：回路包围内导体全部电流 $I$，外层尚无电流：
+\[
+  B=\frac{\mu_0I}{2\pi r}\qquad(R_1<r<R_2).
+\]
+（3）$R_2<r<R_3$：回路包围内导体电流 $+I$ 与外层导体中半径 $R_2$ 到 $r$ 之间环形部分的返回电流 $-I\frac{\pi r^2-\pi R_2^2}{\pi R_3^2-\pi R_2^2}$。净电流为
+\[
+  \sum I_i=I-I\frac{r^2-R_2^2}{R_3^2-R_2^2}
+  =I\frac{R_3^2-r^2}{R_3^2-R_2^2}.
+\]
+故
+\[
+  B=\frac{\mu_0I}{2\pi r}\frac{R_3^2-r^2}{R_3^2-R_2^2}
+  \qquad(R_2<r<R_3).
+\]
+（4）$r>R_3$：内外导体电流等量反向，代数和为零：
+\[
+  B=0\qquad(r>R_3).
+\]
+$B$-$r$ 图线：$0\le r\le R_1$ 为过原点的直线，在 $r=R_1$ 达到 $\mu_0I/(2\pi R_1)$；$R_1\le r\le R_2$ 按 $1/r$ 减小；$R_2\le r\le R_3$ 按 $\frac{R_3^2-r^2}{r}$ 平滑降至 $r=R_3$ 处为零；$r>R_3$ 恒为零。
+
+\textbf{关键结论与易错点}\quad 关键结论：四个区域 $B$ 的表达式依次为 $\dfrac{\mu_0Ir}{2\pi R_1^2}$、$\dfrac{\mu_0I}{2\pi r}$、$\dfrac{\mu_0I}{2\pi r}\dfrac{R_3^2-r^2}{R_3^2-R_2^2}$、$0$；在 $r=R_1$、$r=R_2$ 处连续，在 $r=R_3$ 处连续降为零。易错点：（1）$r<R_1$ 时不能直接用 $B=\mu_0I/(2\pi r)$，因回路只包围部分电流；（2）$R_2<r<R_3$ 时外层反向电流只按环形面积比例部分包围，常见错误是写成 $B=0$ 或把 $-I$ 全部减去；（3）画 $B$-$r$ 曲线时应分段，注意 $R_2<r<R_3$ 段并非 $1/r$ 曲线；（4）符号约定：本题 $B$ 取大小，若取矢量需说明绕向由右手螺旋定则确定。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[-{Stealth}] (0,0)--(4.6,0) node[right]{$r$};
+  \draw[-{Stealth}] (0,0)--(0,2.1) node[above]{$B$};
+  \draw[thick,blue!60!black,domain=0:0.9] plot (\x,{1.45*\x});
+  \draw[thick,blue!60!black,domain=0.9:1.8,samples=40] plot (\x,{1.305/\x});
+  \draw[thick,blue!60!black,domain=1.8:4.0,samples=80] plot (\x,{1.305*(16-\x*\x)/(\x*(16-3.24))});
+  \draw[dashed] (0.9,0)--(0.9,1.305)--(0,1.305);
+  \node[below] at (0.9,0) {$R_1$};
+  \node[below] at (1.8,0) {$R_2$};
+  \node[below] at (4.0,0) {$R_3$};
+\end{tikzpicture}
+\figcaption{题图 7-17 解\quad 同轴电缆的 $B$-$r$ 曲线}
+\end{center}
+
+\subsection*{课件习题}
+
+\xitic{课7-2}（补充习题 第 2 题）有一同轴电缆，尺寸如图所示，两导体中的电流均为 $I$、方向相反，导体磁性可不考虑。试求：（1）$r<R_1$；（2）$R_1<r<R_2$；（3）$R_2<r<R_3$；（4）$r>R_3$ 各处的磁感强度，并画出 $B$-$r$ 图线。
+
+本题与本章作业题 \xiti{7-17} 完全相同，完整解答及 $B$-$r$ 图线见上文作业题 7-17，此处不重复。
+
+\xitic{课7-S4}（课件 7-6 课堂单选）在图 (a) 和 (b) 中各有一半径相同的圆形回路 $L_1$、$L_2$，圆周内有电流 $I_1$、$I_2$，其分布相同且均在真空中，但在 (b) 图中 $L_2$ 回路外有电流 $I_3$。$P_1$、$P_2$ 为两圆形回路上的对应点，则（\quad）
+
+A.\ $\displaystyle\oint_{L_1}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}=\oint_{L_2}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}$，$\boldsymbol{B}_{P_1}=\boldsymbol{B}_{P_2}$
+
+B.\ $\displaystyle\oint_{L_1}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}\ne\oint_{L_2}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}$，$\boldsymbol{B}_{P_1}=\boldsymbol{B}_{P_2}$
+
+C.\ $\displaystyle\oint_{L_1}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}=\oint_{L_2}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}$，$\boldsymbol{B}_{P_1}\ne\boldsymbol{B}_{P_2}$
+
+D.\ $\displaystyle\oint_{L_1}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}\ne\oint_{L_2}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}$，$\boldsymbol{B}_{P_1}\ne\boldsymbol{B}_{P_2}$
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) circle (1.1);
+  \draw[->,thick] (150:1.1) arc (150:130:1.1);
+  \node at (0.45,0) {$\odot$}; \node[below] at (0.45,-0.22) {\small $I_1$};
+  \node at (0.95,0) {$\odot$}; \node[below] at (0.95,-0.22) {\small $I_2$};
+  \fill (1.1,0) circle (1.3pt); \node[right] at (1.15,0) {\small $P_1$};
+  \node at (-1.45,-0.9) {\small $L_1$};
+  \draw[thick] (4.2,0) circle (1.1);
+  \node at (4.65,0) {$\odot$}; \node[below] at (4.65,-0.22) {\small $I_1$};
+  \node at (5.15,0) {$\odot$}; \node[below] at (5.15,-0.22) {\small $I_2$};
+  \fill (5.3,0) circle (1.3pt); \node[right] at (5.35,0) {\small $P_2$};
+  \node at (6.35,0) {$\odot$}; \node[below] at (6.35,-0.22) {\small $I_3$};
+  \draw[->,thick] (4.2,0) ++(150:1.1) arc (150:130:1.1);
+  \node at (2.75,-0.9) {\small $L_2$};
+\end{tikzpicture}
+\figcaption{图 课7-S4\quad 两种情形下的圆形回路}
+\end{center}
+
+\sol 答案 C。由安培环路定理，环流只由回路所包围的电流决定：$L_1$、$L_2$ 包围的电流同为 $I_1+I_2$（两电流均垂直纸面向外，取相同绕向），故
+\[
+  \oint_{L_1}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}
+  =\oint_{L_2}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}
+  =\mu_0(I_1+I_2).
+\]
+但回路上各点的磁感强度由空间所有电流叠加决定。图 (b) 中回路外电流 $I_3$ 对环流无贡献，却对 $P_2$ 点的 $\boldsymbol{B}$ 有贡献，因此一般 $\boldsymbol{B}_{P_2}\ne\boldsymbol{B}_{P_1}$。故 C 正确，A、B、D 错误。这也说明“环流与回路外电流无关”不等于“回路上各点 $\boldsymbol{B}$ 与回路外电流无关”。
+
+\section{知识点 8：带电粒子在电场和磁场中的运动}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 洛伦兹力：运动电荷在电场和磁场中同时受力
+  \[
+    \boldsymbol{F}=q\boldsymbol{E}+q\boldsymbol{v}\times\boldsymbol{B}.
+  \]
+  电场力做功可改变动能；磁场力（洛伦兹磁场力 $q\boldsymbol{v}\times\boldsymbol{B}$）始终垂直于速度，不做功。
+  \item 均匀磁场中 $\boldsymbol{v}\perp\boldsymbol{B}$：粒子作匀速圆周运动，洛伦兹力提供向心力
+  \[
+    qvB=m\frac{v^2}{R}\;\Longrightarrow\;
+    R=\frac{mv}{qB}.
+  \]
+  回旋周期 $T=\dfrac{2\pi R}{v}=\dfrac{2\pi m}{qB}$；回旋频率 $f=\dfrac1T=\dfrac{qB}{2\pi m}$。周期、频率与速度、半径无关（非相对论）。
+  \item 若 $\boldsymbol{v}$ 与 $\boldsymbol{B}$ 成角 $\theta$：分解为 $v_\parallel=v\cos\theta$ 与 $v_\perp=v\sin\theta$。平行分量不受磁场影响作匀速直线运动；垂直分量作圆周运动 → 螺旋运动：
+  \[
+    R=\frac{mv_\perp}{qB}=\frac{mv\sin\theta}{qB},\qquad
+    T=\frac{2\pi m}{qB},
+  \]
+  \[
+    \text{螺距 }d=v_\parallel T=\frac{2\pi mv\cos\theta}{qB}.
+  \]
+  螺距只与 $v_\parallel$ 有关，$v_\perp$ 不同的粒子经同一周期后在轴线同一点会聚 → 磁聚焦。
+  \item 磁镜与范艾仑辐射带：非均匀磁场（两端强中间弱）对粒子的磁场力有指向弱场区的分量，使粒子在磁感线间往复运动（磁镜效应）；地磁场捕获电子、质子形成范艾仑辐射带。
+  \item 速度选择器：相互垂直的 $\boldsymbol{E}$、$\boldsymbol{B}$ 中，粒子沿直线通过条件 $qE=qvB$，即 $v=E/B$。
+  \item 质谱仪：经速度选择器后 $v=E/B$；在磁场 $B'$ 中作圆周运动 $m=qB'R/v=qB'R/(E/B)$，$m\propto R$，用于分离同位素。
+  \item 回旋加速器：交变电压频率等于粒子回旋频率 $f=qB/(2\pi m)$；最大轨道半径 $R_0$，最大动能
+  \[
+    E_{\mathrm{k,max}}=\frac12 m v^2=\frac{q^2B^2R_0^2}{2m}.
+  \]
+  高速时质量随速度增大，回旋频率下降，需同步回旋加速器。
+  \item 霍耳效应：宽 $b$、厚 $d$ 的导体板通电流 $I$，外加垂直磁场 $B$，横向两侧面出现霍耳电压
+  \[
+    U_{\mathrm H}=K\frac{IB}{d},\qquad
+    K=\frac{1}{nq},
+  \]
+  其中 $K$ 为霍耳系数，$n$ 为载流子数密度，$q$ 为载流子电荷（带符号）。$K>0$ 载流子为正，$K<0$ 载流子为负。霍耳电场 $E_{\mathrm H}=U_{\mathrm H}/b=v_{\mathrm d}B$。量子霍耳效应：强磁场低温下 $R_{\mathrm H}=U_{\mathrm H}/I=h/(ne^2)$ 量子化。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{作业题}
+
+\xiti{7-36}\hwtag 从太阳射来的速度为 $0.80\times10^{7}\,\mathrm{m\cdot s^{-1}}$ 的电子进入地球赤道上空高层范艾仑辐射带中，该处磁场为 $4.0\times10^{-7}\,\mathrm{T}$，此电子回转轨道半径为多少？若电子沿地球磁场的磁感线旋进到地磁北极附近，地磁北极附近磁场为 $2.0\times10^{-5}\,\mathrm{T}$，其轨道半径又为多少？
+
+\analysis 电子在磁场中作螺旋运动（沿磁感线旋进）时，垂直磁场方向的速度分量提供圆周运动向心加速度，回转半径 $R=\dfrac{m_ev_\perp}{eB}$。题中电子速度近似垂直于当地磁场（或取 $v_\perp\approx v$），且进入不同磁场区域时速率不变，故 $R\propto 1/B$。分别代入赤道上空与地磁北极附近的磁感应强度即可比较两者，也可先算一处再用反比关系求另一处。
+
+\sol 电子速度 $v=0.80\times10^{7}\,\mathrm{m\cdot s^{-1}}$，在磁场中回转半径
+\[
+  R=\frac{m_ev}{eB}.
+\]
+（1）赤道上空 $B_1=4.0\times10^{-7}\,\mathrm{T}$：
+\[
+  R_1=\frac{9.11\times10^{-31}\times0.80\times10^{7}}
+  {1.60\times10^{-19}\times4.0\times10^{-7}}\,\mathrm{m}
+  \approx1.14\times10^{2}\,\mathrm{m}
+  \approx1.1\times10^{2}\,\mathrm{m}.
+\]
+（2）地磁北极附近 $B_2=2.0\times10^{-5}\,\mathrm{T}$：
+\[
+  R_2=\frac{9.11\times10^{-31}\times0.80\times10^{7}}
+  {1.60\times10^{-19}\times2.0\times10^{-5}}\,\mathrm{m}
+  \approx2.28\,\mathrm{m}.
+\]
+（若按教材参考答案 $23\,\mathrm{m}$，则对应的磁感应强度应为 $2.0\times10^{-6}\,\mathrm{T}$；按题面 $2.0\times10^{-5}\,\mathrm{T}$ 计算得 $2.3\,\mathrm{m}$，相差约 10 倍，疑为教材或 OCR 中指数笔误，见汇报说明。）
+
+\textbf{关键结论与易错点}\quad 关键结论：赤道上空 $R_1\approx1.1\times10^2\,\mathrm{m}$；地磁北极附近按题面 $B_2=2.0\times10^{-5}\,\mathrm{T}$ 得 $R_2\approx2.3\,\mathrm{m}$（若 $B_2=2.0\times10^{-6}\,\mathrm{T}$ 则为 $23\,\mathrm{m}$，与教材参考答案一致）。易错点：（1）回转半径与 $B$ 成反比（$R\propto1/B$），不是与 $B^2$ 成反比，也不是 $R\propto B$；（2）利用反比关系可快速检验：$B_2/B_1=50$，故 $R_2=R_1/50\approx114/50\approx2.3\,\mathrm{m}$；（3）电子质量用 $m_e=9.11\times10^{-31}\,\mathrm{kg}$，电荷用 $e=1.60\times10^{-19}\,\mathrm{C}$，注意单位统一及科学计数法；（4）题中速度 $v\ll c$，非相对论公式 $R=mv/(eB)$ 适用。
+
+\subsection*{课件习题}
+
+\xitic{课7-S5}（课件 7-7 课堂多选）一些不计重力的带电粒子在均匀磁场中运动，下列说法正确的是（\quad）
+
+A.\ 只要速度大小相同，粒子所受的磁场力就相同
+
+B.\ 粒子进入磁场后，速度可以保持不变
+
+C.\ 粒子动能一定不变
+
+D.\ 带电粒子的运动轨迹一定是圆
+
+\sol 答案 BC（多选题）。A 错：$\boldsymbol{F}=q\boldsymbol{v}\times\boldsymbol{B}$，磁场力大小 $F=qvB\sin\theta$ 还与 $\boldsymbol{v}$ 与 $\boldsymbol{B}$ 的夹角 $\theta$、电荷量及电荷正负有关，速度大小相同而方向不同时受力不同。B 对：若 $\boldsymbol{v}\parallel\boldsymbol{B}$，磁场力为零，粒子做匀速直线运动，速度矢量保持不变（即使 $\boldsymbol{v}\not\parallel\boldsymbol{B}$，速率也不变，只是速度方向改变）。C 对：洛伦兹力始终垂直于速度，不做功，由动能定理粒子动能一定不变。D 错：$\boldsymbol{v}\parallel\boldsymbol{B}$ 时轨迹为直线，$\boldsymbol{v}$ 与 $\boldsymbol{B}$ 斜交时为螺旋线，只有 $\boldsymbol{v}\perp\boldsymbol{B}$ 时轨迹才是圆。
+
+\xitic{课7-S6}（课件 7-7 课堂单选）给一块半导体通以从右向左的电流，放置在竖直向上的磁场中，在此半导体的两侧测量到了如图所示的电压（后表面带负电、前表面带正电），则该半导体内的运动电荷（\quad）
+
+A.\ 是正电荷\qquad B.\ 是负电荷\qquad C.\ 无法判断
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[blue!8] (-1.2,-0.25) -- (0.9,-0.25) -- (1.4,0.15) -- (-0.7,0.15) -- cycle;
+  \draw[thick] (-1.2,-0.25) -- (0.9,-0.25) -- (1.4,0.15) -- (-0.7,0.15) -- cycle;
+  \draw[thick] (-1.2,-0.25) -- (-1.2,-0.45) -- (0.9,-0.45) -- (0.9,-0.25);
+  \draw[thick] (-0.7,0.15) -- (-0.7,-0.05);
+  \draw[thick] (0.9,-0.45) -- (1.4,-0.05) -- (1.4,0.15);
+  \draw[->,very thick] (-1.45,0)--(-2.0,0) node[left]{$I$};
+  \draw[->,very thick,magenta!70!black] (0.1,0.75)--(0.1,0.3) node[above]{$\boldsymbol{B}$};
+  \draw[thick] (-0.7,0.15)--(-1.6,0.6) node[right]{$-$};
+  \draw[thick] (-1.2,-0.45)--(-1.9,-0.75) node[right]{$+$};
+  \node at (-1.75,-0.15) {$U_{\mathrm H}$};
+\end{tikzpicture}
+\figcaption{图 课7-S6\quad 半导体霍耳效应}
+\end{center}
+
+\sol 答案 B。电流向左，磁场竖直向上，由电流元受力 $\mathrm{d}\boldsymbol{F}=I\mathrm{d}\boldsymbol{l}\times\boldsymbol{B}$，磁场力方向垂直纸面向里（指向后表面）。若载流子为正电荷，正电荷向后表面偏转，后表面带正电、电势高；若载流子为负电荷，负电荷向后表面偏转，后表面带负电、电势低。题图后表面接负极、前表面接正极，即后表面电势低，故运动电荷为负电荷（电子），霍耳系数 $R_{\mathrm H}=\dfrac{1}{nq}<0$，与结论一致。
+
+\xitic{课7-S7}（课件 7-7 课堂单选）以下现象只与磁场对粒子的作用力有关的是（\quad）
+
+A.\ 带电粒子在质谱仪的速度选择器中运动
+
+B.\ 质谱仪中，通过速度选择器后带电粒子的偏转
+
+C.\ 带电粒子在螺旋加速器中的运动
+
+D.\ 霍尔效应中载流子的偏转
+
+\sol 答案 B。速度选择器中粒子同时受电场力 $qE$ 与磁场力 $qvB$，二者平衡使粒子沿直线通过，A 不选；通过速度选择器后，粒子进入只有磁场的偏转区，偏转只由洛伦兹磁场力提供，B 正确；螺旋加速器中粒子由交变电场加速、由磁场偏转，涉及电场力，C 不选；霍尔效应中载流子偏转虽源于磁场力，但稳态时霍尔电场力与之平衡，霍尔电压的建立伴随电场，现象整体并非只与磁场力有关，D 不选。
+
+\section{知识点 9：载流导线在磁场中所受的力\quad 磁力矩}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 安培力：磁场对电流元 $I\mathrm{d}\boldsymbol{l}$ 的作用力
+  \[
+    \mathrm{d}\boldsymbol{F}=I\mathrm{d}\boldsymbol{l}\times\boldsymbol{B},
+  \qquad
+    \mathrm{d}F=I\mathrm{d}lB\sin\varphi,
+  \]
+  $\varphi$ 为 $\mathrm{d}\boldsymbol{l}$（电流方向）与 $\boldsymbol{B}$ 的夹角；方向由右手螺旋定则：右手四指由 $I\mathrm{d}\boldsymbol{l}$ 经小于 $180^\circ$ 角弯向 $\boldsymbol{B}$，大拇指指向即安培力方向。
+  \item 有限长载流导线所受安培力：
+  \[
+    \boldsymbol{F}=\int_l I\mathrm{d}\boldsymbol{l}\times\boldsymbol{B}.
+  \]
+  均匀磁场中，任意形状闭合载流线圈所受合安培力为零；均匀磁场中一段载流导线受力等效于连接其两端点的直导线受力（有效长度）。
+  \item 两平行长直载流导线间的磁力：相距 $d$，电流 $I_1$、$I_2$，单位长度受力大小
+  \[
+    \frac{F}{l}=\frac{\mu_0I_1I_2}{2\pi d}.
+  \]
+  电流同向时相互吸引，反向时相互排斥。
+  \item 载流线圈的磁矩：$\boldsymbol{m}=NIS\boldsymbol{e}_n$（$N$ 匝、面积 $S$、电流 $I$）；$\boldsymbol{e}_n$ 与电流方向满足右手螺旋定则。
+  \item 磁场对载流线圈的磁力矩：
+  \[
+    \boldsymbol{M}=\boldsymbol{m}\times\boldsymbol{B},
+    \qquad
+    M=NISB\sin\theta,
+  \]
+  $\theta$ 为 $\boldsymbol{e}_n$（磁矩）与 $\boldsymbol{B}$ 的夹角。
+  \item 磁力矩的取向作用：$\theta=0$（磁矩与 $\boldsymbol{B}$ 同向）时 $M=0$，为稳定平衡；$\theta=\pi$ 时 $M=0$，为不稳定平衡；$\theta=\pi/2$ 时磁力矩最大 $M=NISB$。磁力矩总使线圈磁矩转向磁场方向。
+  \item 安培力的功与功能关系：安培力可做功（导体移动时）；载流线圈在均匀磁场中只受力矩作用，不发生平动（合力为零），但可转动。
+  \item 载流面上单位面积的安培力（电流面密度 $j$）：$\mathrm{d}f=j\,\mathrm{d}S\times B$；无限大载流平面单位面积受力 $f=jB_0$（$B_0$ 为外场）。
+  \item 解题步骤：取电流元 $I\mathrm{d}\boldsymbol{l}$ → 写 $\mathrm{d}\boldsymbol{F}=I\mathrm{d}\boldsymbol{l}\times\boldsymbol{B}$ → 判断各分量是否抵消 → 积分；力矩问题可用 $\boldsymbol{M}=\boldsymbol{m}\times\boldsymbol{B}$ 或直接积分 $\mathrm{d}\boldsymbol{M}=\boldsymbol{r}\times\mathrm{d}\boldsymbol{F}$。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{7.8}（教材 \S7-8 例 1）如图 7-42 所示，一个通有电流的闭合回路放在磁感强度为 $B$ 的均匀磁场中，回路的平面与磁感强度 $B$ 垂直。此回路由直导线 AB 和半径为 $r$ 的圆弧导线 BCA 组成。若回路的电流为 $I$，其流向为顺时针方向，问磁场作用于整个回路的力为多少？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-1.6,0)--(1.6,0);
+  \draw[thick] (-1.6,0) arc (180:0:1.6);
+  \draw[-{Stealth},thick] (0.8,0)--(-0.2,0);
+  \draw[-{Stealth},thick] (120:1.6) arc (120:80:1.6);
+  \node[left] at (-1.65,0) {$B$};
+  \node[right] at (1.65,0) {$A$};
+  \node[above] at (0,1.62) {$C$};
+  \fill (0,0) circle (1pt); \node[below] at (0,-0.05) {$O$};
+  \draw[dashed] (0,0)--(55:1.6) node[midway,above left=-1pt]{$r$};
+  \foreach \x in {-1.2,-0.6,0,0.6,1.2}
+    \foreach \y in {-0.28,0.45,0.95}
+      \node at (\x,\y) {\small $\times$};
+  \node at (-0.3,-0.55) {$I$};
+  \node at (2.15,0.55) {$\boldsymbol{B}$};
+\end{tikzpicture}
+\figcaption{图 7-42\quad 均匀磁场中的闭合载流回路}
+\end{center}
+
+\sol 闭合回路所受总磁场力为直导线 AB 与圆弧导线 BCA 所受安培力的矢量和。
+
+（1）直导线 AB 所受安培力：AB 垂直于磁场，长为 $|AB|$，故
+\[
+  F_1=BI|AB|,
+\]
+方向由右手螺旋定则确定，沿 $y$ 轴负方向（竖直向下）。
+
+（2）圆弧导线 BCA 所受安培力：在圆弧上取线元 $I\mathrm{d}\boldsymbol{l}$，其受力
+\[
+  \mathrm{d}\boldsymbol{F}_2=I\mathrm{d}\boldsymbol{l}\times\boldsymbol{B},
+\]
+大小 $\mathrm{d}F_2=BI\mathrm{d}l$，方向在 $xy$ 平面内并垂直于线元。设 $\theta$ 为 $\mathrm{d}\boldsymbol{F}_2$ 与 $x$ 轴夹角，则 $\mathrm{d}l=r\,\mathrm{d}\theta$。由对称性，圆弧上各线元受力沿 $x$ 方向的分量互相抵消：
+\[
+  F_{2x}=\int\mathrm{d}F_{2x}=0.
+\]
+沿 $y$ 方向的分量为 $\mathrm{d}F_{2y}=\mathrm{d}F_2\sin\theta$，均沿 $y$ 轴正向：
+\[
+  F_2=F_{2y}=\int_{\theta_0}^{\pi-\theta_0}BIr\sin\theta\,\mathrm{d}\theta
+  =BIr\left[\cos\theta_0-\cos(\pi-\theta_0)\right]
+  =BI(2r\cos\theta_0).
+\]
+由几何关系 $2r\cos\theta_0=|AB|$，故
+\[
+  F_2=BI|AB|.
+\]
+方向沿 $y$ 轴正向。
+
+由于 $F_1$ 与 $F_2$ 大小相等、方向相反，
+\[
+  \boldsymbol{F}=\boldsymbol{F}_1+\boldsymbol{F}_2=0.
+\]
+即整个闭合回路所受合磁场力为零。一般地，均匀磁场中任意闭合载流回路所受合安培力为零：
+\[
+  \boldsymbol{F}=\oint I\mathrm{d}\boldsymbol{l}\times\boldsymbol{B}
+  =I\left(\oint\mathrm{d}\boldsymbol{l}\right)\times\boldsymbol{B}=\boldsymbol{0}.
+\]
+（注意回路各部分仍受安培力作用，使回路有被拉紧的趋势。）
+
+\exa{7.9}（教材 \S7-8 例 2）载流导线间的磁场力。如图 7-43 所示，一无限长载流直导线与一半径为 $R$ 的圆电流处于同一平面内，它们的电流分别为 $I_1$ 和 $I_2$，直导线与圆心相距为 $d$，且 $R<d$。求作用在圆电流上的磁场力。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-2.4,0)--(-2.4,2.0);
+  \draw[-{Stealth}] (-2.4,1.4)--(-2.4,0.8) node[left]{$I_1$};
+  \draw[thick,blue!60!black] (0.5,0.8) circle (0.9);
+  \fill (0.5,0.8) circle (1pt); \node[below] at (0.5,0.2) {$O$};
+  \draw[dashed] (-2.4,0.8)--(0.5,0.8);
+  \draw[<->] (-2.4,-0.35)--(0.5,-0.35) node[midway,below]{$d$};
+  \node at (0.5,1.9) {$I_2$};
+  \node at (0.85,0.8) {$R$};
+  \fill (1.3,0.8) circle (1pt);
+  \draw[-{Stealth}] (1.3,0.8)--(1.75,0.8) node[right]{$x$};
+\end{tikzpicture}
+\figcaption{图 7-43\quad 无限长直导线与共面圆电流}
+\end{center}
+
+\sol 取直导线为 $y$ 轴，圆心 $O$ 位于 $x$ 轴正向距直导线 $d$ 处，坐标原点取在直导线上。圆电流上一点用极角 $\theta$ 表示：相对圆心的位置为 $(R\cos\theta,R\sin\theta)$，故该点到直导线的距离为
+\[
+  x=d+R\cos\theta.
+\]
+无限长直导线在该处产生的磁场垂直纸面向外，大小为
+\[
+  B=\frac{\mu_0I_1}{2\pi(d+R\cos\theta)}.
+\]
+圆电流元 $I_2\mathrm{d}l=I_2R\,\mathrm{d}\theta$ 所受安培力大小
+\[
+  \mathrm{d}F=BI_2R\,\mathrm{d}\theta
+  =\frac{\mu_0I_1I_2R}{2\pi}\frac{\mathrm{d}\theta}{d+R\cos\theta}.
+\]
+其方向垂直于圆电流切线沿径向（对正电流逆时针时向外或向内），分解为 $x$、$y$ 分量：
+\[
+  \mathrm{d}F_x=\mathrm{d}F\cos\theta,\qquad
+  \mathrm{d}F_y=\mathrm{d}F\sin\theta.
+\]
+积分：
+\[
+  F_x=\frac{\mu_0I_1I_2R}{2\pi}
+  \int_0^{2\pi}\frac{\cos\theta\,\mathrm{d}\theta}{d+R\cos\theta}
+  =\mu_0I_1I_2\left(1-\frac{d}{\sqrt{d^2-R^2}}\right),
+\]
+\[
+  F_y=\frac{\mu_0I_1I_2R}{2\pi}
+  \int_0^{2\pi}\frac{\sin\theta\,\mathrm{d}\theta}{d+R\cos\theta}=0.
+\]
+故圆电流所受磁场力为
+\[
+  \boldsymbol{F}=F_x\boldsymbol{i}
+  =\mu_0I_1I_2\left(1-\frac{d}{\sqrt{d^2-R^2}}\right)\boldsymbol{i}.
+\]
+因 $d>R$，$1-\dfrac{d}{\sqrt{d^2-R^2}}<0$，即 $F_x<0$，所以圆电流所受磁场力的方向指向直导线（若 $I_1$、$I_2$ 同号，表示两电流靠近部分同向相吸）。
+
+\exa{7.10}（教材 \S7-8 例 3）电磁弹射原理。如图 7-44 所示，两条平行的圆柱形导体轨道长为 $L$、半径为 $R$，轨道间距为 $d$（$L\gg d$），两轨道之间的棒状金属弹射体质量为 $m$，轨道和弹射体与外电源组成回路，通以大电流 $I$。（1）求弹射体受到的安培力；（2）如果弹射体从轨道的中部开始运动，加速的距离为 $L/2$，那么离开轨道时的出射速度是多少？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,-0.8)--(4.2,-0.8);
+  \draw[thick] (0,0.8)--(4.2,0.8);
+  \draw[thick] (1.2,-0.8) rectangle (1.5,0.8);
+  \draw[thick] (0,-0.8) arc (-90:90:0.25 and 0.8);
+  \draw[thick] (0,0.8) arc (90:-90:0.25 and 0.8);
+  \fill (1.35,0.3) circle (1pt); \node[above] at (1.35,0.9) {$m$};
+  \draw[-{Stealth},blue!60!black] (0.3,0.8)--(3.8,0.8);
+  \draw[-{Stealth},blue!60!black] (3.8,-0.8)--(0.3,-0.8);
+  \node at (3.3,0.45) {$I$};
+  \node at (2.7,-0.35) {$d$};
+  \draw[<->] (4.4,-0.8)--(4.4,0.8);
+  \node at (3.0,1.25) {$R$};
+\end{tikzpicture}
+\figcaption{图 7-44\quad 电磁弹射原理}
+\end{center}
+
+\sol （1）两平行轨道可看作两根半无限长载流直导线（电流均沿轨道方向、构成回路），在轨道之间距一轨道中心 $x$ 处产生的磁场为
+\[
+  B(x)=\frac{\mu_0I}{4\pi}\left(\frac{1}{R+x}+\frac{1}{R+d-x}\right),
+\]
+（每根半无限长导线产生 $\dfrac{\mu_0I}{4\pi r}$）。弹射体长为 $d$，通过电流 $I$，所受安培力
+\[
+  F=\int_0^d I B(x)\,\mathrm{d}x
+  =\frac{\mu_0I^2}{4\pi}\int_0^d
+  \left(\frac{1}{R+x}+\frac{1}{R+d-x}\right)\mathrm{d}x.
+\]
+计算积分：
+\[
+  \int_0^d\left(\frac{1}{R+x}+\frac{1}{R+d-x}\right)\mathrm{d}x
+  =2\ln\frac{R+d}{R},
+\]
+故
+\[
+  F=\frac{\mu_0I^2}{2\pi}\ln\frac{R+d}{R}.
+\]
+（2）弹射体从轨道中部开始加速，在电流 $I$ 保持不变时安培力为恒力，加速距离为 $L/2$。由动能定理
+\[
+  \frac12mv^2=F\frac L2
+  \;\Longrightarrow\;
+  v=\sqrt{\frac{FL}{m}}
+  =\left[\frac{\mu_0I^2L}{2\pi m}\ln\frac{R+d}{R}\right]^{1/2}.
+\]
+故弹射体出射速度大小为
+\[
+  v=\left(\frac{\mu_0I^2L}{2\pi m}\ln\frac{R+d}{R}\right)^{1/2}.
+\]
+
+\exa{7.11}（教材 \S7-8 例 4）如图 7-47(a) 所示，半径为 $0.20\,\mathrm{m}$、电流为 $20\,\mathrm{A}$、可绕 $Oy$ 轴旋转的圆形载流线圈放在均匀磁场中，磁感强度 $B$ 的大小为 $0.08\,\mathrm{T}$，方向沿 $Ox$ 轴正向。问线圈受力情况怎样？线圈所受的磁力矩又为多少？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[-{Stealth}] (0,0)--(2.4,0) node[right]{$x$};
+  \draw[-{Stealth}] (0,0)--(0,2.1) node[above]{$y$};
+  \draw[thick,blue!60!black] (0,0) ellipse (0.9 and 1.45);
+  \fill (0,0) circle (1pt); \node[below left] at (0,0) {$O$};
+  \draw[-{Stealth},thick] (1.4,-1.0)--(1.4,-0.2) node[below]{$\boldsymbol{M}$};
+  \node at (-1.0,1.45) {$P$};
+  \node at (1.0,1.45) {$J$};
+  \node at (-1.0,-1.45) {$K$};
+  \node at (1.0,-1.45) {$Q$};
+  \draw[dashed] (0,0)--(65:0.9 and 1.45) node[midway,above left=-1pt]{$R$};
+\end{tikzpicture}
+\figcaption{图 7-47\quad 均匀磁场中可绕 $Oy$ 轴转动的圆形载流线圈}
+\end{center}
+
+\sol 把圆线圈分为两个半圆 $PKJ$ 和 $JQP$。由例 7.8（半圆载流导线在均匀磁场中受力等效于其直径受力），每个半圆所受合安培力大小为
+\[
+  F_1=F_2=BI(2R)=0.08\times20\times2\times0.20\,\mathrm{N}
+  =0.64\,\mathrm{N}.
+\]
+两力方向相反且均垂直于线圈平面：一个沿 $-z$（垂直纸面向里），另一个沿 $+z$（垂直纸面向外），即
+\[
+  \boldsymbol{F}_1=-0.64\,\boldsymbol{k}\,\mathrm{N},\qquad
+  \boldsymbol{F}_2=+0.64\,\boldsymbol{k}\,\mathrm{N}.
+\]
+故线圈所受合力为零，但两力不在同一直线上，构成力偶，产生磁力矩。
+
+磁力矩可用两种方法求：
+（1）按定义积分：取电流元 $I\mathrm{d}l$，它对 $Oy$ 轴的力臂为 $x$，力矩 $\mathrm{d}M=x\,\mathrm{d}F=IBx\,\mathrm{d}l\sin\theta$；由 $x=R\sin\theta$、$\mathrm{d}l=R\,\mathrm{d}\theta$，
+\[
+  \mathrm{d}M=IBR^2\sin^2\theta\,\mathrm{d}\theta.
+\]
+积分一周：
+\[
+  M=IBR^2\int_0^{2\pi}\sin^2\theta\,\mathrm{d}\theta
+  =IB\pi R^2.
+\]
+代入数值：
+\[
+  M=20\times0.08\times\pi\times(0.20)^2\,\mathrm{N\cdot m}
+  \approx0.20\,\mathrm{N\cdot m}.
+\]
+方向沿 $Oy$ 轴正向。
+
+（2）用磁力矩公式：线圈磁矩
+\[
+  \boldsymbol{m}=IS\boldsymbol{k}=I\pi R^2\boldsymbol{k},
+\]
+磁感强度 $\boldsymbol{B}=B\boldsymbol{i}$，故
+\[
+  \boldsymbol{M}=\boldsymbol{m}\times\boldsymbol{B}
+  =I\pi R^2B\,\boldsymbol{k}\times\boldsymbol{i}
+  =I\pi R^2B\,\boldsymbol{j}
+  \approx0.20\,\boldsymbol{j}\,\mathrm{N\cdot m}.
+\]
+两种方法结果一致，磁力矩大小为 $0.20\,\mathrm{N\cdot m}$，方向沿 $Oy$ 轴正向；该力矩使线圈的磁矩转向磁场方向（绕 $Oy$ 轴旋转）。
+
+\subsection*{课件例题}
+
+\exac{7.12}（补充例题 第 5 题）在磁感强度为 $B$ 的均匀磁场中，有一圆形载流导线，$a$、$b$、$c$ 是圆上三个长度相等的电流元，其位置如图所示：$a$ 在圆顶部且电流元方向与 $\boldsymbol{B}$ 同向，$b$ 在圆右侧且电流元方向与 $\boldsymbol{B}$ 垂直，$c$ 在圆左下方且电流元方向与 $\boldsymbol{B}$ 成 $135^\circ$（取小于 $180^\circ$ 的夹角）角。则它们所受安培力大小的关系为（\quad）
+
+A.\ $F_a>F_b>F_c$\qquad B.\ $F_a<F_b<F_c$\qquad C.\ $F_b>F_c>F_a$\qquad D.\ $F_a>F_c>F_b$
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick,magenta!60!black] (0,0) circle (1.2);
+  \foreach \y in {-0.8,-0.2,0.4,0.9} \draw[->,thick,red!60!black] (-1.9,\y)--(1.9,\y);
+  \node at (2.1,-0.5) {$\boldsymbol{B}$};
+  \draw[->,very thick,magenta!60!black] (0,1.2)--(0.45,1.2);
+  \node[above] at (0.1,1.25) {$a$};
+  \draw[->,very thick,magenta!60!black] (1.2,0)--(1.2,-0.45);
+  \node[right] at (1.25,0) {$b$};
+  \draw[->,very thick,magenta!60!black] (-0.98,-0.7)--(-0.6,-1.05);
+  \node[left] at (-1.05,-0.72) {$c$};
+\end{tikzpicture}
+\figcaption{图 课7-12\quad 均匀磁场中的圆形载流导线}
+\end{center}
+
+\sol 答案 C。电流元所受安培力大小 $\mathrm{d}F=I\mathrm{d}l\,B\sin\theta$，其中 $\theta$ 为电流元方向与 $\boldsymbol{B}$ 的夹角。$a$ 处电流元与 $\boldsymbol{B}$ 平行，$\theta=0^\circ$，$F_a=0$；$b$ 处电流元与 $\boldsymbol{B}$ 垂直，$\theta=90^\circ$，$F_b=I\mathrm{d}l\,B$ 最大；$c$ 处 $\theta=135^\circ$，$F_c=I\mathrm{d}l\,B\sin135^\circ\approx0.707\,I\mathrm{d}l\,B$，介于两者之间。故 $F_b>F_c>F_a$。
+
+\exac{7.13}（课件 7-8 例 2）如图所示，求不规则平面载流导线在均匀磁场中所受的力，已知磁感强度 $\boldsymbol{B}$ 和电流 $I$。导线两端点 O、P 的连线长为 $L$，沿 $x$ 轴，$\boldsymbol{B}$ 垂直纸面向里。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \foreach \x in {-0.3,0.3,0.9,1.5,2.1,2.7,3.3}
+    \foreach \y in {-0.7,0.0,0.7}
+      \node at (\x,\y) {\scriptsize $\times$};
+  \draw[->,thick] (-0.4,0)--(3.8,0) node[right]{$x$};
+  \draw[->,thick] (0,-0.9)--(0,1.35) node[left]{$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[very thick,blue!55!black] plot[smooth,domain=0:3.3,samples=60]
+    (\x,{0.7*sin(deg(\x*2.0))*0.6+0.25*sin(deg(\x*3.1))});
+  \fill (3.3,0) circle (1.4pt); \node[below right] at (3.3,0) {$P$};
+  \draw[<->] (0,-0.65)--(3.3,-0.65) node[midway,below]{$L$};
+  \node at (0.5,0.55) {$I$};
+  \node at (3.1,1.0) {$\boldsymbol{B}$};
+\end{tikzpicture}
+\figcaption{图 课7-13\quad 均匀磁场中的不规则平面载流导线}
+\end{center}
+
+\sol 取图示坐标系，O 为原点，$x$ 轴沿 OP，$\boldsymbol{B}=-B\boldsymbol{k}$（垂直纸面向里）。在导线上取电流元 $I\mathrm{d}\boldsymbol{l}=I(\mathrm{d}x\,\boldsymbol{i}+\mathrm{d}y\,\boldsymbol{j})$，受力
+\[
+  \mathrm{d}\boldsymbol{F}=I\mathrm{d}\boldsymbol{l}\times\boldsymbol{B}
+  =I(\mathrm{d}x\,\boldsymbol{i}+\mathrm{d}y\,\boldsymbol{j})\times(-B\boldsymbol{k})
+  =IB(\mathrm{d}x\,\boldsymbol{j}-\mathrm{d}y\,\boldsymbol{i}),
+\]
+即 $\mathrm{d}F_x=-IB\,\mathrm{d}y$，$\mathrm{d}F_y=IB\,\mathrm{d}x$。沿导线从 O 到 P 积分，两端 $y_O=y_P=0$、$x_P-x_O=L$，故
+\[
+  F_x=-IB\int_O^P\mathrm{d}y=0,\qquad
+  F_y=IB\int_O^P\mathrm{d}x=IBL.
+\]
+因此
+\[
+  \boldsymbol{F}=BIL\,\boldsymbol{j},
+\]
+方向沿 $+y$（向上），大小 $BIL$。结论：任意平面载流导线在均匀磁场中所受的力，与其始点和终点相同的载流直导线所受的磁场力相同；积分中弯曲形状的影响相互抵消，只由等效长度 $\overline{OP}=L$ 决定。
+
+\subsection*{课件习题}
+
+\xitic{课7-S8}（课件 7-8 课堂单选）以下线圈处于稳定平衡状态的是（\quad）
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  % A: field into page, coil clockwise -> m into page, parallel to B
+  \foreach \x in {0,0.45,0.9} \foreach \y in {0.05,0.5,0.95} \node at (\x,\y) {\scriptsize $\times$};
+  \draw[thick,blue!60!black] (0.22,0.15) rectangle (0.68,0.85);
+  \draw[->,thick] (0.22,0.3)--(0.22,0.65);
+  \node at (0.45,-0.3) {A};
+  % B: field in plane, coil plane parallel to B -> m perpendicular to B
+  \begin{scope}[shift={(2.3,0)}]
+    \foreach \y in {0.12,0.42,0.72,1.02} \draw[->,thick] (-0.65,\y)--(0.55,\y);
+    \draw[thick,blue!60!black] (-0.38,0.15) rectangle (0.12,0.85);
+    \draw[->,thick] (-0.38,0.3)--(-0.38,0.65);
+    \node at (-0.13,-0.3) {B};
+  \end{scope}
+  % C: field out of page, m into page -> antiparallel, unstable
+  \begin{scope}[shift={(4.6,0)}]
+    \foreach \x in {-0.4,0,0.4} \foreach \y in {0.05,0.5,0.95} \fill (\x,\y) circle (0.7pt);
+    \draw[thick,blue!60!black] (-0.18,0.15) rectangle (0.32,0.85);
+    \draw[->,thick] (-0.18,0.3)--(-0.18,0.65);
+    \node at (0.07,-0.3) {C};
+  \end{scope}
+\end{tikzpicture}
+\figcaption{图 课7-S8\quad 三种磁场中的矩形线圈}
+\end{center}
+
+\sol 答案 A。稳定平衡条件是线圈磁矩 $\boldsymbol{m}$ 与 $\boldsymbol{B}$ 同向（$\theta=0$），此时 $\boldsymbol{M}=\boldsymbol{m}\times\boldsymbol{B}=0$，微小偏离时磁力矩使线圈回到平衡位置。A 中磁场垂直纸面向里，线圈左边电流向上，整体为顺时针（正视），由右手螺旋定则磁矩垂直纸面向里，与 $\boldsymbol{B}$ 同向，故为稳定平衡。B 中 $\boldsymbol{B}$ 与线圈平面平行，$\boldsymbol{m}\perp\boldsymbol{B}$，磁力矩最大，不是平衡状态。C 中磁场垂直纸面向外，而磁矩垂直纸面向里，$\boldsymbol{m}$ 与 $\boldsymbol{B}$ 反向（$\theta=\pi$），为不稳定平衡。
+
+\xitic{课7-S9}（课件 7-8 课堂单选）如图所示，一根长直导线载有电流 $I_1$（向上），其右侧共面的矩形回路载有电流 $I_2$（回路右侧边电流向下，即回路电流顺时针）。该矩形线圈受到的直导线的合力方向是（\quad）
+
+A.\ 向左\qquad B.\ 向右\qquad C.\ 垂直纸面向内\qquad D.\ 垂直纸面向外
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick,dashed] (0,-1.6)--(0,1.6);
+  \draw[->,very thick] (0,-1.0)--(0,1.2);
+  \node[left] at (-0.1,0.5) {$I_1$};
+  \draw[thick] (1.0,-0.7) rectangle (2.1,0.7);
+  \draw[->,thick] (2.1,0.35)--(2.1,-0.35);
+  \node[left] at (2.0,0.0) {$I_2$};
+\end{tikzpicture}
+\figcaption{图 课7-S9\quad 长直导线与共面矩形回路}
+\end{center}
+
+\sol 答案 A（向左）。直导线 $I_1$ 在右侧产生的磁场垂直纸面向里，大小 $B=\dfrac{\mu_0I_1}{2\pi x}$（$x$ 为到直导线的距离）。回路四边受力：上、下两条水平边电流方向相反（上边向右、下边向左），所处磁场相同，受力大小相等、方向相反（上边向上、下边向下），互相抵消。左侧边电流向上，与 $I_1$ 同向，受安培力指向直导线（向左）；右侧边电流向下，与 $I_1$ 反向，受安培力向右（排斥）。左侧边离直导线更近，所在处磁场更强，故吸引力大于排斥力，合力向左，指向直导线。
+
+\section{知识点 10：磁场中的磁介质}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 磁介质：处于磁场中能被磁化、并产生附加磁场的物质。$\boldsymbol{B}=\boldsymbol{B}_0+\boldsymbol{B}'$，$B_0$ 为真空中原磁场，$B'$ 为磁介质被磁化产生的附加磁场。
+  \item 磁介质的分类：
+  （1）顺磁质：$B'$ 与 $B_0$ 同向，$B>B_0$ 但 $B'\ll B_0$，如铝、氧、锰等；
+  （2）抗磁质：$B'$ 与 $B_0$ 反向，$B<B_0$ 但 $|B'|\ll B_0$，如铜、铋、氢等；顺磁质、抗磁质统称弱磁性物质；
+  （3）铁磁质：$B'$ 与 $B_0$ 同向且 $B'\gg B_0$（可达 $B_0$ 的 $10^2\sim10^4$ 倍），如铁、镍、钴及其合金。
+  \item 磁化机理：顺磁质分子固有磁矩不为零，外磁场中分子磁矩受磁力矩作用转向外磁场方向；抗磁质分子固有磁矩为零，外磁场使电子轨道运动产生与外磁场反向的附加磁矩。
+  \item 磁化强度：单位体积内分子磁矩的矢量和
+  \[
+    \boldsymbol{M}=\frac{\sum\boldsymbol{m}_i}{\Delta V},
+  \]
+  单位 $\mathrm{A\cdot m^{-1}}$。均匀磁化介质表面出现磁化电流（束缚电流），磁化电流面密度 $i_s=M$（圆柱形介质，$i_s$ 方向由右手螺旋定则确定）。
+  \item 磁场强度：$\boldsymbol{H}=\dfrac{\boldsymbol{B}}{\mu_0}-\boldsymbol{M}$，单位 $\mathrm{A\cdot m^{-1}}$。
+  \item 磁介质中的安培环路定理：
+  \[
+    \oint_l\boldsymbol{H}\cdot\mathrm{d}\boldsymbol{l}
+    =\sum_{i}I_{0i},
+  \]
+  磁场强度沿任意闭合回路的环流等于回路所包围的传导电流的代数和；与磁化电流无关。
+  \item 线性磁介质：$\boldsymbol{M}=\chi_{\mathrm m}\boldsymbol{H}$，$\chi_{\mathrm m}$ 为磁化率（无量纲）；$\mu_{\mathrm r}=1+\chi_{\mathrm m}$ 为相对磁导率，$\mu=\mu_0\mu_{\mathrm r}$ 为磁导率；
+  \[
+    \boldsymbol{B}=\mu_0\mu_{\mathrm r}\boldsymbol{H}=\mu\boldsymbol{H}.
+  \]
+  顺磁质 $\chi_{\mathrm m}>0$（$\mu_{\mathrm r}>1$），抗磁质 $\chi_{\mathrm m}<0$（$\mu_{\mathrm r}<1$），真空 $\chi_{\mathrm m}=0,\mu_{\mathrm r}=1$。
+  \item 铁磁质：内部存在磁畴；磁化曲线非线性，$B$-$H$ 存在磁滞回线（剩磁 $B_r$、矫顽力 $H_c$）；温度超过居里点时铁磁性消失变为顺磁质。软磁材料矫顽力小、磁滞损耗小（变压器铁芯）；硬磁材料剩磁、矫顽力大（永磁体）。
+  \item 磁屏蔽：用高磁导率软磁材料做成罩壳，磁感线主要从罩壁内通过，腔内磁场很弱，可屏蔽外磁场对腔内仪器的影响。
+  \item 解题步骤：由 $\oint\boldsymbol{H}\cdot\mathrm{d}\boldsymbol{l}=\sum I_0$ 求 $\boldsymbol{H}$ → 由 $\boldsymbol{B}=\mu_0\mu_{\mathrm r}\boldsymbol{H}$ 求 $\boldsymbol{B}$ → 由 $\boldsymbol{M}=\chi_{\mathrm m}\boldsymbol{H}$ 或 $\boldsymbol{M}=\dfrac{\boldsymbol{B}}{\mu_0}-\boldsymbol{H}$ 求 $\boldsymbol{M}$。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{7.12}（教材 \S7-9 例）如图 7-52 所示，两个半径分别为 $r$ 和 $R$ 的“无限长”同轴圆筒形导体之间充以相对磁导率为 $\mu_{\mathrm r}$ 的磁介质。当两圆筒通有相反方向的电流 $I$ 时，试求：（1）磁介质中任意点 $P$ 的磁感强度的大小；（2）圆筒外面一点 $Q$ 的磁感强度的大小。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick] (0,0) circle (0.55);
+  \fill[gray!15] (0,0) circle (1.6);
+  \fill[white] (0,0) circle (0.55);
+  \draw[thick] (0,0) circle (1.6);
+  \fill (0,0) circle (1pt);
+  \node at (-0.35,0.35) {$I$};
+  \node at (0.35,-0.35) {$I$};
+  \node at (0.28,0.35) {$r$};
+  \node at (1.05,-0.35) {$R$};
+  \fill (2.1,0) circle (1pt); \node[below] at (2.1,0) {$Q$};
+  \draw[dashed] (0,0)--(2.1,0) node[midway,below]{$d_2$};
+  \fill (0.95,0.45) circle (1pt); \node[above] at (0.95,0.45) {$P$};
+  \draw[dashed] (0,0)--(0.95,0.45) node[midway,above left=-1pt]{$d_1$};
+  \node at (1.1,0.95) {$\mu_{\mathrm r}$};
+\end{tikzpicture}
+\figcaption{图 7-52\quad 充有磁介质的同轴圆筒形导体}
+\end{center}
+
+\sol （1）两同轴圆筒通以反向电流，磁场具有轴对称性。设磁介质中点 $P$ 到轴线 $OO'$ 的垂直距离为 $d_1$，以 $d_1$ 为半径作一与轴线垂直的圆形安培回路，回路上各点 $\boldsymbol{H}$ 沿切线且大小相等：
+\[
+  \oint_l\boldsymbol{H}\cdot\mathrm{d}\boldsymbol{l}
+  =H\cdot2\pi d_1=I,
+\]
+故
+\[
+  H=\frac{I}{2\pi d_1}.
+\]
+由 $\boldsymbol{B}=\mu_0\mu_{\mathrm r}\boldsymbol{H}$，点 $P$ 的磁感强度大小为
+\[
+  B=\mu_0\mu_{\mathrm r}H
+  =\frac{\mu_0\mu_{\mathrm r}I}{2\pi d_1}.
+\]
+（2）设圆筒外面点 $Q$ 到轴线距离为 $d_2$，以 $d_2$ 为半径作圆形安培回路。该回路包围内、外两圆筒的电流大小相等、方向相反，传导电流代数和为零：
+\[
+  \sum I_0=I-I=0.
+\]
+由磁介质中的安培环路定理
+\[
+  H\cdot2\pi d_2=0
+  \;\Longrightarrow\;
+  H=0,
+\]
+故
+\[
+  B=\mu_0\mu_{\mathrm r}H=0.
+\]
+即同轴圆筒外部磁场为零。
+
+\subsection*{课件习题}
+
+\xitic{课7-4}（补充习题 第 4 题）如图所示，一根长直同轴电缆，内导体半径为 $R_1$，外导体为内半径 $R_2$、外半径 $R_3$ 的圆筒，内外导体之间充满相对磁导率为 $\mu_{\mathrm r}$（$\mu_{\mathrm r}<1$）的磁介质，导体的磁化可忽略不计。电缆沿轴向通有稳恒电流 $I$，内外导体上电流方向相反。求：（1）空间各区域内的磁感强度和磁化强度；（2）磁介质表面的磁化电流。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \fill[gray!25] (0,0) circle (1.6);
+  \fill[white] (0,0) circle (1.2);
+  \fill[gray!25] (0,0) circle (0.5);
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick] (0,0) circle (1.2);
+  \draw[thick] (0,0) circle (0.5);
+  \fill (0,0) circle (1pt);
+  \node at (0.28,0.28) {\small $R_1$};
+  \draw[dashed] (0,0)--(150:1.2);
+  \node[fill=white,inner sep=1pt] at (150:0.88) {\small $R_2$};
+  \draw[dashed] (0,0)--(30:1.6);
+  \node[fill=white,inner sep=1pt] at (30:1.45) {\small $R_3$};
+  \node at (-0.55,-0.5) {$\mu_{\mathrm r}$};
+\end{tikzpicture}
+\figcaption{图 课7-4\quad 充磁介质的同轴电缆横截面}
+\end{center}
+
+\sol 设电流在导体截面上均匀分布，取半径为 $r$ 的同轴圆为安培回路。由磁介质中的安培环路定理 $\oint\boldsymbol{H}\cdot\mathrm{d}\boldsymbol{l}=2\pi rH=\sum I_{0i}$。
+
+（1）各区域的 $H$、$B$、$M$：
+
+（i）$r<R_1$（内导体内）：回路包围电流 $I\dfrac{r^2}{R_1^2}$，
+\[
+  H=\frac{Ir}{2\pi R_1^2},\qquad
+  M=0\ (\text{导体内忽略磁化}),\qquad
+  B=\mu_0H=\frac{\mu_0Ir}{2\pi R_1^2}.
+\]
+（ii）$R_1<r<R_2$（磁介质中）：回路包围内导体全部电流 $I$，
+\[
+  H=\frac{I}{2\pi r},\qquad
+  B=\mu_0\mu_{\mathrm r}H=\frac{\mu_0\mu_{\mathrm r}I}{2\pi r},
+\]
+\[
+  M=\chi_{\mathrm m}H=(\mu_{\mathrm r}-1)H
+  =\frac{(\mu_{\mathrm r}-1)I}{2\pi r}.
+\]
+因 $\mu_{\mathrm r}<1$，$M<0$，即磁化强度与 $H$ 反向（抗磁质），大小 $|M|=\dfrac{(1-\mu_{\mathrm r})I}{2\pi r}$。
+
+（iii）$R_2<r<R_3$（外导体内）：回路包围内导体电流 $I$ 与外导体中半径 $R_2$ 到 $r$ 之间反向电流 $I\dfrac{r^2-R_2^2}{R_3^2-R_2^2}$，
+\[
+  \sum I_{0i}=I-I\frac{r^2-R_2^2}{R_3^2-R_2^2}
+  =I\frac{R_3^2-r^2}{R_3^2-R_2^2},
+\]
+故
+\[
+  H=\frac{I(R_3^2-r^2)}{2\pi r(R_3^2-R_2^2)},\qquad
+  M=0,\qquad
+  B=\mu_0H=\frac{\mu_0I(R_3^2-r^2)}{2\pi r(R_3^2-R_2^2)}.
+\]
+（iv）$r>R_3$：内外导体电流等值反向，代数和为零，
+\[
+  H=0,\qquad B=0,\qquad M=0.
+\]
+
+（2）磁介质中的磁化强度沿圆周方向，$M(r)\cdot2\pi r=(\mu_{\mathrm r}-1)I$，与 $r$ 无关。介质表面磁化电流面密度 $\boldsymbol{i}_s=\boldsymbol{M}\times\boldsymbol{n}$（$\boldsymbol{n}$ 为介质的外法线方向）：
+
+内表面 $r=R_1$（$\boldsymbol{n}=-\boldsymbol{e}_r$）：
+\[
+  i_{s1}=|M(R_1)|
+  =\frac{(1-\mu_{\mathrm r})I}{2\pi R_1},
+\]
+方向与内导体电流相反；外表面 $r=R_2$（$\boldsymbol{n}=+\boldsymbol{e}_r$）：
+\[
+  i_{s2}=|M(R_2)|
+  =\frac{(1-\mu_{\mathrm r})I}{2\pi R_2},
+\]
+方向与内导体电流相同。
+
+每个表面的总磁化电流（面密度乘周长）分别为
+\[
+  I_{s1}=i_{s1}\cdot2\pi R_1=(1-\mu_{\mathrm r})I,\qquad
+  I_{s2}=i_{s2}\cdot2\pi R_2=(1-\mu_{\mathrm r})I,
+\]
+两者大小相等、方向相反，净磁化电流为零；这与介质内 $\oint\boldsymbol{M}\cdot\mathrm{d}\boldsymbol{l}=(\mu_{\mathrm r}-1)I$（恒定）以及 $r>R_3$ 时 $B=0$ 相互印证。
+

@@ -1,0 +1,1798 @@
+\chapter{光学}
+
+\section{知识点 1：相干光}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 光波是电磁波，引起人眼视觉或底片感光的是电场强度 $\boldsymbol{E}$，故把 $\boldsymbol{E}$ 矢量称为光矢量。
+  \item 相干条件：两束光频率相同、振动方向相同、相位差恒定（或相位相同）。满足相干条件的光称为相干光，相应光源为相干光源。
+  \item 普通光源的发光特点：原子或分子每次发光的持续时间约 $10^{-11}\sim10^{-8}\,\mathrm{s}$，发出一个个有限长的波列；不同原子各自独立、间歇、随机发光，相位和振动方向无确定关系。因此两个独立光源（甚至同一光源的不同部分）发出的光不相干。
+  \item 获得相干光的原则：把同一光源同一点发出的同一波列“一分为二”，使两束光经历不同路径后再相遇，则频率相同、振动方向相同、相位差恒定。
+  \item 振幅分割法：利用反射、折射把同一波阵面上某处振幅分成两部分（如薄膜上、下表面反射光；迈克耳孙干涉仪的分光板）。
+  \item 波阵面分割法：从同一波阵面上取两部分作为相干光源（如杨氏双缝、劳埃德镜）。
+  \item 激光光源：激光器输出的光具有很好的相干性，可直接用于演示干涉、衍射现象。
+  \item 注意：干涉、衍射现象说明光具有波动性；只有偏振现象才能说明光是横波。
+\end{itemize}
+\end{keypoints}
+
+\section{知识点 2：杨氏双缝干涉\quad 光程和光程差\quad 劳埃德镜}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 杨氏双缝干涉：单缝 S 形成线光源，S 到双缝 $\mathrm{S}_1$、$\mathrm{S}_2$ 等距，两缝为相干光源。屏上出现与缝平行的明暗相间直条纹。
+  \item 双缝干涉定量条件：设双缝间距 $d$，双缝到屏距离 $d'$（$d'\gg d$），屏上点距中心 $O$ 为 $x$，衍射角 $\theta$，则波程差
+  \[
+    \Delta r=r_2-r_1\approx d\sin\theta\approx d\frac{x}{d'}.
+  \]
+  明纹中心：
+  \[
+    d\sin\theta=\pm k\lambda,\qquad x=\pm\frac{d'}{d}k\lambda,\quad k=0,1,2,\cdots
+  \]
+  暗纹中心：
+  \[
+    d\sin\theta=\pm(2k+1)\frac{\lambda}{2},\qquad
+    x=\pm\frac{d'}{2d}(2k+1)\lambda,\quad k=0,1,2,\cdots
+  \]
+  \item 相邻明纹（或暗纹）中心间距：
+  \[
+    \Delta x=\frac{d'}{d}\lambda,
+  \]
+  与 $k$ 无关，条纹等间距分布。$k=0$ 为中央明纹（白光时为白色），两侧对称分布各级条纹；波长越短，条纹间距越小。
+  \item 光程：光在折射率为 $n$ 的介质中传播几何路程 $L$，其相位变化相当于在真空中传播 $nL$，定义光程 $L'=nL$。光程差 $\Delta$ 与相位差关系：
+  \[
+    \Delta\varphi=\frac{2\pi}{\lambda}\Delta,
+  \]
+  $\lambda$ 为真空中的波长。干涉加强：$\Delta=\pm k\lambda$；干涉减弱：$\Delta=\pm(2k+1)\lambda/2$。
+  \item 半波损失：光从光疏介质射向光密介质（折射率由小到大）并在分界面上反射时，反射光相位跃变 $\pi$，相当于附加 $(\pm)\lambda/2$ 的光程差。光从光密到光疏反射无半波损失；透射光不产生相位跃变。
+  \item 劳埃德镜：缝光源 S 发出的光一部分直接射到屏上，一部分经平面镜反射后射到屏上；反射光可看作由虚光源 $S'$ 发出，$S$ 与 $S'$ 构成相干光源。因反射光有半波损失，镜面与屏接触处出现暗纹（与杨氏双缝中心明纹相反）。
+  \item 结论：双缝干涉条件与单缝衍射暗纹条件的数学形式容易混淆，须注意区分（双缝明纹对应 $d\sin\theta=k\lambda$；单缝暗纹对应 $b\sin\theta=k\lambda$）。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{11.1}（教材 \S11-2 例 1）单色光照射到相距为 $0.2\,\mathrm{mm}$ 的双缝上，双缝与屏幕的垂直距离为 $10\,\mathrm{m}$。（1）若屏上第一级干涉明纹到同侧的第四级明纹中心间的距离为 $75\,\mathrm{mm}$，求单色光的波长；（2）若入射光的波长为 $600\,\mathrm{nm}$，求相邻两暗纹中心间的距离。
+
+\sol 已知双缝间距 $d=0.2\,\mathrm{mm}=2.0\times10^{-4}\,\mathrm{m}$，双缝到屏的距离 $d'=10\,\mathrm{m}$。
+
+（1）第 $k$ 级明纹中心坐标为
+\[
+  x_k=\pm\frac{d'}{d}k\lambda.
+\]
+同侧第一级与第四级明纹中心间距为
+\[
+  \Delta x_{14}=x_4-x_1
+  =\frac{d'}{d}(4-1)\lambda
+  =3\frac{d'}{d}\lambda.
+\]
+故
+\[
+  \lambda=\frac{d}{3d'}\Delta x_{14}.
+\]
+代入 $\Delta x_{14}=75\,\mathrm{mm}=75\times10^{-3}\,\mathrm{m}$：
+\[
+  \lambda=\frac{2.0\times10^{-4}\times75\times10^{-3}}{3\times10}
+  \,\mathrm{m}
+  =5.0\times10^{-7}\,\mathrm{m}
+  =500\,\mathrm{nm}.
+\]
+（2）当 $\lambda'=600\,\mathrm{nm}=600\times10^{-9}\,\mathrm{m}$ 时，相邻暗纹中心距离等于相邻明纹中心距离：
+\[
+  \Delta x=\frac{d'}{d}\lambda'
+  =\frac{10}{2.0\times10^{-4}}\times600\times10^{-9}\,\mathrm{m}
+  =3.0\times10^{-2}\,\mathrm{m}
+  =30\,\mathrm{mm}.
+\]
+故波长为 $500\,\mathrm{nm}$；$\lambda=600\,\mathrm{nm}$ 时相邻暗纹间距为 $30\,\mathrm{mm}$。注意只有在 $d'\gg d$ 时近似式 $d\sin\theta\approx d x/d'$ 才足够准确。
+
+\exa{11.2}（教材 \S11-2 例 2；课件 11-2 例 3）在杨氏双缝干涉实验中，用波长 $\lambda=550\,\mathrm{nm}$ 的单色光垂直照射在双缝上。假设能够用一厚度为 $e=6.6\times10^{-6}\,\mathrm{m}$、折射率为 $n=1.58$ 的云母片覆盖在上方的狭缝上（图 11-10），问：（1）屏上干涉条纹有什么变化？（2）屏上中央点 $O$ 现在是明纹还是暗纹？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-1.9,-1.2)--(-1.9,1.2);
+  \draw[thick] (-1.75,0.75)--(-1.75,1.2);
+  \draw[thick] (-1.75,-1.2)--(-1.75,-0.75);
+  \node[left] at (-1.95,0.95) {$\mathrm{S}_1$};
+  \node[left] at (-1.95,-0.95) {$\mathrm{S}_2$};
+  \draw[fill=gray!40] (-1.86,0.6) rectangle (-1.64,1.05);
+  \draw[dashed] (-1.9,0)--(2.2,0);
+  \draw[thick] (2.2,-1.4)--(2.2,1.4);
+  \node[right] at (2.25,0.05) {$O$};
+  \draw[-{Stealth},blue!60!black] (-1.7,0.9)--(2.2,0.05);
+  \draw[-{Stealth},blue!60!black] (-1.7,-0.9)--(2.2,0.0);
+  \node at (-0.6,0.65) {$1$};
+  \node at (-0.6,-0.55) {$2$};
+  \node at (-1.25,0.45) {$n,e$};
+  \node at (0.6,-1.55) {屏};
+\end{tikzpicture}
+\figcaption{图 11-10\quad 上缝覆盖云母片的双缝干涉}
+\end{center}
+
+\sol （1）云母片使通过上方狭缝的光增加附加光程
+\[
+  \Delta L=(n-1)e.
+\]
+原来零级明纹对应的光程差为零；覆盖后，中央点两光路的光程差变为 $\Delta L$，故各级明纹的位置发生平移。相邻条纹间距只由 $\lambda,d,d'$ 决定，与光程差的常量平移无关，故条纹间距不变，只是干涉条纹整体向上平移。
+（2）两束光到达点 $O$ 的几何路程相等，上方光线因云母片有附加光程 $(n-1)e$。令该附加光程等于波长整数倍：
+\[
+  (n-1)e=k\lambda,
+\]
+则
+\[
+  k=\frac{(n-1)e}{\lambda}
+  =\frac{(1.58-1)\times6.6\times10^{-6}}{550\times10^{-9}}
+  =\frac{0.58\times6.6\times10^{-6}}{5.50\times10^{-7}}
+  \approx6.96\approx7.
+\]
+$k$ 为整数，故 $O$ 点仍为明纹中心（原来下方的第 7 级明纹移到了屏幕中央）。所以点在 $O$ 处出现明纹，条纹整体向上移动，条纹间距不变。
+
+\subsection*{课件例题}
+
+\exac{11.1}（课件 11-2 例 1）在杨氏双缝干涉实验中，用波长 $\lambda=589.3\,\mathrm{nm}$ 的钠灯作光源，屏幕距双缝的距离 $d'=800\,\mathrm{mm}$。问：（1）当双缝间距 $d=1\,\mathrm{mm}$ 时，两相邻明条纹中心间距是多少？（2）假设双缝间距 $d=10\,\mathrm{mm}$，两相邻明条纹中心间距又是多少？
+
+\sol 相邻明纹中心间距
+\[
+  \Delta x=\frac{d'}{d}\lambda .
+\]
+（1）$d=1\,\mathrm{mm}=1.0\times10^{-3}\,\mathrm{m}$：
+\[
+  \Delta x=\frac{0.800}{1.0\times10^{-3}}\times589.3\times10^{-9}\,\mathrm{m}
+  =4.71\times10^{-4}\,\mathrm{m}=0.471\,\mathrm{mm}.
+\]
+（2）$d=10\,\mathrm{mm}=1.0\times10^{-2}\,\mathrm{m}$：
+\[
+  \Delta x'=\frac{0.800}{1.0\times10^{-2}}\times589.3\times10^{-9}\,\mathrm{m}
+  =4.71\times10^{-5}\,\mathrm{m}=0.0471\,\mathrm{mm}.
+\]
+双缝间距增大为原来的 10 倍，条纹间距缩小为原来的 $1/10$。
+
+\exac{11.2}（课件 11-2 例 2）以单色光照射到相距为 $d=0.2\,\mathrm{mm}$ 的双缝上，双缝与屏幕的垂直距离为 $d'=1\,\mathrm{m}$。（1）从第一级明纹到同侧的第四级明纹间的距离为 $7.5\,\mathrm{mm}$，求单色光的波长；（2）若入射光的波长为 $600\,\mathrm{nm}$，中央明纹中心距离最邻近的暗纹中心的距离是多少？
+
+\sol （1）第 $k$ 级明纹中心 $x_k=k\dfrac{d'}{d}\lambda$，同侧第一、四级明纹间距
+\[
+  \Delta x_{14}=x_4-x_1=\frac{d'}{d}(4-1)\lambda=\frac{3d'}{d}\lambda,
+\]
+故
+\[
+  \lambda=\frac{d\,\Delta x_{14}}{3d'}
+  =\frac{0.2\times10^{-3}\times7.5\times10^{-3}}{3\times1}\,\mathrm{m}
+  =5.0\times10^{-7}\,\mathrm{m}=500\,\mathrm{nm}.
+\]
+（2）$\lambda'=600\,\mathrm{nm}$ 时，中央明纹中心两侧最邻近的暗纹（$k=0$ 级暗纹）位于 $x=\pm\dfrac{d'}{2d}\lambda'$，故
+\[
+  \Delta x'=\frac{1}{2}\frac{d'}{d}\lambda'
+  =\frac{1}{2}\times\frac{1}{0.2\times10^{-3}}\times600\times10^{-9}\,\mathrm{m}
+  =1.5\times10^{-3}\,\mathrm{m}=1.5\,\mathrm{mm}.
+\]
+
+\exac{11.3}（课件 11-2 例 4）如图，离湖面 $h=0.5\,\mathrm{m}$ 处有一电磁波接收器位于 $C$，当一射电星从地平面渐渐升起时，接收器断续地检测到一系列极大值。已知射电星所发射的电磁波的波长为 $20.0\,\mathrm{cm}$，求第一次测到极大值时，射电星的方位与湖面所成角度。
+
+\begin{center}
+\includegraphics[width=0.62\linewidth]{figures/ch11/ch11-2-radio-star.jpg}
+\figcaption{图 11-2-4\quad 射电星经湖面反射到达接收器 $C$}
+\end{center}
+
+\sol 设射电星方位与湖面成角 $\alpha$。电磁波到达接收器有两条路径：直接到达（路径 2，沿 $BC$）和经湖面 $A$ 点反射到达（路径 1，沿 $AC$）。反射波等效为从接收器 $C$ 的镜像发出，两路径的波程差
+\[
+  \Delta r=AC-BC+\frac{\lambda}{2}
+  =AC(1-\cos2\alpha)+\frac{\lambda}{2}.
+\]
+由几何关系 $AC=\dfrac{h}{\sin\alpha}$，且 $1-\cos2\alpha=2\sin^2\alpha$，得
+\[
+  \Delta r=\frac{h}{\sin\alpha}\cdot2\sin^2\alpha+\frac{\lambda}{2}
+  =2h\sin\alpha+\frac{\lambda}{2}.
+\]
+式中 $\lambda/2$ 为电磁波在湖面（空气到水，光疏到光密）反射时的半波损失。极大值条件 $\Delta r=k\lambda$，即
+\[
+  \sin\alpha=\frac{(2k-1)\lambda}{4h},\qquad k=1,2,\cdots
+\]
+第一次测到极大值对应 $k=1$（$\alpha$ 最小）：
+\[
+  \alpha_1=\arcsin\frac{\lambda}{4h}
+  =\arcsin\frac{20.0\times10^{-2}}{4\times0.5}
+  =\arcsin0.100=5.74^\circ.
+\]
+故第一次测到极大值时，射电星方位与湖面约成 $5.74^\circ$。说明：半波损失取 $+\lambda/2$ 或 $-\lambda/2$ 只改变 $k$ 的起点，不影响第一次极大对应的几何结果。
+
+\exac{11.4}（补充例题 1）光程是（\qquad）\\
+（A）光在介质中传播的几何路程；\\
+（B）光在介质中传播的几何路程乘以介质的折射率；\\
+（C）在相同时间内，光在真空中传播的路程；\\
+（D）真空中的波长乘以介质的折射率。
+
+\sol 选（B）。光程定义为介质折射率 $n$ 与几何路程 $r$ 的乘积 $L'=nr$；其物理意义是把介质中的路程折算为真空中的路程，且 $nr=\dfrac{c}{v}r=ct$，数值上也等于相同时间内光在真空中传播的路程（故（C）在数值上等价，但作为定义式取（B））。介质中波长 $\lambda'=\lambda/n$，故 $r/\lambda'=nr/\lambda$。（D）中 $\lambda$ 与 $n$ 相乘量纲不是长度，错误。
+
+\subsection*{课件习题}
+
+\xitic{课11-1}（补充习题第 1 题；同课件 11-2 课堂单选题）在双缝干涉实验中，若单色光源 S 到两缝 $S_1$、$S_2$ 距离相等，则观察屏上中央明条纹位于图中 $O$ 处。现将光源 S 向下移动到示意图中的 $S'$ 位置，则（\qquad）\\
+（A）中央明纹向上移动，且条纹间距增大；\\
+（B）中央明纹向上移动，且条纹间距不变；\\
+（C）中央明纹向下移动，且条纹间距增大；\\
+（D）中央明纹向下移动，且条纹间距不变。
+
+\begin{center}
+\includegraphics[width=0.62\linewidth]{figures/ch11/ch11-kt-1.jpg}
+\figcaption{图 11-2-1\quad 光源 S 下移到 $S'$ 的双缝干涉}
+\end{center}
+
+\sol 选（B）。零级（中央）明纹对应经两缝到达屏上点的总光程差为零的位置。S 下移后，S 到下方缝 $S_2$ 的路程比到上方缝 $S_1$ 短，即经 $S_2$ 的光程变小；要使两束光在屏上光程相等，屏上点须离 $S_2$ 更远、离 $S_1$ 更近，故中央明纹向上移动。条纹间距 $\Delta x=d'\lambda/d$ 只由 $\lambda$、$d$、$d'$ 决定，与光源上下平移无关，因此间距不变。
+
+\xitic{课11-4}（补充习题第 4 题）在双缝干涉实验中，用波长 $\lambda=546.1\,\mathrm{nm}$ 的单色光照射，双缝与屏的距离 $d'=300\,\mathrm{mm}$，测得中央明纹两侧的两个第五级明条纹的间距为 $12.2\,\mathrm{mm}$，求双缝间的距离。
+
+\sol 两侧第五级明纹中心相距 $2x_5$，而 $x_5=5d'\lambda/d$，故
+\[
+  2x_5=\frac{10d'\lambda}{d}
+  \;\Longrightarrow\;
+  d=\frac{10d'\lambda}{2x_5}
+\]
+\[
+  =\frac{10\times0.300\times546.1\times10^{-9}}{12.2\times10^{-3}}\,\mathrm{m}
+  \approx1.34\times10^{-4}\,\mathrm{m}=0.134\,\mathrm{mm}.
+\]
+
+\xitic{课11-5}（补充习题第 5 题）一双缝装置的一个缝被折射率为 1.40 的薄玻璃片遮盖，另一个缝被折射率为 1.70 的薄玻璃片遮盖。在玻璃片插入以后，屏上原来的中央极大所在点，现变为第五级明纹。假定 $\lambda=480\,\mathrm{nm}$，且两玻璃片厚度均为 $d$，求 $d$。
+
+\sol 盖片前两缝到中央极大点光程相等；盖片后两缝光程差增加
+\[
+  \Delta=(n_2-n_1)d=(1.70-1.40)d=0.30d.
+\]
+原中央极大处变为第五级明纹，故 $\Delta=5\lambda$：
+\[
+  d=\frac{5\lambda}{n_2-n_1}
+  =\frac{5\times480\times10^{-9}}{1.70-1.40}\,\mathrm{m}
+  =8.0\times10^{-6}\,\mathrm{m}=8.0\,\mu\mathrm{m}.
+\]
+
+\xitic{课11-S1}（课件 11-2 复习多选题）初相位相同的相干波源 $S_1$ 和 $S_2$ 发出的机械波在同种介质中传播，则以下能使 $P$ 点发生振动加强的条件有（\qquad）\\
+（A）$\Delta\varphi=\dfrac{2\pi}{\lambda}(r_1-r_2)=2k\pi$；\quad
+（B）$\Delta\varphi=\dfrac{2\pi}{\lambda}(r_1-r_2)=(2k+1)\pi$；\\
+（C）$\delta=r_1-r_2=k\lambda$；\quad
+（D）$\delta=r_1-r_2=(2k+1)\dfrac{\lambda}{2}$。
+
+\sol 选（A）、（C）。相位差 $\Delta\varphi=2k\pi$ 或波程差 $\delta=k\lambda$ 对应干涉加强；相位差 $(2k+1)\pi$ 或波程差 $(2k+1)\lambda/2$ 对应干涉减弱。
+
+\xitic{课11-S2}（课件 11-2 课堂单选题）$d$、$d'$ 一定时，若波长 $\lambda$ 变小，则条纹间距 $\Delta x$ 将（\qquad）\\
+（A）变大；\quad（B）变小；\quad（C）不变。
+
+\sol 选（B）。由 $\Delta x=d'\lambda/d$，$d'$、$d$ 不变时 $\Delta x\propto\lambda$，波长变小则条纹间距变小。
+
+\xitic{课11-S3}（课件 11-2 课堂单选题）$\lambda$、$d'$ 一定时，若双缝间距 $d$ 变大，则条纹间距 $\Delta x$ 将（\qquad）\\
+（A）变大；\quad（B）变小；\quad（C）不变。
+
+\sol 选（B）。由 $\Delta x=d'\lambda/d$，$\lambda$、$d'$ 不变时 $\Delta x\propto1/d$，$d$ 变大则条纹间距变小。
+
+\xitic{课11-S4}（课件 11-2 课堂单选题）如图所示，由相干光源 $S_1$ 和 $S_2$ 发出波长为 $\lambda$ 的单色光，分别通过两种介质（折射率分别为 $n_1$ 和 $n_2$，且 $n_1>n_2$）射到这两种介质分界面上的一点 $P$。已知两光源到 $P$ 的距离均为 $r$，这两条光的几何路程之差、光程差分别是（\qquad）\\
+（A）$0,\ (n_1-n_2)\lambda$；\quad（B）$0,\ (n_1-n_2)r$；\\
+（C）$(n_1-n_2)\lambda,\ 0$；\quad（D）$(n_1-n_2)r,\ 0$。
+
+\begin{center}
+\includegraphics[width=0.42\linewidth]{figures/ch11/ch11-2-two-media.jpg}
+\figcaption{图 11-2-S4\quad 两介质中的光程差}
+\end{center}
+
+\sol 选（B）。两光源到 $P$ 的几何路程均为 $r$，几何路程之差为 $r-r=0$；光程分别为 $n_1r$ 与 $n_2r$，光程差 $\Delta=n_1r-n_2r=(n_1-n_2)r$。
+
+\subsection*{作业题}
+
+\xiti{11-12}\hwtag 一个微波发射器置于岸上，离水面高度为 $d$，对岸在离水面高度 $h$ 处放置一接收器，水面宽度为 $D$，且 $D\gg d$，$D\gg h$，如图所示。发射器向对面发射波长为 $\lambda$ 的微波，且 $\lambda<d$，问接收器测得极大值时，至少离地多高？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0)--(4.4,0);
+  \foreach \y in {-0.15,-0.32,-0.5,-0.68} \draw[dashed] (0,\y)--(4.4,\y);
+  \draw[thick] (0.25,0)--(0.25,1.25);
+  \draw[thick] (4.15,0)--(4.15,1.05);
+  \node[left] at (0.25,1.25) {发射器};
+  \node[right] at (4.15,1.05) {接收器};
+  \draw[<->] (0,1.55)--(0.25,1.55) node[midway,above]{$d$};
+  \draw[<->] (4.15,1.35)--(4.4,1.35) node[midway,above]{$h$};
+  \draw[<->] (0,-0.95)--(4.4,-0.95) node[midway,below]{$D$};
+  \draw[dashed] (0.25,1.25)--(4.15,1.05);
+\end{tikzpicture}
+\figcaption{题图 11-12\quad 水面反射的微波干涉}
+\end{center}
+
+\analysis 直射波与经水面反射的波构成相干光（可类比劳埃德镜）。因 $D\gg d,h$，可用近似路程差：反射波比直射波多走的几何路程为
+\[
+  \Delta r\approx \frac{2dh}{D}.
+\]
+水面反射是光从光疏（空气）到光密（水），反射波有半波损失，附加光程 $\lambda/2$。故总有效光程差为 $\Delta=\dfrac{2dh}{D}\pm\dfrac{\lambda}{2}$。接收器测得极大值时 $\Delta=k\lambda$，取第一次极大（最小 $h$）即可求最小高度。
+
+\sol 两波的几何路程差为
+\[
+  \Delta r
+  =\sqrt{D^2+(d+h)^2}-\sqrt{D^2+(d-h)^2}.
+\]
+利用 $\sqrt{D^2+x^2}\approx D+\dfrac{x^2}{2D}$（$D\gg d,h$）：
+\[
+  \Delta r
+  \approx\frac{(d+h)^2-(d-h)^2}{2D}
+  =\frac{4dh}{2D}
+  =\frac{2dh}{D}.
+\]
+反射波在水面反射时有半波损失，故两波有效光程差为
+\[
+  \Delta=\frac{2dh}{D}+\frac{\lambda}{2}.
+\]
+测得极大值（干涉加强）条件：
+\[
+  \frac{2dh}{D}+\frac{\lambda}{2}=k\lambda,
+  \quad k=1,2,\dots
+\]
+即
+\[
+  h=\frac{(2k-1)\lambda D}{4d}.
+\]
+取 $k=1$ 得最小高度
+\[
+  h_{\min}=\frac{\lambda D}{4d}.
+\]
+\textbf{关键结论与易错点}\quad 关键结论：接收器第一次测得极大值时离水面（地面）的最小高度为 $h_{\min}=\dfrac{\lambda D}{4d}$。易错点：（1）反射波在水面有半波损失 $\lambda/2$，不能漏；（2）两边路径都按 $D$ 展开，不要漏掉 $2$ 因子，几何差为 $\dfrac{2dh}{D}$；（3）“至少”对应 $k=1$（此时 $2k-1=1$），若取 $k=0$ 会得负高度，无意义；（4）条件 $\lambda<d$ 保证存在多个极大值且几何光学/近似成立。
+
+\section{知识点 3：薄膜干涉}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 薄膜干涉：由同一入射光在薄膜上、下两表面反射（或透射）后相遇叠加产生的干涉。两条反射光来自同一入射光的分振幅，因而是相干光。
+  \item 薄膜干涉的光程差：设薄膜折射率 $n_2$、厚度 $d$，周围介质折射率 $n_1$，入射角 $i$、折射角 $r$，则两反射光的光程差（计及可能有的半波损失）为
+  \[
+    \Delta_{\mathrm r}=2d\sqrt{n_2^2-n_1^2\sin^2 i}+\frac{\lambda}{2}
+    =2n_2d\cos r+\frac{\lambda}{2}.
+  \]
+  垂直入射（$i=0$）时
+  \[
+    \Delta_{\mathrm r}=2n_2d+\frac{\lambda}{2}.
+  \]
+  其中 $\lambda/2$ 项是否存在，须根据上、下两表面反射时是否都发生/都不发生相位跃变 $\pi$ 来确定（两者都有或都无时相互抵消，不再附加；仅一处有则附加 $\lambda/2$）。
+  \item 反射光干涉条件（以附加 $\lambda/2$ 为例）：
+  \[
+    \Delta_{\mathrm r}=
+    \begin{cases}
+      k\lambda, & k=1,2,\cdots\quad(\text{加强}),\\
+      (2k+1)\dfrac{\lambda}{2}, & k=0,1,2,\cdots\quad(\text{减弱}).
+    \end{cases}
+  \]
+  \item 透射光干涉：透射光没有反射引起的附加半波损失，其光程差与反射光相差 $\lambda/2$；故反射光加强处透射光减弱，反射光减弱处透射光加强（能量守恒）。
+  \item 折射定律 $n_1\sin i=n_2\sin r$；两反射光的光程差随薄膜厚度 $d$、折射率 $n_2$ 及入射角 $i$ 变化。
+  \item 增透膜（减反射膜）：使反射光干涉相消，透射光增强；如 $n_1<n_2<n_3$ 时两反射均有半波损失，相消条件为 $2n_2d=(2k+1)\lambda/2$，最小厚度 $d_{\min}=\lambda/(4n_2)$。
+  \item 增反膜（高反射膜）：使反射光干涉加强，如 $n_2$ 选择使两表面反射交互相消/加强的能量重新分配。
+  \item 透射平行光通过透镜会聚到焦平面上同一点，各光线光程相等，透镜不引起附加光程差。
+  \item 说明：教材中带 * 的“等倾干涉”以及“时间相干性”属于选学内容，本资料不收录。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{11.3}（教材 \S11-3 例 1；课件 11-3 例 1）一油轮漏出的油（折射率 $n_1=1.20$）污染了某海域，在海水（$n_2=1.30$）表面形成一层薄薄的油污。（1）如果太阳正位于海域上空，一个直升机的驾驶员从机上向正下方观察，他所正对的油层厚度为 $460\,\mathrm{nm}$，那么他将观察到油层呈什么颜色？（2）如果一个潜水员潜入该区域水下并向正上方观察，又将观察到油层呈什么颜色？
+
+\sol 太阳光垂直照射海面。驾驶员看到的是油层上、下表面反射光的干涉结果；潜水员看到的是透射光的干涉结果。
+
+（1）油层上方为空气（$n_0\approx1$），下方为海水 $n_2=1.30$，油膜折射率 $n_1=1.20$。空气→油（$1<1.20$）反射有相位跃变 $\pi$；油→海水（$1.20<1.30$）反射也有相位跃变 $\pi$。两次跃变相消，故两反射光间无附加半波损失，光程差为
+\[
+  \Delta_{\mathrm r}=2n_1d.
+\]
+反射光加强条件 $\Delta_{\mathrm r}=k\lambda$，即
+\[
+  \lambda=\frac{2n_1d}{k},\quad k=1,2,\cdots
+\]
+代入 $n_1=1.20$、$d=460\,\mathrm{nm}$：
+\[
+  2n_1d=2\times1.20\times460\,\mathrm{nm}=1104\,\mathrm{nm}.
+\]
+\[
+  \begin{aligned}
+    k=1:&\quad \lambda_1=1104\,\mathrm{nm}\quad(\text{红外});\\
+    k=2:&\quad \lambda_2=552\,\mathrm{nm}\quad(\text{绿光});\\
+    k=3:&\quad \lambda_3=\frac{1104}{3}\,\mathrm{nm}=368\,\mathrm{nm}\quad(\text{紫外}).
+  \end{aligned}
+\]
+只有 $552\,\mathrm{nm}$ 在可见光范围内，故驾驶员看到油膜呈绿色。
+
+（2）潜水员从水下向上观察，看到的是透射光的干涉。透射光无反射附加半波损失，与反射光互补，光程差为
+\[
+  \Delta_{\mathrm t}=2n_1d+\frac{\lambda}{2}.
+\]
+透射光加强条件 $\Delta_{\mathrm t}=k\lambda$，即
+\[
+  \lambda=\frac{2n_1d}{k-\frac12},\quad k=1,2,\cdots
+\]
+\[
+  \begin{aligned}
+    k=1:&\quad \lambda_1=\frac{1104}{0.5}\,\mathrm{nm}=2208\,\mathrm{nm}\quad(\text{红外});\\
+    k=2:&\quad \lambda_2=\frac{1104}{1.5}\,\mathrm{nm}=736\,\mathrm{nm}\quad(\text{红光});\\
+    k=3:&\quad \lambda_3=\frac{1104}{2.5}\,\mathrm{nm}=441.6\,\mathrm{nm}\quad(\text{紫光});\\
+    k=4:&\quad \lambda_4=\frac{1104}{3.5}\,\mathrm{nm}=315.4\,\mathrm{nm}\quad(\text{紫外}).
+  \end{aligned}
+\]
+可见光范围内有 $736\,\mathrm{nm}$（红）和 $441.6\,\mathrm{nm}$（紫），故潜水员看到油膜呈紫红色。
+
+\exa{11.4}（教材 \S11-3 例 3）在圆盘形的玻璃器皿中有一薄层酒精，其不断挥发。用波长为 $632.8\,\mathrm{nm}$ 的激光垂直照射酒精薄层，测得其反射光强随时间周期性变化，每隔 $\Delta t=1.0\,\mathrm{min}$ 出现一次极大值。若玻璃器皿的半径为 $5\,\mathrm{cm}$，求单位时间内挥发的酒精体积。
+
+\sol 薄膜反射光干涉极大条件随膜厚变化：反射光出现相邻两次极大值，对应光程差改变一个波长 $\lambda$，即膜厚减小
+\[
+  |\Delta L|=\frac{\lambda}{2}.
+\]
+故酒精薄层厚度随时间的变化率为
+\[
+  \frac{\Delta L}{\Delta t}=-\frac{\lambda}{2\Delta t}.
+\]
+设玻璃器皿半径 $r=5.0\,\mathrm{cm}=5.0\times10^{-2}\,\mathrm{m}$，则单位时间内挥发的酒精体积为
+\[
+  \frac{\Delta V}{\Delta t}
+  =\pi r^2\frac{\Delta L}{\Delta t}
+  =-\frac{\lambda}{2\Delta t}\pi r^2.
+\]
+代入 $\lambda=632.8\times10^{-9}\,\mathrm{m}$、$\Delta t=1.0\,\mathrm{min}=60\,\mathrm{s}$、$r=5.0\times10^{-2}\,\mathrm{m}$：
+\[
+  \frac{\Delta V}{\Delta t}
+  =-\frac{632.8\times10^{-9}}{2\times60}\times\pi\times(5.0\times10^{-2})^2\,\mathrm{m^3\cdot s^{-1}}
+  \approx-4.14\times10^{-11}\,\mathrm{m^3\cdot s^{-1}}.
+\]
+换算为 $\mathrm{cm^3\cdot min^{-1}}$：
+\[
+  4.14\times10^{-11}\,\mathrm{m^3\cdot s^{-1}}
+  =4.14\times10^{-5}\,\mathrm{cm^3\cdot s^{-1}}
+  \approx2.49\times10^{-3}\,\mathrm{cm^3\cdot min^{-1}}.
+\]
+负号表示酒精体积随时间减少；单位时间内挥发的酒精体积约为
+\[
+  \left|\frac{\Delta V}{\Delta t}\right|
+  \approx2.5\times10^{-3}\,\mathrm{cm^3\cdot min^{-1}}.
+\]
+
+\subsection*{课件例题}
+
+\exac{11.5}（补充例题 5）硅片（$n=4$）上的二氧化硅（$n=1.5$）薄膜对由空气中垂直入射的 $570\,\mathrm{nm}$ 的黄光反射增强，则该薄膜的厚度至少应是\underline{\qquad}。
+
+\sol 空气（$n_1=1$）→SiO$_2$（$n_2=1.5$）→硅（$n_3=4$）满足 $n_1<n_2<n_3$，上、下两表面反射均有 $\pi$ 相位跃变，半波损失相互抵消，反射光光程差
+\[
+  \Delta_r=2n_2 e.
+\]
+反射增强（相干加强）条件 $\Delta_r=2n_2e=k\lambda$，$k=1,2,\cdots$。最小厚度取 $k=1$：
+\[
+  e_{\min}=\frac{\lambda}{2n_2}
+  =\frac{570}{2\times1.5}\,\mathrm{nm}=190\,\mathrm{nm}.
+\]
+
+\subsection*{课件习题}
+
+\xitic{课11-6}（补充习题第 6 题）白光垂直照射到空气中一厚度为 $380\,\mathrm{nm}$ 的肥皂膜上，设肥皂的折射率为 1.32。试问该膜的正面呈现什么颜色？背面呈现什么颜色？
+
+\sol 肥皂膜 $n=1.32$，空气 $n_0=1$，厚度 $d=380\,\mathrm{nm}$。
+
+正面（反射光）：空气→皂膜反射有 $\pi$ 跃变，皂膜→空气反射无跃变，故
+\[
+  \Delta_r=2nd+\frac{\lambda}{2}.
+\]
+反射加强（呈该色）条件 $\Delta_r=k\lambda$，得
+\[
+  \lambda=\frac{2nd}{k-\tfrac12}
+  =\frac{2\times1.32\times380}{k-\tfrac12}\,\mathrm{nm}
+  =\frac{1003.2}{k-\tfrac12}\,\mathrm{nm}.
+\]
+$k=1$：$\lambda=2006\,\mathrm{nm}$（红外）；$k=2$：$669\,\mathrm{nm}$（红）；$k=3$：$401\,\mathrm{nm}$（紫）；$k=4$：$287\,\mathrm{nm}$（紫外）。可见光范围内为红光与紫光成分，故正面呈紫红色（红紫色）。
+
+背面（透射光）：透射光无半波损失，$\Delta_t=2nd$，加强条件 $2nd=k\lambda$：
+\[
+  \lambda=\frac{1003.2}{k}\,\mathrm{nm}.
+\]
+$k=1$：$1003\,\mathrm{nm}$（红外）；$k=2$：$502\,\mathrm{nm}$（绿）；$k=3$：$334\,\mathrm{nm}$（紫外）。可见光范围内为绿光，故背面呈绿色（青绿色）。
+
+\xitic{课11-7}（补充习题第 7 题；同课件 11-3 例 2）在折射率为 $n_3=1.52$ 的照相机镜头表面涂有一层折射率 $n_2=1.38$ 的 MgF$_2$ 增透膜，若此膜仅适用于波长 $\lambda=550\,\mathrm{nm}$ 的光，则此膜的最小厚度为多少？
+
+\sol 空气 $n_1=1.00$，MgF$_2$ $n_2=1.38$，玻璃 $n_3=1.52$，满足 $n_1<n_2<n_3$，两表面反射均有 $\pi$ 跃变，半波损失相互抵消：
+\[
+  \Delta_r=2n_2d.
+\]
+增透即反射光干涉相消：
+\[
+  2n_2d=(2k+1)\frac{\lambda}{2},\qquad k=0,1,2,\cdots
+\]
+取 $k=0$ 得最小厚度
+\[
+  d_{\min}=\frac{\lambda}{4n_2}
+  =\frac{550}{4\times1.38}\,\mathrm{nm}
+  \approx99.6\,\mathrm{nm}.
+\]
+此时透射光光程差 $\Delta_t=2n_2d+\lambda/2=\lambda$，透射光加强。
+
+\xitic{课11-S5}（课件 11-3 课堂单选题）如图所示，折射率为 $n_2$、厚度为 $e$ 的透明介质薄膜的上方和下方的透明介质的折射率分别为 $n_1$ 和 $n_3$，且 $n_1<n_2$，$n_2>n_3$。若用波长为 $\lambda$ 的单色平行光垂直入射到该薄膜上，则从薄膜上、下两表面反射的光束的光程差是（\qquad）\\
+（A）$2n_2e$；\quad（B）$2n_2e-\dfrac{\lambda}{2}$；\quad（C）$2n_2e-\lambda$；\quad（D）$2n_2e-\dfrac{\lambda}{2n_1}$。
+
+\sol 选（B）。上表面光由 $n_1$ 射向 $n_2$（$n_1<n_2$，光疏→光密），反射有 $\pi$ 相位跃变；下表面光由 $n_2$ 射向 $n_3$（$n_2>n_3$，光密→光疏），反射无相位跃变。故两反射光除几何光程差 $2n_2e$ 外还附加 $\pm\lambda/2$ 的半波损失，取 $\Delta=2n_2e-\lambda/2$，即（B）。（A）漏掉半波损失；（C）（D）量级或折射率取值错误。
+
+\xitic{课11-S6}（课件 11-3 课堂单选题）观察两副眼镜的镜片（图），哪一副用的是镀膜的镜片，镀的是什么膜？（\qquad）\\
+（A）a 镀膜，增反膜；\quad（B）a 镀膜，增透膜；\quad（C）b 镀膜，增反膜；\quad（D）b 镀膜，增透膜。
+
+\begin{center}
+\includegraphics[width=0.56\linewidth]{figures/ch11/ch11-3-coated-glasses.jpg}
+\figcaption{图 11-3-S6\quad 两副眼镜镜片 a、b}
+\end{center}
+
+\sol 选（B）。图 a 的镜片表面呈现明显的紫绿色反光，这是镜片表面镀有减反射（增透）膜后剩余反射光发生干涉所呈现的颜色，其作用是使反射光相消、透射光增强；图 b 镜片透亮、无镀膜反光。故 a 为镀膜镜片，属增透膜。
+
+\section{知识点 4：劈尖\quad 牛顿环\quad 迈克耳孙干涉仪}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 劈尖：两片平板玻璃一端接触、另一端被细丝（直径 $D$）隔开形成的空气薄层（劈尖角 $\theta\approx D/L$）。劈尖内厚度 $d$ 相同的点干涉情况相同，形成平行于棱边的等厚干涉直条纹。
+  \item 劈尖（空气介质，$n=1$）干涉条件：光在空气劈尖下表面（玻璃→空气？注意下表面光从空气到玻璃）反射有半波损失：
+  \[
+    \Delta=2nd+\frac{\lambda}{2}.
+  \]
+  明纹中心：$2nd+\lambda/2=k\lambda$（$k=1,2,\cdots$）；暗纹中心：$2nd+\lambda/2=(2k+1)\lambda/2$（$k=0,1,2,\cdots$）。棱边接触处 $d=0$，$\Delta=\lambda/2$，为暗纹。
+  \item 相邻明纹（或暗纹）处劈尖厚度差：
+  \[
+    \Delta d=\frac{\lambda}{2n}=\frac{\lambda_n}{2},
+  \]
+  相邻明、暗纹处厚度差为 $\lambda/(4n)$。
+  \item 劈尖条纹间距：
+  \[
+    b=\frac{\lambda}{2n\theta},\qquad
+    \theta\approx\frac{D}{L}
+    \;\Longrightarrow\;
+    D=\frac{\lambda L}{2nb}.
+  \]
+  测出 $b$、$L$、$\lambda$、$n$ 可求细丝直径 $D$；劈尖夹角越小，条纹越疏。
+  \item 劈尖的应用：（1）干涉膨胀仪：样品受热膨胀使厚度改变，条纹移动数 $N$ 给出 $\Delta L=N\lambda/2$；（2）检验表面平整度：条纹弯曲量 $b'$ 对应凹凸高度 $\Delta y=\dfrac{b'}{b}\dfrac{\lambda}{2}$；条纹弯向低厚度一侧对应凸起，反之凹下。
+  \item 牛顿环：平凸透镜（曲率半径 $R$）与平玻璃之间形成的空气劈尖（上表面球面、下表面平面），等厚轨迹为同心圆。接触点为暗斑，明暗相间同心圆环。
+  \item 牛顿环半径公式（$n$ 为透镜与玻璃间介质折射率）：
+  \[
+    r_{\text{暗}}=\sqrt{\frac{kR\lambda}{n}},\quad k=0,1,2,\cdots;
+    \qquad
+    r_{\text{明}}=\sqrt{\left(k-\frac12\right)\frac{R\lambda}{n}},\quad k=1,2,\cdots
+  \]
+  中心处 $r=0$ 对应 $k=0$ 的暗斑；$k$ 越大，相邻环间距越小（条纹外密内疏）。
+  \item 牛顿环应用：测波长、测平凸透镜曲率半径 $R$、检验透镜质量；若环间充液体，条纹半径按 $1/\sqrt n$ 缩小。
+  \item 迈克耳孙干涉仪：分光板 $\mathrm{G}_1$ 把光束分成两束，经两块平面镜 $\mathrm{M}_1$、$\mathrm{M}_2$ 反射后再会聚；补偿板 $\mathrm{G}_2$ 使两光路都三次通过厚度相同的玻璃，避免附加光程差。等效于 $\mathrm{M}_1$ 与 $\mathrm{M}_2'$ 间的空气膜干涉。
+  \item 迈克耳孙干涉仪测量公式：移动 $\mathrm{M}_1$ 使光程差改变 $2\Delta d$，每改变一个波长移动一条条纹：
+  \[
+    \Delta d=\Delta N\,\frac{\lambda}{2}.
+  \]
+  若两镜严格平行，可产生等倾圆环条纹；若互有微小夹角，则产生等厚直条纹。
+  \item 说明：教材中标 * 的“四、时间相干性”为选学内容，本资料不收录；牛顿环中由油滴形成的球冠油膜等仍属薄膜等厚干涉。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{11.5}（教材 \S11-4 例 1；课件 11-4 例 1）波长为 $680\,\mathrm{nm}$ 的平行光照射到 $L=12\,\mathrm{cm}$ 长的两块玻璃片上，两玻璃片的一边相互接触，另一边被厚度 $D=0.048\,\mathrm{mm}$ 的纸片隔开。试问在这 $12\,\mathrm{cm}$ 长度内会呈现多少条暗条纹？
+
+\sol 两玻璃片间形成空气劈尖，折射率 $n=1$。垂直入射时，空气薄膜上、下表面反射光中有一处半波损失，暗纹条件为
+\[
+  2d+\frac{\lambda}{2}=(2k+1)\frac{\lambda}{2}
+  \;\Longrightarrow\;
+  2d=k\lambda,\quad k=0,1,2,\cdots
+\]
+在最大膜厚 $d=D=0.048\,\mathrm{mm}$ 处出现最高级次暗纹 $k_m$：
+\[
+  2D=k_m\lambda
+  \;\Longrightarrow\;
+  k_m=\frac{2D}{\lambda}
+  =\frac{2\times0.048\times10^{-3}}{680\times10^{-9}}
+  \approx141.2.
+\]
+取整数 $k_m=141$（若取 142 则要求膜厚超过 $D$）。由于 $d=0$ 的接触棱边处出现的是 $k=0$ 的暗纹，从 $k=0$ 到 $k=141$ 共有
+\[
+  N=k_m+1=142
+\]
+条暗条纹。故在这 $12\,\mathrm{cm}$ 长度内可呈现约 $142$ 条暗条纹。
+
+\exa{11.6}（教材 \S11-4 例 3；课件 11-4 例 3）在迈克耳孙干涉仪的两臂中，分别插入 $l=10.0\,\mathrm{cm}$ 长的玻璃管，其中一个抽成真空，另一个则贮有压强为 $1.013\times10^5\,\mathrm{Pa}$ 的空气，用以测量空气的折射率 $n$。设所用光波波长为 $546\,\mathrm{nm}$，实验时向真空玻璃管中逐渐充入空气，直至压强达到 $1.013\times10^5\,\mathrm{Pa}$ 为止。在此过程中，观察到 $107.2$ 条干涉条纹的移动，试求空气的折射率 $n$。
+
+\sol 设充入空气前、后两相干光的光程差分别为 $\Delta_1$、$\Delta_2$。一臂玻璃管充入空气后，该臂光程增加（光在两玻璃管中均往返一次）：
+\[
+  \Delta_2-\Delta_1=2(n-1)l.
+\]
+迈克耳孙干涉仪中每移动一条条纹，两臂光程差改变一个波长 $\lambda$，故
+\[
+  2(n-1)l=N\lambda,\qquad N=107.2.
+\]
+解得
+\[
+  n=1+\frac{N\lambda}{2l}
+  =1+\frac{107.2\times546\times10^{-9}}{2\times10.0\times10^{-2}}
+  \approx1+2.93\times10^{-4}.
+\]
+故
+\[
+  n\approx1.00029.
+\]
+可见在标准大气压下空气折射率与 1 相差极小，但用迈克耳孙干涉仪可精确测出。
+
+\subsection*{课件例题}
+
+\exac{11.6}（补充例题 2）将折射率为 1.4 的薄膜放入迈克耳孙干涉仪的一臂时，由此产生 7 条条纹的移动。如果实验用光源的波长为 $589.6\,\mathrm{nm}$，则膜厚 $e=$ \underline{\qquad}。
+
+\sol 薄膜垂直放入一臂后，该臂光线往返两次通过薄膜，该臂光程由 $L_2$ 变为
+\[
+  L_2-2e+2ne=L_2+2(n-1)e,
+\]
+光程改变
+\[
+  \Delta=2(n-1)e.
+\]
+每移动一条条纹光程差改变一个波长，移动 $\Delta k=7$ 条对应 $\Delta=\Delta k\,\lambda$，故
+\[
+  e=\frac{\Delta k\,\lambda}{2(n-1)}
+  =\frac{7\times589.6\times10^{-9}}{2\times(1.4-1)}\,\mathrm{m}
+  =5.159\times10^{-6}\,\mathrm{m}\approx5.16\,\mu\mathrm{m}.
+\]
+
+\exac{11.7}（课件 11-4 例 2）如图为测量油膜折射率的实验装置：在平面玻璃片 G 上放一油滴，并展开成圆形油膜，在波长 $\lambda=600\,\mathrm{nm}$ 的单色光垂直入射下，从反射光中可观察到油膜所形成的干涉条纹。已知玻璃的折射率 $n_1=1.50$，油膜的折射率 $n_2=1.20$。问：当油膜中心最高点与玻璃片的上表面相距 $h=8.0\times10^2\,\mathrm{nm}$ 时，干涉条纹是如何分布的？可看到几条明纹？明纹所在处的油膜厚度为多少？
+
+\begin{center}
+\includegraphics[width=0.48\linewidth]{figures/ch11/ch11-4-oil-film.jpg}
+\figcaption{图 11-4-2\quad 测量油膜折射率的实验装置}
+\end{center}
+
+\sol 油膜上方为空气（$n\approx1$），下方为玻璃（$n_1=1.50$）。空气→油（$1<1.20$）与油→玻璃（$1.20<1.50$）两处反射均有 $\pi$ 相位跃变，半波损失相互抵消，反射光光程差
+\[
+  \Delta=2n_2d.
+\]
+油膜厚度 $d$ 只与到油膜中心的距离有关，等厚点的轨迹是以油膜中心为圆心的同心圆，故干涉条纹为同心圆环。
+
+明纹条件 $2n_2d_k=k\lambda$，得
+\[
+  d_k=\frac{k\lambda}{2n_2}
+  =\frac{k\times600}{2\times1.20}\,\mathrm{nm}
+  =250k\,\mathrm{nm},\qquad k=0,1,2,\cdots
+\]
+油膜边缘 $d=0$ 时 $\Delta=0$，对应 $k=0$ 的零级明纹（边缘为明环）。油膜内 $d\le h=800\,\mathrm{nm}$，由 $250k\le800$ 得 $k\le3.2$，故 $k=0,1,2,3$，共可看到 4 条明纹：
+\[
+  d_0=0\ (\text{边缘}),\quad d_1=250\,\mathrm{nm},\quad d_2=500\,\mathrm{nm},\quad d_3=750\,\mathrm{nm}.
+\]
+油膜中心 $d=h=800\,\mathrm{nm}$ 处 $2n_2h=1920\,\mathrm{nm}=3.2\lambda$，介于第三级明纹与下一暗纹之间，中心并非恰好明或暗。油滴展开时，油膜变薄变平缓，条纹间距变大、条纹数减少。
+
+\exac{11.8}（补充例题 4）把牛顿环装置（都是用折射率为 1.5 的玻璃制成）由空气搬入折射率为 1.33 的水中，则干涉条纹将如何改变？
+
+\sol 牛顿环暗环半径 $r_k=\sqrt{kR\lambda/n}$（$n$ 为透镜与平板间介质的折射率）。由空气（$n=1$）搬入水中（$n=1.33$），$n$ 增大，同一级 $k$ 的环半径 $r_k\propto1/\sqrt n$ 减小，即各环向中心收缩、条纹变密。同时下表面反射（玻璃→水，光密→光疏）无 $\pi$ 跃变、上表面（水→玻璃）反射有 $\pi$ 跃变，仍只有一处半波损失，中心仍为暗斑，公式形式不变。
+
+\subsection*{课件习题}
+
+\xitic{课11-2}（补充习题第 2 题；同课件 11-4 课堂单选题）如图所示，两个直径有微小差别的彼此平行的滚柱之间的距离为 $L$，夹在两块平面晶体的中间，形成空气劈形膜。当单色光垂直入射时，产生等厚干涉条纹。如果滚柱之间的距离 $L$ 变小，则在 $L$ 范围内干涉条纹的（\qquad）\\
+（A）数目减小，间距变大；\quad（B）数目减小，间距不变；\\
+（C）数目不变，间距变小；\quad（D）数目增加，间距变小。
+
+\begin{center}
+\includegraphics[width=0.52\linewidth]{figures/ch11/ch11-kt-2.jpg}
+\figcaption{图 11-4-2b\quad 两滚柱间的空气劈尖}
+\end{center}
+
+\sol 选（C）。两滚柱直径差 $\Delta D$ 不变，劈尖角 $\theta\approx\Delta D/L$，$L$ 变小则 $\theta$ 变大。条纹间距
+\[
+  b=\frac{\lambda}{2\theta}=\frac{\lambda L}{2\Delta D}
+\]
+随 $L$ 减小而变小；而 $L$ 范围内包含的条纹数
+\[
+  N=\frac{L}{b}=\frac{2\Delta D}{\lambda}
+\]
+只由直径差与波长决定，与 $L$ 无关，故数目不变、间距变小。
+
+\xitic{课11-8}（补充习题第 8 题）如图所示，利用空气劈尖测细丝直径，已知 $\lambda=859.3\,\mathrm{nm}$，$L=2.888\times10^{-2}\,\mathrm{m}$，测得 30 条条纹的总宽度为 $4.295\times10^{-3}\,\mathrm{m}$，求细丝直径 $d$。
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/ch11/ch11-kt-8.jpg}
+\figcaption{图 11-4-8\quad 空气劈尖测细丝直径}
+\end{center}
+
+\sol 空气劈尖 $n=1$，30 条条纹的总宽度对应 30 个条纹间距，故
+\[
+  b=\frac{4.295\times10^{-3}}{30}\,\mathrm{m}
+  =1.4317\times10^{-4}\,\mathrm{m}.
+\]
+由 $b=\dfrac{\lambda}{2\theta}$、$\theta\approx\dfrac{d}{L}$ 得
+\[
+  d=\frac{\lambda L}{2b}
+  =\frac{859.3\times10^{-9}\times2.888\times10^{-2}}{2\times1.4317\times10^{-4}}\,\mathrm{m}
+  \approx8.67\times10^{-5}\,\mathrm{m}=0.0867\,\mathrm{mm}.
+\]
+注：原课件波长记为 $859.3\,\mathrm{nm}$（疑为钠黄光 $589.3\,\mathrm{nm}$ 之误）；若取 $589.3\,\mathrm{nm}$，则 $d\approx5.94\times10^{-5}\,\mathrm{m}$。
+
+\xitic{课11-9}（补充习题第 9 题）集成光学中的楔形薄膜耦合器原理如图所示。沉积在玻璃衬底上的是氧化钽（Ta$_2$O$_5$）薄膜，其楔形端从 A 到 B 厚度逐渐减小为零。为测定薄膜的厚度，用波长 $\lambda=632.8\,\mathrm{nm}$ 的 He-Ne 激光垂直照射，观察到薄膜楔形端共出现 11 条暗纹，且 A 处对应一条暗纹，试求氧化钽薄膜的厚度（Ta$_2$O$_5$ 对 $632.8\,\mathrm{nm}$ 激光的折射率为 2.21）。
+
+\begin{center}
+\includegraphics[width=0.46\linewidth]{figures/ch11/ch11-kt-9.jpg}
+\figcaption{图 11-4-9\quad 楔形 Ta$_2$O$_5$ 薄膜}
+\end{center}
+
+\sol 空气（$n=1$）→Ta$_2$O$_5$（$n=2.21$）上表面反射有 $\pi$ 跃变；Ta$_2$O$_5$→玻璃（$n\approx1.5$，$2.21>1.5$）下表面反射无 $\pi$ 跃变。故反射光只有一处半波损失：
+\[
+  \Delta=2nd+\frac{\lambda}{2}.
+\]
+暗纹条件 $\Delta=(2k+1)\lambda/2$，得
+\[
+  2nd=k\lambda,\qquad k=0,1,2,\cdots
+\]
+B 处 $d=0$ 为 $k=0$ 的暗纹；从 B 到 A 共 11 条暗纹，则 A 处为 $k=10$ 的暗纹：
+\[
+  2n d_A=10\lambda
+  \;\Longrightarrow\;
+  d_A=\frac{5\lambda}{n}
+  =\frac{5\times632.8}{2.21}\,\mathrm{nm}
+  \approx1.43\times10^3\,\mathrm{nm}=1.43\,\mu\mathrm{m}.
+\]
+故氧化钽薄膜厚度约 $1.43\,\mu\mathrm{m}$。
+
+\xitic{课11-10}（补充习题第 10 题）利用牛顿环测未知单色光波长实验，用波长为 $589.3\,\mathrm{nm}$ 的钠黄光垂直照射时，测得第一和第四暗环的距离为 $\Delta r=4.0\times10^{-3}\,\mathrm{m}$；当用波长未知的单色光垂直照射时，测得第一和第四暗环的距离为 $\Delta r'=3.85\times10^{-3}\,\mathrm{m}$，求该单色光的波长。
+
+\sol 牛顿环暗环半径 $r_k=\sqrt{kR\lambda}$（空气介质）。第一、第四暗环半径分别为 $r_1=\sqrt{R\lambda}$、$r_4=2\sqrt{R\lambda}$，故
+\[
+  \Delta r=r_4-r_1=\sqrt{R\lambda},\qquad
+  \Delta r'=r_4'-r_1'=\sqrt{R\lambda'}.
+\]
+两式相比得
+\[
+  \frac{\Delta r'}{\Delta r}=\sqrt{\frac{\lambda'}{\lambda}}
+  \;\Longrightarrow\;
+  \lambda'=\lambda\left(\frac{\Delta r'}{\Delta r}\right)^2
+  =589.3\times\left(\frac{3.85}{4.0}\right)^2\,\mathrm{nm}
+  \approx546\,\mathrm{nm}.
+\]
+故该未知单色光的波长约为 $546\,\mathrm{nm}$。
+
+\xitic{课11-11}（补充习题第 11 题）把折射率 $n=1.40$ 的薄膜放入迈克耳孙干涉仪的一臂，如果由此产生了 7.0 条条纹的移动，求膜厚。设入射光的波长为 $589\,\mathrm{nm}$。
+
+\sol 薄膜垂直置于一臂，光线往返两次通过薄膜，光程改变
+\[
+  \Delta=2(n-1)e.
+\]
+条纹移动 $\Delta k=7.0$ 条对应 $\Delta=\Delta k\,\lambda$，故
+\[
+  e=\frac{\Delta k\,\lambda}{2(n-1)}
+  =\frac{7.0\times589\times10^{-9}}{2\times(1.40-1)}\,\mathrm{m}
+  =5.15\times10^{-6}\,\mathrm{m}\approx5.15\,\mu\mathrm{m}.
+\]
+
+\xitic{课11-12}（补充习题第 12 题）如图所示，折射率 $n_2=1.2$ 的油滴落在 $n_3=1.5$ 的平板玻璃上，形成一个上表面近似于球面的油膜，测得油膜中心最高处的高度 $d_m=1.1\,\mu\mathrm{m}$，用 $\lambda=600\,\mathrm{nm}$ 的单色光垂直照射油膜。求：（1）油膜周边是暗环还是明环？（2）整个油膜可看到几个完整暗环？
+
+\begin{center}
+\includegraphics[width=0.42\linewidth]{figures/ch11/ch11-kt-12.jpg}
+\figcaption{图 11-4-12\quad 玻璃上的球冠形油膜}
+\end{center}
+
+\sol 空气→油（$1<1.2$）与油→玻璃（$1.2<1.5$）两表面反射均有 $\pi$ 跃变，半波损失相互抵消：
+\[
+  \Delta=2n_2d.
+\]
+（1）油膜周边 $d\to0$，$\Delta\to0$，满足相长条件（$k=0$ 的零级明纹），故周边是明环。
+
+（2）暗环条件
+\[
+  2n_2d=(2k+1)\frac{\lambda}{2}
+  \;\Longrightarrow\;
+  d_k=\frac{(2k+1)\lambda}{4n_2}
+  =\frac{(2k+1)\times600}{4\times1.2}\,\mathrm{nm}
+  =125(2k+1)\,\mathrm{nm}.
+\]
+要求 $d_k<d_m=1100\,\mathrm{nm}$：
+\[
+  d_0=125\,\mathrm{nm},\quad d_1=375\,\mathrm{nm},\quad d_2=625\,\mathrm{nm},
+\]
+\[
+  d_3=875\,\mathrm{nm};\qquad d_4=1125\,\mathrm{nm}>1100\,\mathrm{nm}.
+\]
+故可看到 4 个完整暗环。
+
+\xitic{课11-S7}（课件 11-4 课堂单选题）当劈尖角 $\theta$ 变小，则其干涉条纹（\qquad）\\
+（A）间距变大；\quad（B）间距变小；\quad（C）间距不变；\quad（D）横向移动。
+
+\sol 选（A）。条纹间距 $b=\lambda/(2n\theta)$，$\theta$ 变小则 $b$ 变大。
+
+\xitic{课11-S8}（课件 11-4 课堂多选题）当劈尖的上表面平行向上移动，则其干涉条纹（\qquad）\\
+（A）间距变大；\quad（B）间距变小；\quad（C）间距不变；\quad（D）向左移动；\quad（E）向右运动。
+
+\sol 选（C）、（D）。上表面平行上移使各处膜厚 $d$ 同时增大，但劈尖角 $\theta$ 不变，故条纹间距 $b=\lambda/(2n\theta)$ 不变。对给定的第 $k$ 级明纹，需保持 $2nd+\lambda/2=k\lambda$ 即 $d$ 不变；原位置膜厚已增大，故该条纹须向膜厚较小的棱边（左方）移动。
+
+\xitic{课11-S9}（课件 11-4 课堂单选题）牛顿环实验中，反射光的中心和透射光的中心分别是（\qquad）\\
+（A）亮点、暗点；\quad（B）暗点、亮点；\quad（C）亮点、亮点；\quad（D）暗点、暗点。
+
+\sol 选（B）。中心接触处空气层厚度 $d=0$。反射光在下表面（空气→玻璃）反射有 $\pi$ 跃变，上表面（玻璃→空气）无，故 $\Delta_r=\lambda/2$ 为暗点；透射光无半波损失，$\Delta_t=0$，为亮点。反射光与透射光干涉互补。
+
+\xitic{课11-S10}（课件 11-4 讨论题）（1）从反射光中观测，牛顿环中心点是暗点还是亮点？从透射光中观测，中心点是暗点还是亮点？（2）牛顿环条纹间距不等，为什么？
+
+\sol （1）同课11-S9：反射光中心为暗点，透射光中心为亮点（中心处 $d=0$，反射有半波损失，透射无）。（2）暗环半径 $r_k=\sqrt{kR\lambda}$，相邻暗环半径之差
+\[
+  \Delta r_k=r_{k+1}-r_k\approx\frac{\sqrt{R\lambda}}{2\sqrt{k}}
+\]
+随 $k$ 增大而减小，故条纹内疏外密、间距不等。
+
+\subsection*{作业题}
+
+\xiti{11-20}\hwtag 如图所示，将符合标准的轴承钢珠 a、b 和待测钢珠 c 一起放在两块平板玻璃之间，若入射光的波长 $\lambda=580\,\mathrm{nm}$，问钢珠 c 的直径比标准小多少？如果距离 $d$ 不同，那么对检测结果有何影响？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  % upper schematic
+  \draw[thick] (-2.0,0.75)--(2.1,0.98);
+  \draw[thick] (-2.0,-0.05)--(2.1,-0.05);
+  \fill[blue!30] (-1.05,0.14) circle (0.18);
+  \fill[blue!30] (1.15,0.06) circle (0.2);
+  \draw[<->] (-1.05,-0.38)--(1.15,-0.38) node[midway,below]{$d$};
+  \node[above] at (-1.05,0.36) {a};
+  \node[above] at (1.15,0.28) {c};
+  % fringe schematic
+  \begin{scope}[yshift=-2.35cm]
+    \draw[thick] (0,0) circle (1.25);
+    \foreach \x in {-0.75,-0.45,-0.15,0.15,0.45,0.75}
+      \draw[very thick] (\x,-1.05)--(\x,1.05);
+    \fill[white] (-0.62,0.55) circle (0.22); \node at (-0.62,0.55) {a};
+    \fill[white] (-0.62,-0.55) circle (0.22); \node at (-0.62,-0.55) {b};
+    \fill[white] (0.68,0.0) circle (0.22); \node at (0.68,0.0) {c};
+  \end{scope}
+\end{tikzpicture}
+\figcaption{题图 11-20\quad 轴承钢珠检测装置及干涉条纹}
+\end{center}
+
+\analysis 两个标准钢珠 a、b 直径相同，与待测珠 c 共同支撑上平板玻璃，形成微小角度的空气劈尖（c 略小使上板倾斜）。劈尖角 $\theta\approx\Delta D/d$，其中 $\Delta D$ 为 c 比标准珠小的直径差，$d$ 为标准珠与 c 之间的距离。条纹间距 $b=\lambda/(2\theta)$。在距离 $d$ 内对应的条纹数为 $N=d/b=2\Delta D/\lambda$，故 $\Delta D=N\lambda/2$，与 $d$ 无关。只要从图上数出标准珠与待测珠对应位置之间的条纹移动数（或间距数）$N$，即可求直径差。
+
+\sol （1）设标准珠直径为 $D_0$，待测珠直径为 $D_0-\Delta D$。上玻璃板倾斜角
+\[
+  \theta\approx\frac{\Delta D}{d}.
+\]
+空气劈尖的条纹间距
+\[
+  b=\frac{\lambda}{2\theta}=\frac{\lambda d}{2\Delta D}.
+\]
+在距离 $d$ 内相应的条纹数（条纹间距数）为
+\[
+  N=\frac{d}{b}=\frac{2\Delta D}{\lambda}.
+\]
+故
+\[
+  \Delta D=\frac{N\lambda}{2}.
+\]
+由题图干涉条纹可读出 a（或 b）与 c 之间对应的条纹移过数
+\[
+  N\approx6.24,
+\]
+于是
+\[
+  \Delta D\approx\frac{6.24\times580\times10^{-9}}{2}\,\mathrm{m}
+  \approx1.81\times10^{-6}\,\mathrm{m}.
+\]
+即待测钢珠 c 的直径比标准钢珠约小 $1.81\times10^{-6}\,\mathrm{m}$（约 $1.8\,\mu\mathrm{m}$）。
+
+（2）若距离 $d$ 不同：$\theta\approx\Delta D/d$ 随之改变，条纹间距 $b=\lambda d/(2\Delta D)$ 也同比例改变；但 $d$ 范围内包含的条纹数 $N=d/b=2\Delta D/\lambda$ 与 $d$ 无关。故只要正确数出对应条纹数，检测结果 $\Delta D=N\lambda/2$ 不变，即距离 $d$ 的大小对检测结果无影响。
+
+\textbf{关键结论与易错点}\quad 关键结论：$\Delta D=N\lambda/2$，本题约 $1.81\,\mu\mathrm{m}$；$d$ 改变不影响结果。易错点：（1）关系式来自条纹数 $N=2\Delta D/\lambda$，切勿漏掉因子 2；（2）数条纹时应取两球心位置对应的条纹数差，注意 a、b 两标准球所在一侧的参考位置；（3）易误认为距离 $d$ 改变会改变检测结果；实际上 $d$ 增大使倾角变小、条纹间距变大，但单位 $d$ 内的条纹数不变；（4）条纹移过数与条纹间距数需按图判断，读数时取有效数字合理。
+
+\xiti{11-26}\hwtag 某人用迈克耳孙干涉仪测量一光波的波长。在可动反射镜 $\mathrm{M}_1$ 移动 $0.310\,\mathrm{mm}$ 的过程中，观察到干涉条纹移动了 1100 条，求该光波的波长。
+
+\analysis 迈克耳孙干涉仪中，光束在可动镜一臂往返一次，镜面移动 $\Delta d$ 时该臂光程改变 $2\Delta d$，另一臂光程不变，故两相干光光程差改变 $2\Delta d$。每改变一个波长，干涉条纹移动一条；移动 $N$ 条对应光程差改变 $N\lambda$。由 $2\Delta d=N\lambda$ 即可求波长。
+
+\sol 可动反射镜移动 $\Delta d=0.310\,\mathrm{mm}=3.10\times10^{-4}\,\mathrm{m}$，条纹移动数 $N=1100$。由
+\[
+  2\Delta d=N\lambda
+\]
+得
+\[
+  \lambda=\frac{2\Delta d}{N}
+  =\frac{2\times3.10\times10^{-4}}{1100}\,\mathrm{m}
+  \approx5.636\times10^{-7}\,\mathrm{m}
+  \approx563.6\,\mathrm{nm}.
+\]
+故该光波的波长约为 $563.6\,\mathrm{nm}$。
+
+\textbf{关键结论与易错点}\quad 关键结论：$\lambda=2\Delta d/N=563.6\,\mathrm{nm}$。易错点：（1）迈克耳孙干涉仪光路往返两次，必须用 $2\Delta d$，漏掉因子 2 会使结果偏大一倍；（2）每移动一条条纹对应光程差改变一个 $\lambda$，而不是 $\lambda/2$；（3）单位换算：$0.310\,\mathrm{mm}=3.10\times10^{-4}\,\mathrm{m}$，结果化为 $\mathrm{nm}$ 时乘以 $10^9$；（4）若在光路中插入薄膜，光程改变为 $2(n-1)d$；而可动镜移动对应 $2\Delta d$，注意区分。
+
+\section{知识点 5：光的衍射\quad 惠更斯-菲涅耳原理}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 光的衍射：光在传播中遇到尺寸与光的波长相差不多（或更小）的障碍物或狭缝时，不再遵循直线传播规律，而会绕到障碍物阴影区，形成明暗变化的光强分布，这就是光的衍射现象。
+  \item 衍射条件：障碍物或缝的线度与波长可比拟；波长越长、障碍物越小，衍射现象越显著。障碍物线度远大于波长时，衍射不显著，可近似按几何光学直线传播处理。
+  \item 惠更斯原理：波阵面上各点都可看成发射子波的新波源，其后任一时刻的波阵面是这些子波的包络面。可定性解释衍射，但不能定量说明各点振幅和强度。
+  \item 惠更斯-菲涅耳原理：从同一波阵面上各点发出的子波是相干波，在空间某点相遇时作相干叠加；该点的光振动（振幅和相位）由波阵面上所有面积元所发子波的相干叠加决定。
+  \item 菲涅耳积分：$E=C\displaystyle\int_S\frac{K(\theta)}{r}\cos\left[2\pi\left(\frac tT-\frac r\lambda\right)\right]\mathrm{d}S$，其中 $K(\theta)$ 为倾斜因数，$\theta$ 为面元法线与衍射方向夹角；$\theta\ge\pi/2$ 时无贡献。
+  \item 菲涅耳衍射与夫琅禾费衍射：
+  （1）菲涅耳衍射：光源或屏到衍射孔的有限距离衍射；
+  （2）夫琅禾费衍射：光源和屏都在远离衍射孔的无限远处（或经透镜变为平行光/在焦平面上接收）。
+  \item 实验室实现夫琅禾费衍射：光源放在透镜 $\mathrm{L}_1$ 的焦平面，衍射屏（孔或缝）用平行光照射，观察屏放在透镜 $\mathrm{L}_2$ 的焦平面上。
+  \item 本资料只讨论夫琅禾费衍射；其理论分析可用半波带法（单缝）或振幅矢量法。
+  \item 典型衍射图样：单缝衍射为平行直条纹；圆孔衍射为中央亮斑（艾里斑）加同心圆环；方孔、多边形孔等也有明暗交替图样；圆盘阴影中心可出现泊松亮斑。
+\end{itemize}
+\end{keypoints}
+
+\section{知识点 6：夫琅禾费单缝衍射}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 单缝夫琅禾费衍射：平行单色光垂直照射宽度为 $b$ 的单缝，经透镜会聚到焦平面上的屏上，形成中央明纹最亮、两侧对称分布明暗相间直条纹的图样。
+  \item 半波带法：沿衍射角 $\theta$ 方向，单缝两边缘子波最大光程差为
+  \[
+    \Delta=b\sin\theta.
+  \]
+  把波阵面按 $\Delta$ 分成若干个半波带（相邻半波带对应点光程差 $\lambda/2$，两两相消）：若 $\Delta$ 为半波长偶数倍，全部抵消形成暗纹；若为奇数倍，余下一个半波带形成明纹；若不能分成整数个半波带，则介于明暗之间。
+  \item 暗纹中心条件：
+  \[
+    b\sin\theta=\pm k\lambda,\quad k=1,2,3,\cdots
+  \]
+  明纹中心条件：
+  \[
+    b\sin\theta=\pm(2k+1)\frac{\lambda}{2},\quad k=1,2,3,\cdots
+  \]
+  $\theta=0$ 处为中央明纹中心；零级不在两式之内。
+  \item 条纹位置（小角度 $\sin\theta\approx\tan\theta\approx x/f$）：
+  \[
+    x\approx f\tan\theta\approx\frac{f}{b}b\sin\theta.
+  \]
+  第一级暗纹 $x_1=\lambda f/b$；中央明纹宽度
+  \[
+    \Delta x_0=2x_1=\frac{2\lambda f}{b}.
+  \]
+  其他任意相邻暗纹（即其他明纹）宽度
+  \[
+    \Delta x=\frac{\lambda f}{b}.
+  \]
+  故中央明纹宽度是其他明纹的两倍；$b$ 越小或 $\lambda$ 越大，衍射越显著、条纹越宽。
+  \item 若平行光以入射角 $i$ 斜射单缝，则最大光程差变为 $b(\sin\theta\pm\sin i)$，衍射图样的中央明纹移到几何光学直线传播方向（$\theta=i$），整个图样发生平移。
+  \item 单缝上下平移（透镜的焦平面位置不变），屏上衍射条纹的位置和形状不变。
+  \item 白光入射时，中央明纹为白色，两侧各级明纹因不同波长衍射角不同而呈现由紫到红的彩色条纹。
+  \item 缺级与调制：若衍射图样的暗纹位置恰与多缝干涉主极大位置重合，则该方向主极大消失（光栅缺级的基础）。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{11.7}（教材 \S11-6 例 1；课件 11-6 例 1）一单缝的宽为 $b=0.1\,\mathrm{mm}$，缝后放一个焦距为 $50\,\mathrm{cm}$ 的会聚透镜，用波长 $\lambda=546.1\,\mathrm{nm}$ 的平行光垂直照射单缝，试求位于透镜焦平面处的屏幕上中央明纹的宽度和中央明纹两侧任意两条相邻暗纹中心之间的距离。如将单缝位置作上下小距离移动，屏上衍射条纹有何变化？
+
+\sol 已知 $b=0.1\,\mathrm{mm}=1.0\times10^{-4}\,\mathrm{m}$，$f=50\,\mathrm{cm}=0.50\,\mathrm{m}$，$\lambda=546.1\,\mathrm{nm}$。
+
+中央明纹宽度
+\[
+  \Delta x_0=\frac{2\lambda f}{b}
+  =\frac{2\times546.1\times10^{-9}\times0.50}{1.0\times10^{-4}}\,\mathrm{m}
+  =5.46\times10^{-3}\,\mathrm{m}
+  =5.46\,\mathrm{mm}.
+\]
+其他任意两条相邻暗纹中心之间的距离（即其他明纹宽度）
+\[
+  \Delta x=\frac{\lambda f}{b}
+  =\frac{546.1\times10^{-9}\times0.50}{1.0\times10^{-4}}\,\mathrm{m}
+  =2.73\times10^{-3}\,\mathrm{m}
+  =2.73\,\mathrm{mm}.
+\]
+将单缝作上下小位移时，由于入射的仍是垂直照射单缝的平行光，经透镜后衍射光束仍会聚于焦平面；透镜位置未变，衍射角分布不变，故屏上衍射条纹的位置和形状均不改变（仅通过单缝的光强大小可能变化）。
+
+\subsection*{课件例题}
+
+\exac{11.9}（课件 11-6 例 2）如图，一雷达位于路边 $d=15\,\mathrm{m}$ 处，它的射束与公路成 $15^\circ$ 角。假如发射天线的输出口宽度 $b=0.10\,\mathrm{m}$，发射的微波波长是 $18\,\mathrm{mm}$，则在它监视范围内公路长度约是多少？
+
+\begin{center}
+\includegraphics[width=0.62\linewidth]{figures/ch11/ch11-6-radar.jpg}
+\figcaption{图 11-6-2\quad 路边雷达的微波衍射}
+\end{center}
+
+\sol 将雷达天线输出口看作发出衍射波的单缝，衍射波能量主要集中在中央明纹范围内，其边界由第一级暗纹决定：
+\[
+  b\sin\theta=\lambda
+  \;\Longrightarrow\;
+  \theta=\arcsin\frac{\lambda}{b}
+  =\arcsin\frac{18\times10^{-3}}{0.10}
+  =\arcsin0.18=10.37^\circ.
+\]
+射束中心与公路成 $15^\circ$，故监视范围的两边界与公路分别成
+\[
+  \alpha_1=15^\circ-\theta=4.63^\circ,\qquad
+  \alpha_2=15^\circ+\theta=25.37^\circ.
+\]
+雷达到公路的垂直距离为 $d=15\,\mathrm{m}$，公路被监视的长度为
+\[
+  s=d(\cot\alpha_1-\cot\alpha_2)
+  =15\times(\cot4.63^\circ-\cot25.37^\circ)\,\mathrm{m}
+\]
+\[
+  \approx15\times(12.35-2.11)\,\mathrm{m}
+  \approx153\,\mathrm{m}.
+\]
+故在它监视范围内公路长度约为 $1.5\times10^2\,\mathrm{m}$（约 153 m）。
+
+\subsection*{课件习题}
+
+\xitic{课11-3}（补充习题第 3 题；同课件 11-6 课堂单选题）在单缝夫琅禾费衍射实验中，波长为 $\lambda$ 的单色光垂直入射在宽度为 $3\lambda$ 的单缝上，对应于衍射角为 $30^\circ$ 的方向，单缝处波阵面可分成的半波带数目为（\qquad）\\
+（A）2 个；\quad（B）3 个；\quad（C）4 个；\quad（D）6 个。
+
+\sol 选（B）。单缝两边缘沿衍射方向的最大光程差
+\[
+  \Delta=b\sin\theta=3\lambda\cdot\sin30^\circ=1.5\lambda=3\times\frac{\lambda}{2},
+\]
+恰为 3 个半波长，故波阵面可分成 3 个半波带（奇数个半波带，余下一个半波带，该方向为第一级明纹）。
+
+\xitic{课11-13}（补充习题第 13 题）如图所示，狭缝的宽度 $b=0.60\,\mathrm{mm}$，透镜焦距 $f=0.40\,\mathrm{m}$，有一与狭缝平行的屏放置在透镜的焦平面处。若以单色光垂直照射狭缝，则在屏上离点 $O$ 为 $x=1.4\,\mathrm{mm}$ 的点 $P$ 看到衍射明条纹。试求：（1）该入射光的波长；（2）点 $P$ 条纹的级数；（3）从点 $P$ 看，对该光波而言，狭缝处的波阵面可作半波带的数目。
+
+\begin{center}
+\includegraphics[width=0.56\linewidth]{figures/ch11/ch11-kt-13.jpg}
+\figcaption{图 11-6-13\quad 单缝衍射光路}
+\end{center}
+
+\sol 小角度下 $\sin\theta\approx\tan\theta=x/f$，单缝边缘光程差
+\[
+  b\sin\theta\approx b\frac{x}{f}
+  =0.60\times10^{-3}\times\frac{1.4\times10^{-3}}{0.40}\,\mathrm{m}
+  =2.1\times10^{-6}\,\mathrm{m}=2100\,\mathrm{nm}.
+\]
+明纹条件 $b\sin\theta=(2k+1)\lambda/2$，故
+\[
+  \lambda=\frac{2b\sin\theta}{2k+1}
+  =\frac{4200}{2k+1}\,\mathrm{nm},\qquad k=1,2,\cdots
+\]
+（1）在可见光范围内（约 $400\sim760\,\mathrm{nm}$）：
+\[
+  k=3:\ \lambda=\frac{4200}{7}=600\,\mathrm{nm};\qquad
+  k=4:\ \lambda=\frac{4200}{9}\approx467\,\mathrm{nm}.
+\]
+题中未限定更窄波段，这两个波长均满足（$k=2$ 时 $\lambda=840\,\mathrm{nm}$，$k=5$ 时 $\lambda\approx382\,\mathrm{nm}$，均在可见光范围外）。通常答案取 $\lambda=600\,\mathrm{nm}$。
+
+（2）若 $\lambda=600\,\mathrm{nm}$，为第 3 级明纹（$k=3$）；若 $\lambda\approx467\,\mathrm{nm}$，为第 4 级明纹（$k=4$）。
+
+（3）对应 $k=3$ 时半波带数 $2k+1=7$；对应 $k=4$ 时半波带数 $2k+1=9$。
+
+\xitic{课11-14}（补充习题第 14 题）单缝的宽度 $b=0.40\,\mathrm{mm}$，以波长 $\lambda=589\,\mathrm{nm}$ 的单色光垂直照射，设透镜的焦距 $f=1.0\,\mathrm{m}$。求：（1）第一级暗纹距中心的距离；（2）第二级明纹距中心的距离；（3）如单色光以入射角 $i=30^\circ$ 斜射到单缝上，则上述结果有何变动。
+
+\sol （1）第一级暗纹 $b\sin\theta_1=\lambda$，小角度 $x\approx f\sin\theta$：
+\[
+  x_1=\frac{\lambda f}{b}
+  =\frac{589\times10^{-9}\times1.0}{0.40\times10^{-3}}\,\mathrm{m}
+  =1.47\times10^{-3}\,\mathrm{m}=1.47\,\mathrm{mm}.
+\]
+（2）第二级明纹 $k=2$，$(2k+1)\lambda/2=5\lambda/2$：
+\[
+  x_2\approx\frac{5\lambda f}{2b}
+  =\frac{5\times589\times10^{-9}\times1.0}{2\times0.40\times10^{-3}}\,\mathrm{m}
+  =3.68\times10^{-3}\,\mathrm{m}=3.68\,\mathrm{mm}.
+\]
+（3）斜入射时单缝两边缘光程差
+\[
+  \Delta=b(\sin\theta-\sin i),
+\]
+中央明纹移至几何光学直线传播方向 $\theta=i=30^\circ$（衍射图样整体平移），新中央明纹在屏上
+\[
+  x_0=f\tan i=1.0\times\tan30^\circ\,\mathrm{m}=0.577\,\mathrm{m}.
+\]
+暗纹条件 $b(\sin\theta-\sin i)=\pm k\lambda$：第一级暗纹
+\[
+  \sin\theta=\sin i\pm\frac{\lambda}{b}=0.500\pm1.4725\times10^{-3},
+\]
+靠近中央明纹，$\delta\theta=\Delta\sin\theta/\cos i\approx1.700\times10^{-3}\,\mathrm{rad}$，
+\[
+  \Delta x\approx f\sec^2 i\,\delta\theta
+  =1.0\times\frac{4}{3}\times1.700\times10^{-3}\,\mathrm{m}
+  =2.27\times10^{-3}\,\mathrm{m}=2.27\,\mathrm{mm}.
+\]
+第二级明纹 $b(\sin\theta-\sin i)=\pm5\lambda/2$：
+\[
+  \Delta\sin\theta=\frac{5\lambda}{2b}=3.681\times10^{-3},\qquad
+  \delta\theta\approx\frac{3.681\times10^{-3}}{\cos30^\circ}=4.25\times10^{-3}\,\mathrm{rad},
+\]
+\[
+  \Delta x'\approx f\sec^2 i\,\delta\theta
+  \approx1.0\times\frac{4}{3}\times4.25\times10^{-3}\,\mathrm{m}
+  =5.67\times10^{-3}\,\mathrm{m}=5.67\,\mathrm{mm}.
+\]
+即条纹整体向 $x=+0.577\,\mathrm{m}$ 处平移，中央明纹位于 $\theta=30^\circ$；由于斜入射使 $\sin\theta$ 与 $x$ 的换算因子变为 $f\sec^2i$，与中央明纹相邻的第一级暗纹、第二级明纹相对中央的距离分别变为 $2.27\,\mathrm{mm}$ 与 $5.67\,\mathrm{mm}$（约为垂直入射时的 $1/\cos^330^\circ=1.54$ 倍）。
+
+\xitic{课11-15}（补充习题第 15 题）一单色平行光垂直照射于一单缝，若其第三条明纹位置正好和波长为 $600\,\mathrm{nm}$ 的单色光入射时的第二级明纹位置一样，求前一种单色光的波长。
+
+\sol 同一单缝、同一透镜，明纹位置相同即衍射角相同（$\sin\theta$ 相同），故
+\[
+  b\sin\theta=(2\times3+1)\frac{\lambda}{2}=(2\times2+1)\frac{600\,\mathrm{nm}}{2},
+\]
+即 $7\lambda=5\times600\,\mathrm{nm}$，
+\[
+  \lambda=\frac{5}{7}\times600\,\mathrm{nm}\approx428.6\,\mathrm{nm}.
+\]
+故前一种单色光的波长约为 $428.6\,\mathrm{nm}$（紫光）。
+
+\xitic{课11-S11}（课件 11-6 课堂单选题）单缝衍射中，若单缝的宽度变小，则中央明纹宽度（\qquad）\\
+（A）变大；\quad（B）变小；\quad（C）不变。
+
+\sol 选（A）。中央明纹宽度 $\Delta x_0=2\lambda f/b$，$b$ 变小则 $\Delta x_0$ 变大，衍射更显著。
+
+\xitic{课11-S12}（课件 11-6 课堂单选题）单缝衍射中，若入射光的波长变短，则中央明纹宽度（\qquad）\\
+（A）变大；\quad（B）变小；\quad（C）不变。
+
+\sol 选（B）。中央明纹宽度 $\Delta x_0=2\lambda f/b$，$b$、$f$ 一定时 $\Delta x_0\propto\lambda$，波长变短则中央明纹变窄。
+
+\subsection*{作业题}
+
+\xiti{11-30}\hwtag 已知单缝宽度 $b=1.0\times10^{-4}\,\mathrm{m}$，透镜焦距 $f=0.50\,\mathrm{m}$，用 $\lambda_1=400\,\mathrm{nm}$ 和 $\lambda_2=760\,\mathrm{nm}$ 的单色平行光分别垂直照射，求这两种光的第一级明纹离屏中心的距离，以及这两条明纹之间的距离。若用每厘米刻有 1000 条刻线的光栅代替这个单缝，则这两种单色光的第一级明纹分别距屏中心多远？这两条明纹之间的距离又是多少？
+
+\analysis 本題比较单缝与光栅两种色散元件。（1）单缝第一级明纹条件 $b\sin\theta=3\lambda/2$，小角度 $x\approx f\tan\theta\approx f\sin\theta=3\lambda f/(2b)$；（2）光栅第一级主极大条件 $d\sin\theta=\lambda$，其中 $d=1\,\mathrm{cm}/1000=1.0\times10^{-5}\,\mathrm{m}$，$x\approx f\tan\theta$。注意 $760\,\mathrm{nm}$ 在单缝中仍满足 $\sin\theta<1$，在光栅中亦满足。
+
+\sol （1）单缝：第一级明纹 $k=1$，$(2k+1)=3$
+\[
+  \sin\theta_1=\frac{3\lambda}{2b},\qquad
+  x=f\tan\theta\approx f\frac{\sin\theta}{\sqrt{1-\sin^2\theta}}
+  \approx\frac{3\lambda f}{2b}
+\]
+（小角度近似）。对 $\lambda_1=400\,\mathrm{nm}$：
+\[
+  x_1=\frac{3\times400\times10^{-9}\times0.50}{2\times1.0\times10^{-4}}\,\mathrm{m}
+  =3.00\times10^{-3}\,\mathrm{m}=3.0\,\mathrm{mm}.
+\]
+对 $\lambda_2=760\,\mathrm{nm}$：
+\[
+  x_2=\frac{3\times760\times10^{-9}\times0.50}{2\times1.0\times10^{-4}}\,\mathrm{m}
+  =5.70\times10^{-3}\,\mathrm{m}=5.7\,\mathrm{mm}.
+\]
+两条明纹间距
+\[
+  \Delta x=x_2-x_1=5.70-3.00=2.70\,\mathrm{mm}.
+\]
+（2）光栅：每厘米 1000 条刻线，光栅常量
+\[
+  d=\frac{1.0\times10^{-2}\,\mathrm{m}}{1000}=1.0\times10^{-5}\,\mathrm{m}.
+\]
+第一级主极大 $k=1$：
+\[
+  d\sin\theta=\lambda
+  \;\Longrightarrow\;
+  \sin\theta=\frac{\lambda}{d}.
+\]
+对 $\lambda_1=400\,\mathrm{nm}$：$\sin\theta_1=400\times10^{-9}/1.0\times10^{-5}=0.0400$，
+\[
+  x_1'=f\tan\theta_1
+  =0.50\times\frac{0.0400}{\sqrt{1-0.0400^2}}\,\mathrm{m}
+  \approx0.0200\,\mathrm{m}=2.0\,\mathrm{cm}.
+\]
+对 $\lambda_2=760\,\mathrm{nm}$：$\sin\theta_2=0.0760$，
+\[
+  x_2'=0.50\times\frac{0.0760}{\sqrt{1-0.0760^2}}\,\mathrm{m}
+  \approx0.0381\,\mathrm{m}=3.8\,\mathrm{cm}.
+\]
+两条明纹间距
+\[
+  \Delta x'=x_2'-x_1'\approx3.81-2.00=1.8\,\mathrm{cm}.
+\]
+\textbf{关键结论与易错点}\quad 关键结论：单缝第一级明纹 $x=3\lambda f/(2b)$，得 $3.0\,\mathrm{mm}$、$5.7\,\mathrm{mm}$，间距 $2.7\,\mathrm{mm}$；光栅第一级明纹 $x=f\tan\theta$，$\sin\theta=\lambda/d$，得 $2.0\,\mathrm{cm}$、$3.8\,\mathrm{cm}$，间距 $1.8\,\mathrm{cm}$。易错点：（1）单缝明纹用 $(2k+1)\lambda/2$ 而非 $k\lambda$，第一级对应 $3\lambda/2$；（2）光栅方程为 $d\sin\theta=k\lambda$，不要与单缝公式混用；（3）光栅常量要换算成米：$1\,\mathrm{cm}/1000=1.0\times10^{-5}\,\mathrm{m}$；（4）光栅条纹间隔远大于单缝，因为 $d=10^{-5}\,\mathrm{m}$ 比 $b=10^{-4}\,\mathrm{m}$ 小且公式不同，计算勿丢因子。
+
+\section{知识点 7：夫琅禾费圆孔衍射\quad 光学仪器的分辨本领}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 圆孔衍射：单色平行光垂直照射小圆孔，在透镜焦平面屏上出现中央亮圆斑，周围为明暗交替的同心圆环。中央亮斑称为艾里斑。
+  \item 艾里斑的张角与圆孔直径 $D$、波长 $\lambda$ 的关系：
+  \[
+    2\theta=\frac{d}{f}=2.44\frac{\lambda}{D},
+  \]
+  其中 $d$ 为艾里斑直径，$f$ 为透镜焦距。艾里斑半径对透镜光心的张角为 $\theta=1.22\lambda/D$。
+  \item 光学仪器的分辨本领：由于衍射，物点经透镜成的像不是几何点而是有一定大小的艾里斑；两个靠得很近的物点像斑重叠，可能无法分辨。
+  \item 瑞利判据：一个物点衍射图样的艾里斑中心恰与另一物点衍射图样的第一暗环重合时，两物点恰能分辨（此时两图样中心处光强约为单个中央极大的 80%）。
+  \item 最小分辨角：
+  \[
+    \theta_0=1.22\frac{\lambda}{D}.
+  \]
+  分辨本领（分辨能力）为最小分辨角的倒数：
+  \[
+    R=\frac1{\theta_0}=\frac{D}{1.22\lambda}.
+  \]
+  \item 结论：波长 $\lambda$ 越小、透光孔径 $D$ 越大，最小分辨角越小，分辨本领越高。天文望远镜采用大口径透镜/反射镜；电子显微镜利用电子波长短（比可见光小 3～4 个数量级）大大提高分辨本领。
+  \item 注意：上述瑞利判据适用于非相干光源的两物点；若为相干光照明，两图样会发生干涉叠加，公式不再直接适用。
+  \item 雷达波束（圆孔天线）也服从 $2.44\lambda/D$ 的角宽度关系；毫米波波长短，波束可很窄。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{11.8}（教材 \S11-7 例 1）“加那利”大型光学望远镜主镜镜面直径达 $10.4\,\mathrm{m}$，位于大西洋加那利群岛的拉帕尔马小岛的一座山峰上，2009 年 7 月正式投入使用。试估算该望远镜的分辨本领。
+
+\sol 天文望远镜用可见光进行观察时，所用光波波长量级取 $\lambda\sim10^{-7}\,\mathrm{m}$，主镜直径 $D=10.4\,\mathrm{m}$。由分辨本领公式
+\[
+  \frac1{\theta_0}=\frac{D}{1.22\lambda}
+  \sim\frac{10.4}{1.22\times10^{-7}}\,\mathrm{rad^{-1}}
+  \approx8.5\times10^{7}\,\mathrm{rad^{-1}}
+  \sim10^{8}\,\mathrm{rad^{-1}}.
+\]
+故该望远镜的分辨本领量级约为 $10^{8}\,\mathrm{rad^{-1}}$（最小分辨角 $\theta_0\sim10^{-8}\,\mathrm{rad}$）。考虑到地球大气抖动等实际因素的影响，实际分辨本领小于此理想值 $10^{8}\,\mathrm{rad^{-1}}$。
+
+\subsection*{课件例题}
+
+\exac{11.10}（课件 11-7 例 1，人眼白昼分辨本领）人眼分辨本领决定于瞳孔直径 $D$，白昼时 $D$ 变小，黑夜时 $D$ 变大，正常范围在 $2\sim8\,\mathrm{mm}$。试分析白昼时人眼的分辨本领 $\theta_0$；正常人眼明视距离为 $25\,\mathrm{cm}$，求该距离下人眼可分辨的尺度。
+
+\sol 取人眼最敏感的绿光波长 $\lambda=550\,\mathrm{nm}$，白昼瞳孔直径取 $D=2\,\mathrm{mm}$。由最小分辨角公式
+\[
+  \theta_0=1.22\frac{\lambda}{D}
+  =1.22\times\frac{550\times10^{-9}}{2\times10^{-3}}\,\mathrm{rad}
+  \approx3.36\times10^{-4}\,\mathrm{rad}\approx1.1'\approx1'.
+\]
+在明视距离 $l=25\,\mathrm{cm}=0.25\,\mathrm{m}$ 处，可分辨的最小尺度
+\[
+  y=l\theta_0
+  =0.25\times3.36\times10^{-4}\,\mathrm{m}
+  \approx8.4\times10^{-5}\,\mathrm{m}=0.084\,\mathrm{mm}\approx0.08\,\mathrm{mm}.
+\]
+
+\exac{11.11}（课件 11-7 应用例，哈勃太空望远镜）1990 年发射的哈勃太空望远镜的凹面物镜直径为 $2.4\,\mathrm{m}$，最小分辨角 $\theta_0=$ \underline{\qquad}。它在大气层外 $615\,\mathrm{km}$ 高空绕地运行，可观察 130 亿光年远的太空深处。
+
+\sol 由瑞利判据
+\[
+  \theta_0=1.22\frac{\lambda}{D}.
+\]
+取可见光波段 $\lambda\approx550\,\mathrm{nm}$、$D=2.4\,\mathrm{m}$：
+\[
+  \theta_0=1.22\times\frac{550\times10^{-9}}{2.4}\,\mathrm{rad}
+  \approx2.8\times10^{-7}\,\mathrm{rad}
+  \approx0.058''.
+\]
+课件按更长工作波段（约 $\lambda\sim1\,\mu\mathrm{m}$）估算得 $\theta_0\approx0.1''$，量级一致。在 $h=615\,\mathrm{km}$ 高空，相应地面可分辨尺度
+\[
+  s=h\theta_0\approx6.15\times10^5\times2.8\times10^{-7}\,\mathrm{m}
+  \approx0.17\,\mathrm{m},
+\]
+即约 $0.2\,\mathrm{m}$ 量级（若取 $\theta_0=0.1''$ 则为 $0.30\,\mathrm{m}$）。哈勃位于大气层外，不受大气抖动限制；若在地面，实际分辨本领还会受大气抖动影响而低于衍射极限。
+
+\exac{11.12}（课件 11-7 例 2）毫米波雷达发出的波束比常用的雷达波束窄，这使得毫米波雷达不易受到反雷达导弹的袭击。（1）有一毫米波雷达，其圆形天线直径为 $D_1=55\,\mathrm{cm}$，发射频率为 $\nu=220\,\mathrm{GHz}$ 的毫米波，计算其波束的角宽度；（2）将此结果与普通船用雷达发射的波束的角宽度进行比较，设船用雷达波长为 $\lambda_2=1.57\,\mathrm{cm}$，圆形天线直径为 $D_2=2.33\,\mathrm{m}$。
+
+\sol （1）毫米波波长
+\[
+  \lambda_1=\frac{c}{\nu}
+  =\frac{3.00\times10^8}{220\times10^9}\,\mathrm{m}
+  =1.36\times10^{-3}\,\mathrm{m}.
+\]
+圆孔衍射中央艾里斑的角宽度（两第一暗环间）
+\[
+  \Delta\theta_1=2.44\frac{\lambda_1}{D_1}
+  =2.44\times\frac{1.36\times10^{-3}}{0.55}\,\mathrm{rad}
+  \approx6.03\times10^{-3}\,\mathrm{rad}\approx0.35^\circ.
+\]
+（2）船用雷达
+\[
+  \Delta\theta_2=2.44\frac{\lambda_2}{D_2}
+  =2.44\times\frac{1.57\times10^{-2}}{2.33}\,\mathrm{rad}
+  \approx1.64\times10^{-2}\,\mathrm{rad}\approx0.94^\circ.
+\]
+两者之比 $\Delta\theta_1/\Delta\theta_2\approx0.37$，毫米波雷达波束角宽度约为船用雷达的 $1/2.7$（波束窄约 2.7 倍）。
+
+\subsection*{课件习题}
+
+\xitic{课11-S13}（课件 11-7 讨论题）根据 $\theta_0=1.22\dfrac{\lambda}{D}$，请讨论如何提高光学仪器分辨能力。
+
+\sol 由 $\theta_0=1.22\lambda/D$，减小最小分辨角（提高分辨本领）有两条途径：（1）增大通光口径 $D$（如大口径天文望远镜、FAST 射电望远镜）；（2）减小工作波长 $\lambda$（如用紫外光、X 射线；电子显微镜中电子波波长比可见光小 3～4 个数量级，可把分辨率提高到 $0.2\,\mathrm{nm}$ 量级）。此外减小光学像差也有利于接近衍射极限。
+
+\xitic{课11-S14}（课件 11-7 课堂单选题）老鹰的眼睛瞳孔直径约为 $6\,\mathrm{mm}$，其眼最敏感的光波波长为 $600\,\mathrm{nm}$，在 $1000\,\mathrm{m}$ 的高空处，以下哪些动物是可以被看清头尾的（\qquad）\\
+（1）身长 $1\,\mathrm{m}$ 的蛇；\quad（2）身长 $30\,\mathrm{cm}$ 的兔子；\quad（3）身长 $5\,\mathrm{cm}$ 的老鼠。\\
+（A）都看不清；\quad（B）只有（1）能看清；\quad（C）只有（1）（2）能看清；\quad（D）（1）（2）（3）都能看清。
+
+\sol 选（C）。老鹰最小分辨角
+\[
+  \theta_0=1.22\frac{\lambda}{D}
+  =1.22\times\frac{600\times10^{-9}}{6\times10^{-3}}\,\mathrm{rad}
+  =1.22\times10^{-4}\,\mathrm{rad}.
+\]
+在 $L=1000\,\mathrm{m}$ 处可分辨的最小尺寸
+\[
+  y=L\theta_0=1000\times1.22\times10^{-4}\,\mathrm{m}=0.122\,\mathrm{m}=12.2\,\mathrm{cm}.
+\]
+蛇（$1\,\mathrm{m}$）与兔子（$30\,\mathrm{cm}$）均大于 $12.2\,\mathrm{cm}$，能看清；老鼠（$5\,\mathrm{cm}$）小于 $12.2\,\mathrm{cm}$，不能看清。故只有（1）（2）能看清。
+
+\subsection*{作业题}
+
+\xiti{11-31}\hwtag 迎面而来的一辆汽车的两车头灯相距为 $1.0\,\mathrm{m}$，问汽车离人多远时，它们刚能为人眼所分辨？设瞳孔直径为 $3.0\,\mathrm{mm}$，光在空气中的波长 $\lambda=500\,\mathrm{nm}$。
+
+\analysis 人眼瞳孔相当于圆形透光孔，远处两车灯发出的光为非相干光，其成像受圆孔衍射限制。由瑞利判据，人眼的最小分辨角 $\theta_0=1.22\lambda/D$。两车灯相距 $l$，当它们对人眼张角 $\theta=l/L$ 恰等于 $\theta_0$ 时，人眼刚能分辨；由此求距离 $L$。
+
+\sol 瞳孔直径 $D=3.0\,\mathrm{mm}=3.0\times10^{-3}\,\mathrm{m}$，波长 $\lambda=500\,\mathrm{nm}=5.00\times10^{-7}\,\mathrm{m}$。最小分辨角
+\[
+  \theta_0=1.22\frac{\lambda}{D}
+  =1.22\times\frac{5.00\times10^{-7}}{3.0\times10^{-3}}\,\mathrm{rad}
+  \approx2.033\times10^{-4}\,\mathrm{rad}.
+\]
+设两车灯间距 $l=1.0\,\mathrm{m}$，距离人眼为 $L$，则恰能分辨时
+\[
+  \theta_0\approx\frac lL
+  \;\Longrightarrow\;
+  L=\frac l{\theta_0}
+  =\frac{1.0}{2.033\times10^{-4}}\,\mathrm{m}
+  \approx4.92\times10^{3}\,\mathrm{m}
+  \approx4918\,\mathrm{m}.
+\]
+故汽车约在 $4.9\,\mathrm{km}$（$4918\,\mathrm{m}$）远处时，两车灯刚能为人眼分辨；再远则不能分辨。
+
+\textbf{关键结论与易错点}\quad 关键结论：由瑞利判据 $\theta_0=1.22\lambda/D$，得 $L=l/\theta_0\approx4918\,\mathrm{m}$。易错点：（1）最小分辨角公式系数是 $1.22$，不要漏用或误用为 $2.44$；（2）小角近似 $\tan\theta_0\approx\theta_0=l/L$；（3）单位统一：$D=3.0\,\mathrm{mm}=3.0\times10^{-3}\,\mathrm{m}$，$\lambda=500\,\mathrm{nm}=5.0\times10^{-7}\,\mathrm{m}$；（4）若误用眼睛的几何视角（如 $l/L$ 无衍射）则无法得到有限分辨距离。
+
+\section{知识点 8：衍射光栅}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 衍射光栅：由大量等宽、等间距的平行狭缝（或反射槽）组成的光学元件。透射光栅：不透光宽度 $b'$，透光缝宽 $b$，相邻两缝间距离（光栅常量）$d=b+b'$，通常为 $10^{-6}\sim10^{-5}\,\mathrm{m}$ 量级。
+  \item 光栅衍射：每条缝产生单缝衍射，各缝衍射光之间又发生多缝干涉，光栅条纹是衍射和干涉的总效果。
+  \item 光栅方程（主明纹条件）：相邻两缝沿衍射角 $\theta$ 方向的光程差为 $d\sin\theta$，当
+  \[
+    d\sin\theta=\pm k\lambda,\quad k=0,1,2,\cdots
+  \]
+  时干涉加强，形成主明纹。$k=0$ 为中央明纹；正、负号表示对称分布两侧。
+  \item 暗纹与次明纹：$N$ 条缝的光振幅矢量叠加，暗纹条件为
+  \[
+    d\sin\theta=\pm\frac{k'}{N}\lambda,
+    \quad k'=1,2,\cdots\ (k'\ne N,2N,\cdots).
+  \]
+  相邻两主明纹之间有 $N-1$ 条暗纹和 $N-2$ 条强度很弱的次明纹。$N$ 越大，主明纹越亮、越窄。
+  \item 缺级现象：若光栅方程给出主明纹的衍射角恰满足单缝衍射暗纹条件 $b\sin\theta=\pm k'\lambda$，则该方向实际上没有衍射光，主明纹消失，称为缺级。
+  \item 缺级条件：
+  \[
+    \frac{d}{b}=\frac{k}{k'}
+    \quad\Longrightarrow\quad
+    k=\frac{d}{b}k',\quad k'=1,2,\cdots
+  \]
+  当 $d/b$ 为整数（或简单分数）时，相应级次缺级。例如 $d/b=3$，则 $k=3,6,9,\cdots$ 缺级。
+  \item 光栅光谱：白光入射时，除中央明纹仍为白光外，各主明纹按波长展开成彩色光带（同一级中紫光靠近中央、红光远离中央），称衍射光谱。级次较高时不同级次光谱可能重叠。
+  \item 光栅分辨本领：主明纹宽度随缝数 $N$ 增大而变窄，故光栅可精确测波长；光栅常量 $d$ 越小，同级光谱衍射角越大、色散越明显。
+  \item 说明：教材中标 * 的“四、X 射线的衍射”（含布拉格公式）为选学内容，本资料不收录。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{11.9}（教材 \S11-8 例 1；课件 11-8 例 1）用白光垂直照射在每厘米有 6500 条刻线的平面光栅上，求第三级光谱的张角。
+
+\sol 光栅常量
+\[
+  d=b+b'=\frac{1}{6500}\,\mathrm{cm}
+  =\frac{1.0\times10^{-2}}{6500}\,\mathrm{m}
+  \approx1.538\times10^{-6}\,\mathrm{m}.
+\]
+白光由紫光 $\lambda_1=400\,\mathrm{nm}$ 到红光 $\lambda_2=760\,\mathrm{nm}$ 的各色光组成。第三级 $k=3$：
+\[
+  \sin\theta_1=\frac{3\lambda_1}{d}
+  =3\times400\times10^{-9}\times6500\times10^{2}
+  =0.78,
+\]
+故紫光的第三级衍射角
+\[
+  \theta_1=\arcsin0.78\approx51.26^{\circ}.
+\]
+对红光：
+\[
+  \sin\theta_2=\frac{3\lambda_2}{d}
+  =3\times760\times10^{-9}\times6.5\times10^{5}
+  =1.482>1,
+\]
+不存在第三级红光明纹，说明第三级光谱只能出现一部分光谱。设能出现的最大波长为 $\lambda'$，对应 $\theta'=90^{\circ}$：
+\[
+  \lambda'=\frac{d\sin90^{\circ}}{3}
+  =\frac{1.538\times10^{-6}}{3}\,\mathrm{m}
+  \approx5.13\times10^{-7}\,\mathrm{m}
+  =513\,\mathrm{nm},
+\]
+为绿光。故第三级光谱只能出现紫、蓝、青、绿等色光（波长小于 $513\,\mathrm{nm}$）；黄、橙、红等较长波长看不到。第三级光谱的张角为
+\[
+  \Delta\theta=90.00^{\circ}-51.26^{\circ}=38.74^{\circ}.
+\]
+即第三级光谱的张角约为 $38.7^{\circ}$（从衍射角 $51.26^{\circ}$ 延伸到 $90^{\circ}$）。
+
+\subsection*{课件例题}
+
+\exac{11.13}（补充例题 6）波长为 $600\,\mathrm{nm}$ 的单色光垂直入射在一光栅上，相邻的两条明条纹分别出现在 $\sin\theta=0.20$ 与 $\sin\theta=0.30$ 处，第四级缺级。试问：（1）光栅上相邻两缝的间距有多大？（2）光栅上狭缝可能的最小宽度有多大？（3）按上述选定的 $a$、$b$ 值，试举出光屏上实际呈现的全部级数。
+
+\sol 设光栅常量 $d=a+b$（$a$ 为缝宽，$b$ 为不透光部分宽度）。
+
+（1）由光栅方程
+\[
+  d\sin\theta_1=k\lambda,\qquad d\sin\theta_2=(k+1)\lambda,
+\]
+即
+\[
+  0.20d=k\times600\times10^{-9},\qquad
+  0.30d=(k+1)\times600\times10^{-9}.
+\]
+两式相减 $0.10d=600\times10^{-9}\,\mathrm{m}$，得
+\[
+  d=6.0\times10^{-6}\,\mathrm{m}=6.0\times10^{-3}\,\mathrm{mm},
+\]
+代入得 $k=2$（故 $\sin\theta=0.20$ 与 $0.30$ 分别为第 2、3 级主极大）。
+
+（2）缺级条件 $d/a=k/k'$。第四级缺级（$k=4$），要求最小缝宽 $a$ 对应 $k'=1$：
+\[
+  \frac{d}{a}=\frac{4}{1}
+  \;\Longrightarrow\;
+  a=\frac{d}{4}=1.5\times10^{-6}\,\mathrm{m}=1.5\times10^{-3}\,\mathrm{mm}.
+\]
+（3）由 $d\sin\theta=k\lambda$ 及 $|\sin\theta|<1$：
+\[
+  -\frac{d}{\lambda}<k<\frac{d}{\lambda}
+  \;\Longrightarrow\;
+  -10<k<10,
+\]
+即 $k=0,\pm1,\pm2,\cdots,\pm9$。因 $d/a=4$，$k=\pm4,\pm8$ 缺级，故实际呈现的级数为
+\[
+  k=0,\ \pm1,\ \pm2,\ \pm3,\ \pm5,\ \pm6,\ \pm7,\ \pm9.
+\]
+
+\subsection*{课件习题}
+
+\xitic{课11-18}（补充习题第 18 题）一束平行光垂直入射到某个光栅上，该光束有两种波长的光，$\lambda_1=440\,\mathrm{nm}$ 和 $\lambda_2=660\,\mathrm{nm}$。实验发现，两种波长的谱线（不计中央明纹）第二次重合于衍射角 $\varphi=60^\circ$ 的方向上，求此光栅的光栅常数。
+
+\sol 两波长谱线重合条件
+\[
+  d\sin\varphi=k_1\lambda_1=k_2\lambda_2
+  \;\Longrightarrow\;
+  \frac{k_1}{k_2}=\frac{\lambda_2}{\lambda_1}=\frac{660}{440}=\frac32.
+\]
+第一次重合 $k_1=3$，$k_2=2$；第二次重合 $k_1=6$，$k_2=4$。此时 $\varphi=60^\circ$：
+\[
+  d\sin60^\circ=6\lambda_1
+  \;\Longrightarrow\;
+  d=\frac{6\times440\times10^{-9}}{\sin60^\circ}\,\mathrm{m}
+  =\frac{2640\times10^{-9}}{0.8660}\,\mathrm{m}
+  \approx3.05\times10^{-6}\,\mathrm{m}.
+\]
+故该光栅的光栅常数约为 $3.05\times10^{-6}\,\mathrm{m}$（$3.05\,\mu\mathrm{m}$）。
+
+\xitic{课11-19}（补充习题第 19 题）用一毫米内有 500 条刻痕的平面透射光栅观察钠光谱（$\lambda=589\,\mathrm{nm}$），设透镜焦距 $f=0.50\,\mathrm{m}$（原课件此值缺漏，按教材通行取值补入）。问：（1）光线垂直入射时，最多能看到第几级光谱；（2）光线以入射角 $30^\circ$ 入射时，最多能看到第几级光谱；（3）若用白光垂直照射光栅，求第一级光谱的线宽度。
+
+\sol 光栅常量
+\[
+  d=\frac{1.0\times10^{-3}\,\mathrm{m}}{500}=2.0\times10^{-6}\,\mathrm{m}.
+\]
+（1）垂直入射 $d\sin\theta=k\lambda$，$|\sin\theta|\le1$：
+\[
+  k_{\max}\le\frac{d}{\lambda}
+  =\frac{2.0\times10^{-6}}{589\times10^{-9}}\approx3.40,
+\]
+故最多能看到第 3 级光谱。
+
+（2）以入射角 $i=30^\circ$ 斜入射，光栅方程 $d(\sin\theta\pm\sin i)=k\lambda$。取 $\sin\theta=1$ 的一侧：
+\[
+  k_{\max}\le\frac{d(1+\sin30^\circ)}{\lambda}
+  =3.40\times1.5\approx5.09,
+\]
+故最多能看到第 5 级光谱（另一侧 $\dfrac{d(1-\sin30^\circ)}{\lambda}\approx1.7$，最多 1 级）。
+
+（3）白光第一级光谱线宽度（紫光 $400\,\mathrm{nm}$ 到红光 $760\,\mathrm{nm}$）：
+\[
+  \sin\theta_{\mathrm v}=\frac{400\times10^{-9}}{2.0\times10^{-6}}=0.200,\quad
+  \theta_{\mathrm v}=11.54^\circ,\quad \tan\theta_{\mathrm v}=0.2041;
+\]
+\[
+  \sin\theta_{\mathrm r}=\frac{760\times10^{-9}}{2.0\times10^{-6}}=0.380,\quad
+  \theta_{\mathrm r}=22.33^\circ,\quad \tan\theta_{\mathrm r}=0.4108.
+\]
+\[
+  \Delta x=f(\tan\theta_{\mathrm r}-\tan\theta_{\mathrm v})
+  =0.50\times(0.4108-0.2041)\,\mathrm{m}
+  \approx0.103\,\mathrm{m}=10.3\,\mathrm{cm}.
+\]
+故第一级光谱的线宽度约为 $10.3\,\mathrm{cm}$。
+
+\xitic{课11-20}（补充习题第 20 题）波长为 $600\,\mathrm{nm}$ 的单色光垂直入射在一光栅上，第二级主极大出现在 $\sin\varphi=0.2$ 处，第四级缺级。试问：（1）光栅上相邻两缝的间距是多少？（2）光栅上狭缝的宽度有多大？（3）在 $-90^\circ<\varphi<90^\circ$ 范围内，实际呈现的全部级数。
+
+\sol （1）$d\sin\varphi=k\lambda$，$k=2$：
+\[
+  d=\frac{k\lambda}{\sin\varphi}
+  =\frac{2\times600\times10^{-9}}{0.2}\,\mathrm{m}
+  =6.0\times10^{-6}\,\mathrm{m}.
+\]
+（2）第四级缺级，$d/a=k/k'$ 取 $k=4$、$k'=1$（第二级已出现，且无更低级缺级）：
+\[
+  a=\frac{d}{4}=1.5\times10^{-6}\,\mathrm{m}.
+\]
+（3）$|\sin\varphi|<1$ 要求 $|k|<\dfrac{d}{\lambda}=\dfrac{6.0\times10^{-6}}{600\times10^{-9}}=10$，即 $k=0,\pm1,\cdots,\pm9$。因 $d/a=4$，$k=\pm4,\pm8$ 缺级，实际呈现
+\[
+  k=0,\ \pm1,\ \pm2,\ \pm3,\ \pm5,\ \pm6,\ \pm7,\ \pm9.
+\]
+
+\section{知识点 9：光的偏振性\quad 马吕斯定律}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 光的偏振现象证明光是横波；干涉和衍射不能区分横波与纵波。
+  \item 自然光：一般光源发出的光中，包含各个方向的光矢量，各方向振幅相等、振动相互独立且无固定相位关系。可用两个相互垂直、振幅相等、无固定相位差的分量表示，每个方向光强为总光强的一半：
+  \[
+    I_x=I_y=\frac{I_0}{2}.
+  \]
+  \item 线偏振光（平面偏振光）：光矢量只沿某一固定方向振动，其振动方向与传播方向构成的平面称为振动面。
+  \item 部分偏振光：某一方向光振动比另一方向强，但各方向振动间无固定相位关系；可用偏振度描述。
+  \item 偏振片与二向色性：某些材料只允许平行于某一特定方向的光振动通过，而吸收垂直方向振动，该方向称为偏振化方向。偏振片可用作起偏器，也可用作检偏器。
+  \item 马吕斯定律：强度为 $I_0$ 的线偏振光通过检偏器（偏振化方向与入射光振动方向夹角为 $\alpha$）后，透射光强为
+  \[
+    I=I_0\cos^2\alpha.
+  \]
+  $\alpha=0$ 或 $\pi$ 时 $I=I_0$（最大）；$\alpha=\pi/2$ 时 $I=0$（消光）。
+  \item 注意：自然光通过理想偏振片后光强减为 $I_0/2$，且出射为线偏振光；自然光通过检偏器旋转一周，光强不变；线偏振光通过检偏器旋转一周，出现两次最大、两次消光。
+  \item 计算多片偏振片组合：逐片应用马吕斯定律；第一片对自然光取 $I_1=I_0/2$，其后各片乘以 $\cos^2\alpha_i$（$\alpha_i$ 为与相邻前一片偏振化方向的夹角）。
+  \item 应用：立体电影眼镜（两个偏振化方向互相垂直的镜片）、偏光太阳镜等。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{11.10}（教材 \S11-9 例；课件 11-9 例，课件题面作 $0.715I_0$）两个偏振片 $\mathrm{P}_1$、$\mathrm{P}_2$ 叠在一起，一束强度为 $I_0$ 的光垂直入射到偏振片上。已知该入射光由强度相同的自然光和线偏振光混合而成，且入射光穿过第一个偏振片 $\mathrm{P}_1$ 后的光强为 $0.716I_0$；当将 $\mathrm{P}_1$ 抽出去后，入射光穿过 $\mathrm{P}_2$ 后的光强为 $0.375I_0$。求 $\mathrm{P}_1$、$\mathrm{P}_2$ 的偏振化方向之间的夹角。
+
+\sol 入射光中自然光和线偏振光的强度各为 $\dfrac{I_0}{2}$。设入射光中线偏振光的光矢量振动方向与 $\mathrm{P}_1$ 的偏振化方向之间的夹角为 $\theta_1$。
+
+自然光通过 $\mathrm{P}_1$ 后光强为 $\dfrac12\cdot\dfrac{I_0}{2}=\dfrac{I_0}{4}$；线偏振光通过 $\mathrm{P}_1$ 后由马吕斯定律为 $\dfrac{I_0}{2}\cos^2\theta_1$。故
+\[
+  0.716I_0=\frac{I_0}{4}+\frac{I_0}{2}\cos^2\theta_1.
+\]
+解得
+\[
+  \cos^2\theta_1=2\left(0.716-\frac14\right)
+  =2\times0.466=0.932,
+  \qquad
+  \cos\theta_1\approx0.9654,
+\]
+\[
+  \theta_1\approx15^{\circ}.
+\]
+设入射光中线偏振光的光矢量振动方向与 $\mathrm{P}_2$ 的偏振化方向之间的夹角为 $\theta_2$。同理
+\[
+  0.375I_0=\frac{I_0}{4}+\frac{I_0}{2}\cos^2\theta_2,
+\]
+解得
+\[
+  \cos^2\theta_2=2(0.375-0.25)=0.25,
+  \qquad
+  \cos\theta_2=0.5,
+\]
+\[
+  \theta_2=60^{\circ}.
+\]
+以 $\alpha$ 表示 $\mathrm{P}_1$、$\mathrm{P}_2$ 的偏振化方向间的夹角。线偏振光振动方向可在 $\mathrm{P}_1$ 的一侧或另一侧，故 $\alpha$ 有两个可能值：
+\[
+  \alpha=\theta_2+\theta_1\approx60^{\circ}+15^{\circ}=75^{\circ},
+\]
+或
+\[
+  \alpha=\theta_2-\theta_1\approx60^{\circ}-15^{\circ}=45^{\circ}.
+\]
+故两偏振片偏振化方向之间的夹角可能为 $45^{\circ}$ 或 $75^{\circ}$。
+
+\subsection*{课件例题}
+
+\exac{11.14}（补充例题 7）三个偏振片 $P_1$、$P_2$、$P_3$ 堆叠在一起，$P_1$ 与 $P_3$ 的偏振化方向相互垂直，$P_2$ 与 $P_1$ 的偏振化方向间的夹角为 $30^\circ$。强度为 $I_0$ 的自然光垂直入射到偏振片 $P_1$ 上，并依次透过 $P_1$、$P_2$、$P_3$，则通过三个偏振片后的光强为多少？
+
+\sol 自然光通过 $P_1$ 后光强减半且变为线偏振光：
+\[
+  I_1=\frac{I_0}{2}.
+\]
+由马吕斯定律，通过 $P_2$（与 $P_1$ 夹角 $30^\circ$）：
+\[
+  I_2=I_1\cos^230^\circ=\frac{I_0}{2}\times\frac34=\frac{3I_0}{8}.
+\]
+$P_2$ 与 $P_3$ 的夹角为 $90^\circ-30^\circ=60^\circ$，通过 $P_3$：
+\[
+  I_3=I_2\cos^260^\circ=\frac{3I_0}{8}\times\frac14=\frac{3I_0}{32}.
+\]
+故通过三个偏振片后的光强为 $\dfrac{3}{32}I_0$。
+
+\subsection*{课件习题}
+
+\xitic{课11-22}（补充习题第 22 题）使自然光通过两个偏振化方向相交 $60^\circ$ 的偏振片，透射光强为 $I_1$（原课件角度与光强符号为公式图，OCR 漏失，按通行题干补为 $60^\circ$、$I_1$）。今在这两个偏振片之间插入另一偏振片，它的方向与前两个偏振片均成 $30^\circ$ 角，则透射光强为多少？
+
+\sol 设自然光强度为 $I_0$。插入前两偏振片夹角 $60^\circ$：
+\[
+  I_1=\frac{I_0}{2}\cos^260^\circ=\frac{I_0}{2}\times\frac14=\frac{I_0}{8},
+  \quad\text{即 } I_0=8I_1.
+\]
+插入第三片后，光依次通过夹角为 $30^\circ$、$30^\circ$ 的三片：
+\[
+  I=\frac{I_0}{2}\cos^230^\circ\cos^230^\circ
+  =\frac{I_0}{2}\times\frac34\times\frac34
+  =\frac{9I_0}{32}
+  =\frac{9}{4}I_1.
+\]
+故透射光强变为 $\dfrac94I_1$（为原来的 2.25 倍）。
+
+\xitic{课11-S15}（课件 11-9 讨论题）在两块正交偏振片 $P_1$、$P_3$ 之间插入另一块偏振片 $P_2$，光强为 $I_0$ 的自然光垂直入射于偏振片 $P_1$，讨论转动 $P_2$ 时透过 $P_3$ 的光强 $I$ 与转角的关系。
+
+\sol 自然光通过 $P_1$ 后
+\[
+  I_1=\frac{I_0}{2}.
+\]
+设 $P_2$ 的偏振化方向与 $P_1$ 的偏振化方向夹角为 $\alpha$，则 $P_2$ 与 $P_3$ 的夹角为 $\dfrac{\pi}{2}-\alpha$。逐片应用马吕斯定律：
+\[
+  I_2=I_1\cos^2\alpha=\frac{I_0}{2}\cos^2\alpha,
+\]
+\[
+  I_3=I_2\cos^2\!\left(\frac{\pi}{2}-\alpha\right)
+  =\frac{I_0}{2}\cos^2\alpha\sin^2\alpha
+  =\frac{I_0}{8}\sin^22\alpha.
+\]
+当 $\alpha=0,\dfrac{\pi}{2},\pi,\dfrac{3\pi}{2}$ 时 $I_3=0$（消光）；当 $\alpha=\dfrac{\pi}{4},\dfrac{3\pi}{4},\dfrac{5\pi}{4},\dfrac{7\pi}{4}$ 时 $I_3=I_0/8$ 取最大值。$P_2$ 转过 $\pi/2$ 光强变化一个周期，转过一周出现 4 次消光、4 次最强。
+
+\xitic{课11-S16}（课件 11-9 课堂单选题）三个偏振片 $P_1$、$P_2$ 与 $P_3$ 堆叠在一起，$P_1$ 与 $P_3$ 的偏振化方向相互垂直，$P_2$ 与 $P_1$ 的偏振化方向间的夹角为 $45^\circ$。强度为 $I_0$ 的自然光入射于偏振片 $P_1$，并依次透过偏振片 $P_2$ 与 $P_3$，则通过三个偏振片后的光强为（\qquad）\\
+（A）$\dfrac{I_0}{8}$；\quad（B）$\dfrac{I_0}{4}$；\quad（C）$\dfrac{3I_0}{8}$；\quad（D）$\dfrac{I_0}{16}$。
+
+\sol 选（A）。$I_1=\dfrac{I_0}{2}$，$I_2=I_1\cos^245^\circ=\dfrac{I_0}{4}$，$P_2$ 与 $P_3$ 夹角 $45^\circ$，$I_3=I_2\cos^245^\circ=\dfrac{I_0}{8}$。
+
+\subsection*{作业题}
+
+\xiti{11-39}\hwtag 一束光是自然光和平面线偏振光的混合，当它通过一个偏振片时，发现透射光的强度取决于偏振片的取向，其强度可以变化 5 倍。问入射光中两种光的强度各占总入射光强度的几分之几？
+
+\analysis 自然光通过偏振片后光强恒为自然光总强度的一半，与偏振片取向无关；线偏振光通过偏振片后按马吕斯定律 $I_p\cos^2\theta$ 变化。故总透射光强 $I(\theta)=\dfrac{I_n}{2}+I_p\cos^2\theta$，最大值为 $\dfrac{I_n}{2}+I_p$，最小值为 $\dfrac{I_n}{2}$（当线偏振光方向与偏振片垂直时）。由最大值与最小值之比为 5 求 $I_n,I_p$ 占总强度比例。
+
+\sol 设入射混合光中自然光强度为 $I_n$，线偏振光强度为 $I_p$，总强度
+\[
+  I_0=I_n+I_p.
+\]
+偏振片透射光强为
+\[
+  I(\theta)=\frac{I_n}{2}+I_p\cos^2\theta.
+\]
+当偏振片偏振化方向与线偏振光振动方向平行（$\theta=0$）时，透射光强最大：
+\[
+  I_{\max}=\frac{I_n}{2}+I_p.
+\]
+当两者垂直（$\theta=90^{\circ}$）时，透射光强最小：
+\[
+  I_{\min}=\frac{I_n}{2}.
+\]
+由题意透射光强可变化 5 倍：
+\[
+  \frac{I_{\max}}{I_{\min}}
+  =\frac{\frac{I_n}{2}+I_p}{\frac{I_n}{2}}
+  =1+\frac{2I_p}{I_n}=5.
+\]
+故
+\[
+  \frac{2I_p}{I_n}=4
+  \;\Longrightarrow\;
+  I_p=2I_n.
+\]
+总强度
+\[
+  I_0=I_n+I_p=I_n+2I_n=3I_n.
+\]
+所以
+\[
+  \frac{I_n}{I_0}=\frac13,\qquad
+  \frac{I_p}{I_0}=\frac23.
+\]
+即入射光中自然光占 $\dfrac13$，平面线偏振光占 $\dfrac23$。
+
+\textbf{关键结论与易错点}\quad 关键结论：自然光占 $1/3$，线偏振光占 $2/3$。易错点：（1）自然光通过偏振片后强度恒为自身强度的一半，不是全部透过；（2）线偏振光通过偏振片才遵循 $\cos^2\theta$，且最大/最小分别对应 $\theta=0,\pi/2$；（3）“变化 5 倍”比值为 $I_{\max}/I_{\min}=5$，勿把两种成分比例颠倒（自然光反而占小部分）；（4）若透射光强不随取向变化（变化倍数为 1），则为纯自然光；若最小为零，则为纯线偏振光。
+
+\section{知识点 10：反射光和折射光的偏振}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 自然光在两种介质分界面上反射和折射时，反射光和折射光一般都是部分偏振光。在入射面内：反射光中垂直于入射面的光振动较强；折射光中平行于入射面的光振动较强。
+  \item 布儒斯特定律：当入射角 $i_B$ 满足
+  \[
+    \tan i_B=\frac{n_2}{n_1}
+  \]
+  时，反射光中只有垂直于入射面的光振动，没有平行于入射面的光振动；反射光为线偏振光，而折射光仍为部分偏振光（平行入射面分量较强）。$i_B$ 称为布儒斯特角（起偏角）。
+  \item 几何关系：当入射角为布儒斯特角时，由折射定律 $n_1\sin i_B=n_2\sin r_B$ 及 $\tan i_B=\sin i_B/\cos i_B=n_2/n_1$，得 $\sin r_B=\cos i_B$，即
+  \[
+    i_B+r_B=\frac{\pi}{2}.
+  \]
+  即布儒斯特角入射时，反射光线与折射光线互相垂直。
+  \item 自然光从空气射向折射率 $n$ 的介质，起偏角 $i_B=\arctan n$；如玻璃 $n=1.50$ 时 $i_B\approx56.3^{\circ}$。
+  \item 光从光密介质射向光疏介质时，起偏角由 $\tan i_B=n_1/n_2$ 确定；满足 $i_B+r_B=90^{\circ}$ 的关系仍成立。
+  \item 玻璃片堆：自然光以起偏角入射到多层平行玻璃片上，各次反射光均为垂直入射面的线偏振光；经多次反射后透射光中垂直分量几乎被全部反射掉，透射光近似为平行入射面的线偏振光。
+  \item 应用：偏光太阳镜片（偏振化方向阻挡水平反射光）可消除水面、路面、车窗玻璃反射引起的眩光；立体电影等。
+  \item 注意：布儒斯特角只保证反射光为完全线偏振光，折射光（透射光）仍为部分偏振光；要获得透射偏振光需用玻璃片堆或偏振片。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{11.11}（教材 \S11-10 例）一平面玻璃板放在水中，板面与水面夹角为 $\theta$（见图 11-59）。设水和玻璃的折射率分别为 $1.333$ 和 $1.517$。已知图中水面的反射光是线偏振光，欲使玻璃板面的反射光也是完全偏振光，$\theta$ 角应是多大？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-2.2,0)--(2.2,0);
+  \draw[thick] (-2.2,-0.05)--(2.2,-0.05);
+  \draw[thick] (2.0,-1.0) rectangle (1.85,-1.05);
+  \draw[thick] (-1.9,-1.55)--(1.9,-0.75);
+  \draw[dashed] (0,-2.0)--(0,1.55);
+  \draw[-{Stealth},blue!60!black] (-1.5,1.45)--(0,0);
+  \draw[-{Stealth},blue!60!black] (0,0)--(1.25,1.35);
+  \draw[-{Stealth},blue!60!black] (0,0)--(0.75,-0.6);
+  \draw[-{Stealth},blue!60!black] (0.75,-0.6)--(1.25,-0.3);
+  \draw (0,0.45) arc (90:117:0.45);
+  \node at (-0.18,0.62) {$i_1$};
+  \node at (0.35,-0.28) {$r$};
+  \draw (0.4,-0.75) arc (-90:-120:0.4);
+  \node at (0.42,-0.55) {$i_2$};
+  \node[left] at (2.25,1.1) {空气};
+  \node[left] at (2.25,-0.3) {水 $n_1$};
+  \draw[dashed] (-2.0,-1.5)--(1.9,-0.7);
+  \node at (-1.75,-1.15) {玻璃 $n_2$};
+  \node at (0.45,0.05) {$\theta$};
+  \draw[-{Stealth}] (-1.45,-1.15)--(-2.0,-1.5);
+\end{tikzpicture}
+\figcaption{图 11-59\quad 水中斜放玻璃板的布儒斯特角}
+\end{center}
+
+\sol 水面反射光为线偏振光，故光在水面的入射角 $i_1$ 为布儒斯特角：
+\[
+  \tan i_1=n_1=\frac{1.333}{1.000}=1.333
+  \;\Longrightarrow\;
+  i_1=53.12^{\circ}.
+\]
+同理，玻璃板面反射光也为完全偏振光，在水中的入射角 $i_2$ 满足
+\[
+  \tan i_2=\frac{n_2}{n_1}
+  =\frac{1.517}{1.333}\approx1.138,
+  \;\Longrightarrow\;
+  i_2=48.69^{\circ}.
+\]
+由水面折射定律和布儒斯特条件，水面折射线与水面法线的夹角（折射角 $r$）满足
+\[
+  r=\frac{\pi}{2}-i_1.
+\]
+由图中三角形几何关系
+\[
+  \theta+\left(\frac{\pi}{2}+r\right)+\left(\frac{\pi}{2}-i_2\right)=\pi,
+\]
+整理得
+\[
+  \theta=i_2-r.
+\]
+代入 $r=\dfrac{\pi}{2}-i_1$：
+\[
+  \theta=i_2-\left(\frac{\pi}{2}-i_1\right)
+  =i_1+i_2-\frac{\pi}{2}.
+\]
+数值上
+\[
+  \theta=53.12^{\circ}+48.69^{\circ}-90^{\circ}
+  =11.81^{\circ}.
+\]
+故板面与水面夹角应为 $\theta\approx11.81^{\circ}$。
+
+\subsection*{课件例题}
+
+\exac{11.15}（补充例题 3）如图安排的透光介质 $n_1$、$n_2$，两个交界面相互平行，一束自然光由 $n_1$ 中射入，试证明：若 $i$ 为起偏角，则 $n_2$、$n_1$ 交界面上的反射光为完全偏振光。
+
+\begin{center}
+\includegraphics[width=0.46\linewidth]{figures/ch11/ch11-bonus-brewster.jpg}
+\figcaption{图 11-10-3\quad 两平行界面间的折射与反射}
+\end{center}
+
+\sol 光由 $n_1$ 射向 $n_2$，入射角 $i$ 为起偏角（布儒斯特角），故
+\[
+  \tan i=\frac{n_2}{n_1}.
+\]
+由布儒斯特定律的推论，反射光与折射光互相垂直，即折射角
+\[
+  r=\frac{\pi}{2}-i.
+\]
+于是
+\[
+  \tan r=\tan\!\left(\frac{\pi}{2}-i\right)=\cot i=\frac{n_1}{n_2}.
+\]
+折射光沿 $n_2$ 层传播到 $n_2$、$n_1$ 的下交界面。因两交界面相互平行，下界面的入射角等于上界面的折射角 $r$。上式恰为光由 $n_2$ 射向 $n_1$ 时的布儒斯特角条件 $\tan i_B=n_1/n_2$，故下界面的入射角 $r$ 就是 $n_2\to n_1$ 的起偏角。因此，在下界面（$n_2$、$n_1$）上的反射光为完全偏振光，其振动方向垂直于入射面。（入射的自然光经上界面折射后虽为部分偏振光，但仍含有垂直于入射面的振动分量，故下界面仍有反射光且该反射光为完全偏振光。）
+
+\exac{11.16}（课件 11-10 例；同 11-10 课堂单选题）一束自然光自空气射向一块平板玻璃，入射角为布儒斯特角 $i_0$，问在界面 2 的反射光是什么光？
+
+\sol 光在界面 1（空气→玻璃）以布儒斯特角 $i_0$ 入射，反射光为线偏振光（振动垂直于入射面），折射光为部分偏振光，且反射线与折射线互相垂直，折射角 $r=\dfrac{\pi}{2}-i_0$。由 $\tan i_0=n_2/n_1=n_{\text{玻}}$ 得
+\[
+  \tan r=\cot i_0=\frac{n_1}{n_2}=\frac{n_{\text{空}}}{n_{\text{玻}}},
+\]
+这正是光由玻璃射向空气时的布儒斯特角条件。光在玻璃内传播到界面 2（玻璃→空气）时，入射角等于 $r$，即恰好以布儒斯特角入射。因此界面 2 的反射光也是完全线偏振光，振动方向垂直于入射面，即（B）是线偏振光且光矢量的振动方向垂直于入射面。但一次反射只反射很小一部分垂直分量（约 7.5%），故该反射偏振光很弱；实际常用玻璃片堆多次反射获得较强偏振光，或利用透射光（近似平行入射面的线偏振光）。
+
+\subsection*{课件习题}
+
+\xitic{课11-21}（补充习题第 21 题）测得从一池静水的表面反射出来的太阳光是线偏振光，求此时太阳处在地平线的多大仰角处（水的折射率为 1.33）。
+
+\sol 水面反射光是线偏振光时，太阳光在水面的入射角为布儒斯特角 $i_B$：
+\[
+  \tan i_B=\frac{n_{\text{水}}}{n_{\text{空气}}}=1.33
+  \;\Longrightarrow\;
+  i_B=\arctan1.33\approx53.1^\circ.
+\]
+太阳光入射角 $i_B$ 是太阳光线与水面法线的夹角；太阳处在地平线以上的仰角 $\gamma$ 是太阳光线与水平面的夹角，故
+\[
+  \gamma=90^\circ-i_B=90^\circ-53.1^\circ=36.9^\circ.
+\]
+故此时太阳约处在地平线以上 $36.9^\circ$（约 $37^\circ$）。
+
+\xitic{课11-S17}（课件 11-10 讨论题）如图所示装置中 $P_1$、$P_2$、$P$、$P'$ 均为偏振片，问下列四种情况下屏上有无干涉条纹：（1）去掉 $P_1$、$P_2$，保留 $P$、$P'$；（2）去掉 $P'$，保留 $P$、$P_1$、$P_2$；（3）去掉 $P$，保留 $P'$、$P_1$、$P_2$；（4）$P_1$、$P_2$、$P$、$P'$ 都保留。
+
+\sol 两束光干涉须满足振动方向相同、频率相同且相位差恒定：（1）无干涉条纹（$P$ 与 $P'$ 偏振化方向互相垂直，两束光振动方向互相垂直）；（2）无干涉条纹（两振动互相垂直）；（3）无干涉条纹（两束光无恒定相位差）；（4）有干涉条纹（两束光振动方向相同且相位差恒定）。
+
+\section{知识点 11：双折射}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 双折射现象：一束光射入某些各向异性晶体（如方解石）后，分成两束折射光，且都是线偏振光，这种现象称为双折射。能产生双折射的晶体称为双折射晶体。
+  \item 寻常光（o 光）与非常光（e 光）：
+  （1）o 光遵从折射定律 $\sin i/\sin r=n$（常数），在晶体内各方向传播速度相同；
+  （2）e 光一般不遵从折射定律，其传播速度随方向而变，且通常不在入射面内。
+  两束光只在双折射晶体内部区分，射出晶体后都是普通线偏振光。
+  \item 光轴：双折射晶体中光沿此方向传播时，不发生双折射现象；光轴是一特定方向而不是某一条直线（与透镜等的光学主轴不同）。
+  \item 主截面：晶体表面的法线与光轴所构成的平面。主平面：晶体中某条光线与光轴所构成的平面。
+  \item o 光与 e 光的振动方向：o 光的光振动垂直于其主平面；e 光的光振动平行于其主平面。当入射光在主截面内时，o 光振动垂直于主截面，e 光振动在主截面内，两者振动方向互相垂直。
+  \item 折射率：o 光折射率 $n_{\mathrm o}=c/v_{\mathrm o}$ 是常数（与方向无关）；e 光的主折射率 $n_{\mathrm e}=c/v_{\mathrm e}$，其中 $v_{\mathrm e}$ 为 e 光垂直于光轴方向的速度。e 光在其他方向上的折射率介于 $n_{\mathrm o}$ 与 $n_{\mathrm e}$ 之间。
+  \item 正晶体与负晶体：
+  \[
+    \text{正晶体：}n_{\mathrm e}>n_{\mathrm o}\ (v_{\mathrm e}<v_{\mathrm o}),\qquad
+    \text{负晶体：}n_{\mathrm e}<n_{\mathrm o}\ (v_{\mathrm e}>v_{\mathrm o}).
+  \]
+  例如石英为正晶体，方解石为负晶体。正晶体 e 光波阵面椭球长轴平行光轴；负晶体 e 光波阵面椭球短轴平行光轴。
+  \item 惠更斯原理解释：o 光波面为球面；e 光波面为旋转椭球面，二者在光轴方向相切（沿光轴两光速度相等，不分开）。光垂直晶体表面入射且光轴垂直表面时，两波面重合，无双折射；光轴与表面成角时，两波面不重合且波线分开，产生双折射；光轴平行表面时，两波面分离但波线方向相同（两光有相位差但未分开）。
+  \item 说明：教材中标 * 的“三、1/4 波片和半波片”“四、人为双折射现象”（克尔效应、泡克耳斯效应、光弹效应）、“*11-12 偏振光的干涉”“*11-13 液晶”“*11-14 几何光学”均为选学内容，本资料不收录。
+\end{itemize}
+\end{keypoints}

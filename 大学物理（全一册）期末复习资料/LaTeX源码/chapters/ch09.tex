@@ -1,0 +1,1593 @@
+% 第 9 章 振动
+\chapter{振动}
+
+% ======================== 知识点 1 ========================
+\section{知识点 1：简谐振动}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 弹簧振子：轻弹簧（弹性系数 $k$）与质量为 $m$ 的质点组成，在光滑水平面上振动。平衡位置 $O$ 处合外力为零；位移 $x$ 从平衡位置量起。
+  \item 弹性力（恢复力）服从胡克定律：$F=-kx$，方向始终指向平衡位置。
+  \item 动力学方程：$a=\dfrac{F}{m}=-\dfrac{k}{m}x$；令 $\omega^2=\dfrac{k}{m}$（式 9-2），得
+  \[
+  a=-\omega^2x\qquad(\text{式 }9-3),\qquad \frac{\mathrm{d}^2x}{\mathrm{d}t^2}=-\omega^2x\qquad(\text{式 }9-4).
+  \]
+  加速度与位移大小成正比、方向相反，这是简谐振动的动力学特征。
+  \item 运动方程：$x=A\cos(\omega t+\varphi)$（式 9-5）；速度 $v=-\omega A\sin(\omega t+\varphi)$（式 9-6）；加速度 $a=-\omega^2A\cos(\omega t+\varphi)=-\omega^2x$（式 9-7）。
+  \item 简谐振动判据：受线性恢复力 $F=-kx$（或准弹性力）；或运动学上 $x(t)$ 为单一余弦（正弦）函数，满足 $\dfrac{\mathrm{d}^2x}{\mathrm{d}t^2}=-\omega^2x$。
+  \item $x$-$t$、$v$-$t$、$a$-$t$ 图线具有相同周期；$v$ 比位移超前 $\dfrac{\pi}{2}$，$a$ 与位移反相，$a$ 比 $v$ 超前 $\dfrac{\pi}{2}$。
+  \item $\omega=\sqrt{k/m}$ 由系统本身的性质（$k$、$m$）决定；$A$、$\varphi$ 由初始条件决定。
+  \item 易错点：位移须从平衡位置量起；$F=-kx$ 中 $x$ 是相对平衡位置的位移；匀速圆周运动的投影可描述简谐振动，但简谐振动本身不是圆周运动。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件习题}
+
+\xitic{课9-5}（补充习题第 5 题）设地球是一个半径为 $R$ 的均匀球体，密度 $\rho=5.5\times10^{3}\,\mathrm{kg\cdot m^{-3}}$。现假定沿直径凿通一条隧道，若有一质量为 $m$ 的质点在此隧道内作无摩擦运动。（1）证明此质点的运动是简谐运动；（2）计算其周期。
+
+\sol （1）取地心 $O$ 为原点，沿隧道取 $x$ 轴，质点相对地心的位置为 $x$。由均匀球壳对内部质点引力为零可知，距地心 $r=|x|$ 处的质点只受半径 $r$ 以内球体质量的引力，该部分质量为
+\[
+M(r)=\frac43\pi r^{3}\rho .
+\]
+引力方向指向地心，故质点在 $x$ 方向所受合力
+\[
+F_x=-G\frac{mM(r)}{r^{2}}\cdot\frac{x}{r}
+=-G\frac{m}{r^{2}}\cdot\frac43\pi r^{3}\rho\cdot\frac{x}{r}
+=-\frac43\pi G\rho m\,x .
+\]
+令 $k=\dfrac43\pi G\rho m$，则 $F_x=-kx$，是线性恢复力，且与位移 $x$ 成正比、方向指向平衡位置 $x=0$（地心）。由牛顿第二定律
+\begin{equation*}
+m\frac{\mathrm{d}^{2}x}{\mathrm{d}t^{2}}=-\frac43\pi G\rho m\,x
+\quad\Longrightarrow\quad
+\frac{\mathrm{d}^{2}x}{\mathrm{d}t^{2}}
+=-\frac{4\pi G\rho}{3}x=-\omega^{2}x ,
+\tag{1}
+\end{equation*}
+其中 $\omega^{2}=\dfrac{4\pi G\rho}{3}$。此式与简谐运动微分方程 $\dfrac{\mathrm{d}^{2}x}{\mathrm{d}t^{2}}=-\omega^{2}x$ 形式相同，故质点在隧道内作简谐运动，平衡位置在地心。
+
+（2）周期
+\begin{equation*}
+T=\frac{2\pi}{\omega}
+=2\pi\sqrt{\frac{3}{4\pi G\rho}}
+=\sqrt{\frac{3\pi}{G\rho}} .
+\tag{2}
+\end{equation*}
+代入 $G=6.67\times10^{-11}\,\mathrm{N\cdot m^{2}\cdot kg^{-2}}$，$\rho=5.5\times10^{3}\,\mathrm{kg\cdot m^{-3}}$：
+\[
+G\rho=6.67\times10^{-11}\times5.5\times10^{3}
+\approx3.67\times10^{-7}\,\mathrm{s^{-2}},
+\]
+\[
+T=\sqrt{\frac{3\pi}{3.67\times10^{-7}}}
+\approx5.07\times10^{3}\,\mathrm{s}
+\approx84.5\,\mathrm{min}\approx1.41\,\mathrm{h}.
+\]
+周期只由地球密度决定，与地球半径 $R$ 及质点质量 $m$ 无关。
+
+\xitic{课9-11}（补充习题第 11 题）如图所示，一劲度系数为 $k$ 的轻弹簧，其下挂有一质量为 $m_1$ 的空盘。现有一质量为 $m_2$ 的物体从盘上方高为 $h$ 处自由落到盘中，并和盘粘在一起振动。问：（1）此时的振动周期与空盘作振动的周期有何不同？（2）此时的振幅为多大？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-1.0,3.4) -- (1.0,3.4);
+  \draw[thick] (0,3.4) -- (0,3.1);
+  \draw[thick,blue!70!black,decorate,decoration={zigzag,segment length=5pt,amplitude=2.5pt}] (0,3.1) -- (0,1.85);
+  \node[right] at (0.12,2.5) {$k$};
+  \draw[thick] (0,1.85) -- (0,1.55);
+  \draw[thick] (-0.65,1.55) -- (0.65,1.55);
+  \draw[thick] (-0.55,1.55) -- (0,1.15) -- (0.55,1.55);
+  \node at (0,1.33) {$m_1$};
+  \draw[thick,fill=gray!25] (-0.18,0.85) rectangle (0.18,1.10);
+  \node at (0,0.975) {$m_2$};
+  \draw[dashed] (0.18,1.55) -- (0.85,1.55);
+  \draw[dashed] (0.18,0.85) -- (0.85,0.85);
+  \draw[<->] (0.62,1.55) -- (0.62,0.85);
+  \node[right] at (0.62,1.2) {$h$};
+\end{tikzpicture}
+\figcaption{补充习题第 11 题图}
+\end{center}
+
+\sol （1）空盘单独振动时，系统质量为 $m_1$，弹簧劲度系数为 $k$，周期
+\[
+T_0=2\pi\sqrt{\frac{m_1}{k}} .
+\]
+物体落到盘中并粘在一起后，系统质量变为 $m_1+m_2$，弹簧劲度系数仍为 $k$，周期
+\[
+T=2\pi\sqrt{\frac{m_1+m_2}{k}} .
+\]
+因 $m_1+m_2>m_1$，故 $T>T_0$，即周期变长，且
+\[
+\frac{T}{T_0}=\sqrt{\frac{m_1+m_2}{m_1}} .
+\]
+
+（2）取竖直向下为正方向。物体 $m_2$ 自由下落高度 $h$，与盘碰撞前速度
+\[
+v=\sqrt{2gh}.
+\]
+碰撞时间极短，碰撞过程中弹簧弹力与重力为有限值，可忽略其冲量，由动量守恒（完全非弹性碰撞）
+\[
+m_2v=(m_1+m_2)V
+\quad\Longrightarrow\quad
+V=\frac{m_2\sqrt{2gh}}{m_1+m_2},
+\]
+方向向下。
+
+碰撞发生在空盘的平衡位置。粘在一起后，新平衡位置比原平衡位置下移
+\[
+\Delta l=\frac{m_2g}{k}.
+\]
+以新平衡位置为原点，碰撞刚结束时盘的位置在原平衡位置，即在新平衡位置上方 $\Delta l$ 处，故初始位移 $x_0=-\dfrac{m_2g}{k}$，初始速度 $v_0=V$（向下）。系统角频率
+\[
+\omega=\sqrt{\frac{k}{m_1+m_2}} .
+\]
+由振幅公式
+\[
+A=\sqrt{x_0^{2}+\frac{v_0^{2}}{\omega^{2}}}
+=\sqrt{\left(\frac{m_2g}{k}\right)^{2}
++\frac{m_2^{2}\cdot2gh}{m_1+m_2}\cdot\frac{m_1+m_2}{k}},
+\]
+得
+\[
+A=\sqrt{\left(\frac{m_2g}{k}\right)^{2}+\frac{2m_2^{2}gh}{k(m_1+m_2)}}
+=\frac{m_2g}{k}\sqrt{1+\frac{2kh}{(m_1+m_2)g}} .
+\]
+其中 $\dfrac{m_2g}{k}$ 是粘上物体后新平衡位置相对原平衡位置的下移量。若用能量法，碰撞后相对新平衡位置的总机械能为 $\dfrac12(m_1+m_2)V^{2}+\dfrac12k(\Delta l)^{2}=\dfrac12kA^{2}$，结果相同。
+
+\subsection*{作业题}
+
+\xiti{9-11}\hwtag 如图所示，两个轻弹簧的弹性系数分别为 $k_1$ 和 $k_2$，物体在光滑斜面上振动。（1）证明其运动仍是简谐振动；（2）求系统的振动频率。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) -- (6.0,3.0) -- (6.0,0) -- cycle;
+  \fill[gray!20] (0,0) -- (6.0,0) -- (6.0,3.0) -- cycle;
+  \draw[thick] (6.0,0) -- (6.0,3.0);
+  \draw (0.9,0) arc[start angle=0,end angle=26.6,radius=0.9];
+  \node at (1.25,0.25) {$\theta$};
+  \draw[thick,fill=gray!45,rotate around={26.6:(1.1,0.55)}] (0.95,0.4) rectangle (1.6,0.95);
+  \draw[thick,blue!70!black,decorate,decoration={zigzag,segment length=4pt,amplitude=2.5pt}] (1.45,0.83) -- (2.65,1.43);
+  \node[above] at (2.05,1.35) {$k_2$};
+  \draw[thick,blue!70!black] (2.65,1.43) -- (3.1,1.65);
+  \draw[thick,blue!70!black,decorate,decoration={zigzag,segment length=4pt,amplitude=2.5pt}] (3.1,1.65) -- (4.3,2.25);
+  \node[above] at (3.7,2.17) {$k_1$};
+  \draw[thick,blue!70!black] (4.3,2.25) -- (5.3,2.75);
+  \fill[gray!35,rotate around={26.6:(5.55,2.82)}] (5.45,2.55) rectangle (5.65,3.3);
+\end{tikzpicture}
+\figcaption{习题 9-11 图}
+\end{center}
+
+\analysis 这是串联弹簧与斜面结合的系统。关键有两点：一是串联弹簧的等效弹性系数满足 $\dfrac{1}{k_{\mathrm{eq}}}=\dfrac{1}{k_1}+\dfrac{1}{k_2}$；二是恒定的重力沿斜面分量 $mg\sin\theta$ 只改变平衡位置，不改变简谐振动的角频率。取相对平衡位置的位移为坐标，即可把重力项消去。
+
+\sol （1）设两弹簧为轻弹簧、斜面光滑。当物体相对平衡位置沿斜面移动位移 $x$ 时，两弹簧串联，所受拉力相同，设其分别伸长 $\Delta l_1$、$\Delta l_2$。由胡克定律
+\[
+F_1=k_1\Delta l_1,\qquad F_2=k_2\Delta l_2,
+\]
+且 $F_1=F_2=F_{\mathrm{s}}$。两弹簧总伸长量
+\[
+\Delta l=\Delta l_1+\Delta l_2
+=F_{\mathrm{s}}\left(\frac{1}{k_1}+\frac{1}{k_2}\right)
+=\frac{F_{\mathrm{s}}}{k_{\mathrm{eq}}},
+\]
+故串联等效弹性系数
+\[
+k_{\mathrm{eq}}=\frac{k_1k_2}{k_1+k_2}.
+\]
+在平衡位置，弹簧总拉力等于重力沿斜面向下的分量 $mg\sin\theta$。当物体从平衡位置沿斜面向下位移 $x$ 时，弹簧总伸长量增加 $x$，弹簧对物体的拉力增加 $k_{\mathrm{eq}}x$，方向沿斜面向上；重力分量不变。以沿斜面向下为正方向，物体所受合力
+\[
+F=mg\sin\theta-\left[mg\sin\theta+k_{\mathrm{eq}}x\right]=-k_{\mathrm{eq}}x.
+\]
+合力与位移成正比、方向相反，由牛顿第二定律
+\[
+m\frac{\mathrm{d}^2x}{\mathrm{d}t^2}=-k_{\mathrm{eq}}x
+\quad\Longrightarrow\quad
+\frac{\mathrm{d}^2x}{\mathrm{d}t^2}=-\frac{k_1k_2}{(k_1+k_2)m}x=-\omega^2x,
+\]
+故物体的运动是简谐振动，角频率
+\[
+\omega=\sqrt{\frac{k_{\mathrm{eq}}}{m}}
+=\sqrt{\frac{k_1k_2}{(k_1+k_2)m}}.
+\]
+
+（2）系统振动频率
+\[
+\nu=\frac{\omega}{2\pi}
+=\frac{1}{2\pi}\sqrt{\frac{k_1k_2}{(k_1+k_2)m}}.
+\]
+
+关键结论与易错点：结论 $\nu=\dfrac{1}{2\pi}\sqrt{\dfrac{k_1k_2}{(k_1+k_2)m}}$。易错点：（1）串联弹簧是“劲度变小”（等效 $k$ 小于任一分劲度），不能把 $k_1+k_2$ 当作等效劲度（那是并联的情形）；（2）斜面倾角 $\theta$ 不出现在频率中，重力分量只改变平衡位置，不改变回复力系数；（3）弹簧自身质量不计，否则需考虑弹簧等效质量。
+
+\section{知识点 2：振幅\quad 周期和频率}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 振幅 $A$：振动物体离开平衡位置最大位移的绝对值；位移范围为 $-A\le x\le A$。
+  \item 周期 $T$：物体作一次完全振动所经历的时间，单位 s；频率 $\nu$：单位时间内完全振动次数，单位 Hz。
+  \item $\nu=\dfrac1T=\dfrac{\omega}{2\pi}$（式 9-10），$\omega=2\pi\nu$（式 9-11）；$\omega$ 称角频率（圆频率），单位 $\mathrm{rad\cdot s^{-1}}$。
+  \item 由 $x(t)=x(t+T)$ 得 $\omega T=2\pi$，$T=\dfrac{2\pi}{\omega}$（式 9-8）。
+  \item 弹簧振子：
+  \[
+  T=2\pi\sqrt{\frac{m}{k}}\quad(\text{式 }9-9),\qquad
+  \nu=\frac{1}{2\pi}\sqrt{\frac{k}{m}}\quad(\text{式 }9-12).
+  \]
+  固有周期、固有频率只由系统本身的 $m$、$k$ 决定，与振幅和初始条件无关（等时性）。
+  \item 易错点：$\omega$、$\nu$、$T$ 三者的换算关系；$T$ 与 $A$ 无关；不同系统 $\omega$ 表达式不同（弹簧振子 $\sqrt{k/m}$，单摆 $\sqrt{g/l}$ 等）。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件习题}
+
+\xitic{课9-3}（补充习题第 3 题）有一弹簧振子，振幅 $A=2.0\times10^{-2}\,\mathrm{m}$，周期 $T=1.0\,\mathrm{s}$，初相 $\varphi=3\pi/4$。试写出它的运动方程，并作出 $x$-$t$ 图、$v$-$t$ 图和 $a$-$t$ 图。
+
+\sol 角频率
+\[
+\omega=\frac{2\pi}{T}=\frac{2\pi}{1.0}=2\pi\,\mathrm{rad\cdot s^{-1}}.
+\]
+运动方程
+\[
+x=A\cos(\omega t+\varphi)
+=2.0\times10^{-2}\cos\left(2\pi t+\frac{3\pi}{4}\right)\quad(\mathrm{m}).
+\]
+速度与加速度分别为
+\[
+v=\frac{\mathrm{d}x}{\mathrm{d}t}
+=-A\omega\sin(\omega t+\varphi)
+=-4.0\pi\times10^{-2}\sin\left(2\pi t+\frac{3\pi}{4}\right)\quad(\mathrm{m\cdot s^{-1}}),
+\]
+\[
+a=\frac{\mathrm{d}^{2}x}{\mathrm{d}t^{2}}
+=-A\omega^{2}\cos(\omega t+\varphi)
+=-8.0\pi^{2}\times10^{-2}\cos\left(2\pi t+\frac{3\pi}{4}\right)\quad(\mathrm{m\cdot s^{-2}}).
+\]
+最大值：$v_{\max}=A\omega=4.0\pi\times10^{-2}\,\mathrm{m\cdot s^{-1}}\approx0.126\,\mathrm{m\cdot s^{-1}}$，$a_{\max}=A\omega^{2}=8.0\pi^{2}\times10^{-2}\,\mathrm{m\cdot s^{-2}}\approx0.790\,\mathrm{m\cdot s^{-2}}$。$t=0$ 时 $x_0=-1.41\times10^{-2}\,\mathrm{m}$，$v_0=-8.89\times10^{-2}\,\mathrm{m\cdot s^{-1}}$，$a_0=+0.558\,\mathrm{m\cdot s^{-2}}$。
+
+下面的图给出三个归一化的曲线：$x/(2.0\times10^{-2}\,\mathrm{m})$、$v/(4.0\pi\times10^{-2}\,\mathrm{m\cdot s^{-1}})$、$a/(8.0\pi^{2}\times10^{-2}\,\mathrm{m\cdot s^{-2}})$ 对 $t$ 的图线，时间范围取 $0\le t\le1.0\,\mathrm{s}$（一个周期）。三条曲线形状相同但相位依次超前 $\pi/2$：$x$ 在 $t=1/8\,\mathrm{s}$ 达负向最大，$t=5/8\,\mathrm{s}$ 达正向最大；$v$ 比 $x$ 超前 $\pi/2$，$a$ 与 $x$ 反相。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,x=6.2cm,y=0.95cm]
+  % x-t
+  \draw[->] (-0.12,0) -- (1.18,0) node[right] {$t/\mathrm{s}$};
+  \draw[->] (0,-1.25) -- (0,1.45) node[above] {$x/(2.0\times10^{-2}\mathrm{m})$};
+  \foreach \t in {0.25,0.5,0.75,1.0} \draw (\t,0.06) -- (\t,-0.06) node[below] {\scriptsize $\t$};
+  \node[left] at (0,1) {\scriptsize $1$};
+  \node[left] at (0,-1) {\scriptsize $-1$};
+  \draw[thick,blue!70!black,domain=0:1,samples=120] plot (\x,{cos(360*\x+135)});
+  % v-t
+  \begin{scope}[yshift=-3.4cm]
+  \draw[->] (-0.12,0) -- (1.18,0) node[right] {$t/\mathrm{s}$};
+  \draw[->] (0,-1.25) -- (0,1.45) node[above] {$v/(4.0\pi\times10^{-2}\mathrm{m\cdot s^{-1}})$};
+  \foreach \t in {0.25,0.5,0.75,1.0} \draw (\t,0.06) -- (\t,-0.06) node[below] {\scriptsize $\t$};
+  \node[left] at (0,1) {\scriptsize $1$};
+  \node[left] at (0,-1) {\scriptsize $-1$};
+  \draw[thick,red!70!black,domain=0:1,samples=120] plot (\x,{-sin(360*\x+135)});
+  \end{scope}
+  % a-t
+  \begin{scope}[yshift=-6.8cm]
+  \draw[->] (-0.12,0) -- (1.18,0) node[right] {$t/\mathrm{s}$};
+  \draw[->] (0,-1.25) -- (0,1.45) node[above] {$a/(8.0\pi^{2}\times10^{-2}\mathrm{m\cdot s^{-2}})$};
+  \foreach \t in {0.25,0.5,0.75,1.0} \draw (\t,0.06) -- (\t,-0.06) node[below] {\scriptsize $\t$};
+  \node[left] at (0,1) {\scriptsize $1$};
+  \node[left] at (0,-1) {\scriptsize $-1$};
+  \draw[thick,green!45!black,domain=0:1,samples=120] plot (\x,{-cos(360*\x+135)});
+  \end{scope}
+\end{tikzpicture}
+\figcaption{课 9-3 的 $x$-$t$、$v$-$t$、$a$-$t$ 图（纵坐标为归一化值）}
+\end{center}
+
+\xitic{课9-4}（补充习题第 4 题）若简谐运动方程为 $x=0.10\cos\left(20\pi t+\dfrac{\pi}{4}\right)$，式中 $x$ 的单位为 $\mathrm{m}$，$t$ 的单位为 $\mathrm{s}$。求：（1）振幅、频率、角频率、周期和初相；（2）$t=2\,\mathrm{s}$ 时的位移、速度和加速度。
+
+\sol （1）与标准形式 $x=A\cos(\omega t+\varphi)$ 比较：
+\[
+A=0.10\,\mathrm{m},\qquad \omega=20\pi\,\mathrm{rad\cdot s^{-1}}\approx62.8\,\mathrm{rad\cdot s^{-1}},
+\]
+\[
+\nu=\frac{\omega}{2\pi}=\frac{20\pi}{2\pi}=10\,\mathrm{Hz},\qquad
+T=\frac{1}{\nu}=0.10\,\mathrm{s},\qquad
+\varphi=\frac{\pi}{4}\,\mathrm{rad}.
+\]
+
+（2）$t=2\,\mathrm{s}$ 时的相位为 $\omega t+\varphi=40\pi+\dfrac{\pi}{4}$，去掉 $40\pi=20\times2\pi$ 后等效相位为 $\dfrac{\pi}{4}$。故
+\[
+x=0.10\cos\frac{\pi}{4}=0.0707\,\mathrm{m},
+\]
+\[
+v=-A\omega\sin(\omega t+\varphi)
+=-0.10\times20\pi\times\sin\frac{\pi}{4}
+=-4.44\,\mathrm{m\cdot s^{-1}},
+\]
+\[
+a=-\omega^{2}x
+=-(20\pi)^{2}\times0.0707
+=-279\,\mathrm{m\cdot s^{-2}}.
+\]
+速度为负表示此时质点沿 $x$ 轴负方向运动，加速度为负表示加速度指向 $x$ 轴负方向（因 $x>0$，加速度总是指向平衡位置）。
+
+\xitic{课9-S2}（课件 9-1 课堂单选）物体的振动方程（SI）为 $x=1\times10^{-2}\cos\left(8\pi t-\dfrac{\pi}{3}\right)$，则该振动的频率和初相位为（\quad）。
+\par\noindent （A）$8\pi\,\mathrm{Hz},\ \pi/3$\qquad（B）$4\,\mathrm{Hz},\ \pi/3$\qquad（C）$8\pi\,\mathrm{Hz},\ -\pi/3$\qquad（D）$4\,\mathrm{Hz},\ -\pi/3$
+
+\sol 答案：D。与 $x=A\cos(\omega t+\varphi)$ 比较，$\omega=8\pi\,\mathrm{rad\cdot s^{-1}}$，$\varphi=-\pi/3$，故
+\[
+\nu=\frac{\omega}{2\pi}=\frac{8\pi}{2\pi}=4\,\mathrm{Hz}.
+\]
+选项 A、C 把角频率 $\omega=8\pi$ 误当作频率 $\nu$（单位也写成 Hz）；B 的初相符号错误。
+
+\section{知识点 3：相位\quad 常量 $A$ 和 $\varphi$ 的确定}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 相位：$\varPhi=\omega t+\varphi$ 是决定简谐振动物体在任意时刻位移和速度（运动状态）的物理量；$t=0$ 时的相位 $\varphi$ 称为初相位（初相）。
+  \item 相位每增加 $2\pi$，物体完成一次完全振动，运动状态重复，体现简谐振动的周期性。
+  \item 相位差：两个同频率简谐振动的相位差 $\Delta\varphi=\varphi_2-\varphi_1$（式 9-15），与时间无关；一般限定 $|\Delta\varphi|\le\pi$。$\Delta\varphi>0$ 称 $x_2$ 超前 $x_1$；$\Delta\varphi=2k\pi$ 同相，$\Delta\varphi=(2k+1)\pi$ 反相。
+  \item 位移、速度、加速度的相互相位关系：$v$ 比 $x$ 超前 $\pi/2$；$a$ 比 $v$ 超前 $\pi/2$；$a$ 与 $x$ 反相（相差 $\pi$）。
+  \item 由初始条件确定 $A$ 与 $\varphi$：$x_0=A\cos\varphi$，$v_0=-\omega A\sin\varphi$，故
+  \[
+  A=\sqrt{x_0^2+\frac{v_0^2}{\omega^2}}\quad(\text{式 }9\text{-}13),\qquad
+  \tan\varphi=-\frac{v_0}{\omega x_0}\quad(\text{式 }9\text{-}14).
+  \]
+  \item $\varphi$ 的象限由 $x_0$、$v_0$ 符号确定：$x_0>0,v_0<0$ 在第一象限；$x_0<0,v_0<0$ 在第二象限；$x_0<0,v_0>0$ 在第三象限；$x_0>0,v_0>0$ 在第四象限。
+  \item 常用特殊相位：$x=+A$（$v=0$）$\leftrightarrow\varphi=0$；$x=0$ 向 $-x$ 运动 $\leftrightarrow\varphi=\pi/2$；$x=-A\leftrightarrow\varphi=\pi$；$x=0$ 向 $+x$ 运动 $\leftrightarrow\varphi=3\pi/2$（或 $-\pi/2$）。
+  \item 易错点：$\varphi$ 与 $\omega t+\varphi$ 不可混淆；仅知 $\tan\varphi$ 不能唯一确定 $\varphi$，必须结合 $x_0$、$v_0$ 判定象限；不同频率的振动相位差不恒定。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{9.1}（教材 §9-1 例；课件 9-2 例，同一题只收一次）一质量为 $0.01\,\mathrm{kg}$ 的物体作简谐振动，其振幅为 $0.08\,\mathrm{m}$，周期为 $4\,\mathrm{s}$，起始时刻物体在 $x=0.04\,\mathrm{m}$ 处，向 $Ox$ 轴负方向运动（图 9-8）。试求：（1）$t=1.0\,\mathrm{s}$ 时，物体所处的位置和所受的力；（2）由起始位置运动到 $x=-0.04\,\mathrm{m}$ 处所需要的最短时间。
+
+\sol 先求简谐振动方程。设 $x=A\cos(\omega t+\varphi)$。按题意 $A=0.08\,\mathrm{m}$；由 $T=4\,\mathrm{s}$，得
+\[
+\omega=\frac{2\pi}{T}=\frac{2\pi}{4}=\frac{\pi}{2}\,\mathrm{rad\cdot s^{-1}}.
+\]
+以 $t=0$ 时 $x=0.04\,\mathrm{m}$ 代入，得
+\[
+0.04=0.08\cos\varphi
+\quad\Longrightarrow\quad
+\cos\varphi=\frac12,
+\qquad
+\varphi=\pm\frac{\pi}{3}.
+\]
+又因物体向 $Ox$ 轴负方向运动，$v_0=-\omega A\sin\varphi<0$，故 $\sin\varphi>0$，取
+\[
+\varphi=\frac{\pi}{3}.
+\]
+于是运动方程为
+\[
+x=0.08\cos\left(\frac{\pi}{2}t+\frac{\pi}{3}\right)\quad(\mathrm{m}).
+\]
+
+（1）将 $t=1.0\,\mathrm{s}$ 代入，相位 $\dfrac{\pi}{2}\times1+\dfrac{\pi}{3}=\dfrac{5\pi}{6}$：
+\[
+x=0.08\cos\frac{5\pi}{6}
+=0.08\times\left(-\frac{\sqrt3}{2}\right)
+\approx-0.069\,\mathrm{m}.
+\]
+负号说明物体在平衡位置 $O$ 的左方。由 $F=-kx$ 及 $k=m\omega^2$：
+\[
+F=-m\omega^2x
+=-0.01\times\left(\frac{\pi}{2}\right)^2\times(-0.069)
+\approx1.70\times10^{-3}\,\mathrm{N}.
+\]
+力的方向沿 $Ox$ 轴正方向，指向平衡位置。
+
+（2）设物体由起始位置运动到 $x=-0.04\,\mathrm{m}$ 处（且向负方向运动）所需的最短时间为 $t$。此时
+\[
+x=-0.04=0.08\cos\left(\frac{\pi}{2}t+\frac{\pi}{3}\right)
+\quad\Longrightarrow\quad
+\cos\left(\frac{\pi}{2}t+\frac{\pi}{3}\right)=-\frac12.
+\]
+从起始相位 $\dfrac{\pi}{3}$ 出发，物体向负方向运动，第一次到达 $x=-A/2$ 时相位为 $\dfrac{2\pi}{3}$（此时 $\sin\dfrac{2\pi}{3}>0$，$v<0$）。故相位变化
+\[
+\Delta\varPhi=\frac{2\pi}{3}-\frac{\pi}{3}=\frac{\pi}{3},
+\]
+所需最短时间
+\[
+t=\frac{\Delta\varPhi}{\omega}=\frac{\pi/3}{\pi/2}=\frac23\,\mathrm{s}\approx0.667\,\mathrm{s}.
+\]
+（也可由旋转矢量图 9-9 直接看出：矢量从与 $x$ 轴成 $\pi/3$ 的位置逆时针转到与 $x$ 轴成 $2\pi/3$ 的位置，转过 $\pi/3$。）
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[->] (-2.6,0) -- (2.6,0) node[right] {$x/\mathrm{m}$};
+  \foreach \x/\lab in {-2/-0.08,-1/-0.04,0/O,1/0.04,2/0.08} {
+    \draw (\x,0.08) -- (\x,-0.08);
+    \node[below] at (\x,-0.08) {$\lab$};
+  }
+  \fill (1,0) circle (2pt) node[above] {起始};
+\end{tikzpicture}
+\figcaption{图 9-8\quad 例 9.1 用图（起始位置 $x=0.04\,\mathrm{m}$）}
+\end{center}
+
+\subsection*{课件习题}
+
+\xitic{课9-2}（补充习题第 2 题）已知某简谐运动的振动曲线如图所示，则此简谐运动的运动方程（$x$ 的单位为 $\mathrm{cm}$，$t$ 的单位为 $\mathrm{s}$）为（\quad）。
+\par\noindent （A）$x=2\cos\left(\dfrac{2}{3}\pi t-\dfrac{2}{3}\pi\right)$\qquad
+（B）$x=2\cos\left(\dfrac{2}{3}\pi t+\dfrac{2}{3}\pi\right)$\par\noindent
+（C）$x=2\cos\left(\dfrac{4}{3}\pi t-\dfrac{2}{3}\pi\right)$\qquad
+（D）$x=2\cos\left(\dfrac{4}{3}\pi t+\dfrac{2}{3}\pi\right)$
+
+\begin{center}
+\includegraphics[width=0.42\linewidth]{figures/ch09/ch09_xiti02_xt.jpg}
+\figcaption{补充习题第 2 题图}
+\end{center}
+
+\sol 答案：D。由图读出振幅 $A=2\,\mathrm{cm}$；$t=0$ 时 $x=-1\,\mathrm{cm}=-\dfrac{A}{2}$，且图线向下、质点沿 $x$ 轴负方向运动（$v_0<0$）；$t=1\,\mathrm{s}$ 时 $x=+2\,\mathrm{cm}$，质点位于正向最大位移处。
+
+设 $x=A\cos(\omega t+\varphi)$。由 $t=0$ 时 $x=-A/2$ 得 $\cos\varphi=-\dfrac12$，$\varphi=\dfrac{2\pi}{3}$ 或 $\dfrac{4\pi}{3}$。因 $v_0=-A\omega\sin\varphi<0$，故 $\sin\varphi>0$，取
+\[
+\varphi=\frac{2\pi}{3}.
+\]
+由 $t=1\,\mathrm{s}$ 时 $x=A$ 得相位 $\omega\times1+\dfrac{2\pi}{3}=2k\pi$。取 $k=1$（对应 $t=1\,\mathrm{s}$ 为 $t=0$ 之后第一次到达正向最大处），
+\[
+\omega+\frac{2\pi}{3}=2\pi
+\quad\Longrightarrow\quad
+\omega=\frac{4\pi}{3}\,\mathrm{rad\cdot s^{-1}},
+\]
+周期 $T=\dfrac{2\pi}{\omega}=1.5\,\mathrm{s}$。故
+\[
+x=2\cos\left(\frac43\pi t+\frac23\pi\right)\quad(\mathrm{cm}).
+\]
+检验：$t=0$ 时 $x=2\cos(2\pi/3)=-1\,\mathrm{cm}$，$v=-2\times\frac{4\pi}{3}\sin(2\pi/3)<0$；曲线在相位 $\pi$ 即 $t=1/4\,\mathrm{s}$ 处达 $-2\,\mathrm{cm}$，与图中虚线位置相符；$t=1\,\mathrm{s}$ 时相位为 $2\pi$，$x=2\,\mathrm{cm}$。选项 A 的初相虽使 $t=1\,\mathrm{s}$ 时为最大，但 $t=0$ 时速度为正（图线应上升），不符；B、C 的 $\omega$ 或初相也不满足 $t=1\,\mathrm{s}$ 达正向最大。
+
+\xitic{课9-6}（补充习题第 6 题）一放置在水平桌面上的弹簧振子，振幅 $A=2.0\times10^{-2}\,\mathrm{m}$，周期 $T=0.50\,\mathrm{s}$。当 $t=0$ 时：（1）物体在正方向端点；（2）物体在平衡位置，向负方向运动；（3）物体在 $x=1.0\times10^{-2}\,\mathrm{m}$ 处，向负方向运动；（4）物体在 $x=-1.0\times10^{-2}\,\mathrm{m}$ 处，向正方向运动。求以上各种情况的运动方程。
+
+\sol 角频率
+\[
+\omega=\frac{2\pi}{T}=\frac{2\pi}{0.50}=4\pi\,\mathrm{rad\cdot s^{-1}},
+\]
+振幅 $A=2.0\times10^{-2}\,\mathrm{m}$。设 $x=A\cos(\omega t+\varphi)$，则 $x_0=A\cos\varphi$，$v_0=-A\omega\sin\varphi$。
+
+（1）$t=0$ 时 $x_0=+A$，$v_0=0$：$\cos\varphi=1$，故 $\varphi=0$，
+\[
+x=2.0\times10^{-2}\cos(4\pi t)\quad(\mathrm{m}).
+\]
+
+（2）$t=0$ 时 $x_0=0$，向负方向运动（$v_0<0$）：$\cos\varphi=0$，$\sin\varphi>0$，故 $\varphi=\dfrac{\pi}{2}$，
+\[
+x=2.0\times10^{-2}\cos\left(4\pi t+\frac{\pi}{2}\right)
+=-2.0\times10^{-2}\sin(4\pi t)\quad(\mathrm{m}).
+\]
+
+（3）$t=0$ 时 $x_0=+1.0\times10^{-2}\,\mathrm{m}=\dfrac{A}{2}$，向负方向运动：$\cos\varphi=\dfrac12$，$\sin\varphi>0$，故 $\varphi=\dfrac{\pi}{3}$，
+\[
+x=2.0\times10^{-2}\cos\left(4\pi t+\frac{\pi}{3}\right)\quad(\mathrm{m}).
+\]
+
+（4）$t=0$ 时 $x_0=-1.0\times10^{-2}\,\mathrm{m}=-\dfrac{A}{2}$，向正方向运动：$\cos\varphi=-\dfrac12$，$v_0>0\Rightarrow\sin\varphi<0$，故 $\varphi=-\dfrac{2\pi}{3}$（或 $\dfrac{4\pi}{3}$），
+\[
+x=2.0\times10^{-2}\cos\left(4\pi t-\frac{2\pi}{3}\right)\quad(\mathrm{m}).
+\]
+
+\xitic{课9-7}（补充习题第 7 题）有一弹簧，当其下端挂一质量为 $m$ 的物体时，伸长量为 $9.8\times10^{-2}\,\mathrm{m}$。若使物体上下振动，且规定向下为正方向。（1）当 $t=0$ 时，物体在平衡位置上方 $8.0\times10^{-2}\,\mathrm{m}$ 处，由静止开始向下运动，求运动方程；（2）当 $t=0$ 时，物体在平衡位置并以 $0.60\,\mathrm{m\cdot s^{-1}}$ 的速度向上运动，求运动方程。
+
+\sol 物体静止悬挂时，弹簧伸长 $\Delta l=9.8\times10^{-2}\,\mathrm{m}$，由平衡条件 $k\Delta l=mg$ 得
+\[
+\frac{k}{m}=\frac{g}{\Delta l}=\frac{9.8}{9.8\times10^{-2}}=100\,\mathrm{s^{-2}},
+\qquad
+\omega=\sqrt{\frac{k}{m}}=10\,\mathrm{rad\cdot s^{-1}}.
+\]
+取平衡位置为原点，向下为 $x$ 轴正方向，则 $x=A\cos(10t+\varphi)$。
+
+（1）$t=0$ 时物体在平衡位置上方 $0.080\,\mathrm{m}$ 处，即 $x_0=-8.0\times10^{-2}\,\mathrm{m}$，且 $v_0=0$。由 $v_0=0$ 知 $\sin\varphi=0$，物体在最大位移处，故 $A=8.0\times10^{-2}\,\mathrm{m}$，$\cos\varphi=-1$，取 $\varphi=\pi$：
+\[
+x=8.0\times10^{-2}\cos(10t+\pi)
+=-8.0\times10^{-2}\cos(10t)\quad(\mathrm{m}).
+\]
+（2）$t=0$ 时 $x_0=0$，$v_0=-0.60\,\mathrm{m\cdot s^{-1}}$（向上为负）。由 $x_0=0$ 得 $\cos\varphi=0$，$\varphi=\pm\dfrac{\pi}{2}$；由 $v_0=-A\omega\sin\varphi<0$ 得 $\sin\varphi>0$，取 $\varphi=\dfrac{\pi}{2}$。振幅
+\[
+A=\frac{|v_0|}{\omega}=\frac{0.60}{10}=6.0\times10^{-2}\,\mathrm{m}.
+\]
+故
+\[
+x=6.0\times10^{-2}\cos\left(10t+\frac{\pi}{2}\right)
+=-6.0\times10^{-2}\sin(10t)\quad(\mathrm{m}).
+\]
+检验：$v=-0.60\cos(10t)$，$t=0$ 时 $v_0=-0.60\,\mathrm{m\cdot s^{-1}}$，方向向上，符合题意。
+
+\xitic{课9-S1}（课件 9-1 课堂讨论）已知 $t=0$ 时 $x=0$，$v_0<0$，求初相 $\varphi$。
+
+\sol 设 $x=A\cos(\omega t+\varphi)$。由 $t=0$ 时
+\[
+x_0=A\cos\varphi=0
+\quad\Longrightarrow\quad
+\cos\varphi=0,\qquad
+\varphi=\pm\frac{\pi}{2}.
+\]
+又
+\[
+v_0=-A\omega\sin\varphi<0
+\quad\Longrightarrow\quad
+\sin\varphi>0,
+\]
+故取 $\varphi=\dfrac{\pi}{2}$，运动方程为
+\[
+x=A\cos\left(\omega t+\frac{\pi}{2}\right)=-A\sin(\omega t).
+\]
+从旋转矢量看，$t=0$ 时矢量沿 $+y$ 方向（相位 $\pi/2$），逆时针转动时其 $x$ 轴投影由零向负方向运动，符合 $v_0<0$。若取 $\varphi=-\pi/2$（矢量沿 $-y$ 方向），投影将向 $+x$ 方向运动，与题设不符。
+
+% ======================== 知识点 3 习题 ========================
+\section{知识点 4：旋转矢量}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 旋转矢量：自原点 $O$ 作矢量 $\boldsymbol{A}$，其模等于振幅 $A$，在 $Oxy$ 平面内绕 $O$ 点以角速度 $\omega$（等于简谐振动的角频率）逆时针匀速转动；$t=0$ 时与 $Ox$ 轴夹角为初相 $\varphi$，$t$ 时刻夹角为 $\omega t+\varphi$。
+  \item 旋转矢量端点在 $Ox$ 轴上的投影点 $P$ 的坐标 $x=A\cos(\omega t+\varphi)$，正好表示质点沿 $Ox$ 轴的简谐振动；矢量转一周相当于一次完全振动（时间 $T$）。
+  \item 速度与加速度的旋转矢量表示：$v$ 的投影为 $-\omega A\sin(\omega t+\varphi)=\omega A\cos(\omega t+\varphi+\pi/2)$；$a$ 的投影为 $-\omega^2A\cos(\omega t+\varphi)=\omega^2A\cos(\omega t+\varphi+\pi)$。
+  \item 相位差：同频两振动的相位差 $\Delta\varphi=\varphi_2-\varphi_1$（式 9-15），在旋转矢量图上为两矢量之间的夹角，不随时间改变；$|\Delta\varphi|\le\pi$。
+  \item 同相：$\Delta\varphi=2k\pi$（两矢量同向）；反相：$\Delta\varphi=(2k+1)\pi$（两矢量反向）。
+  \item 应用：由初始条件确定初相；由 $x$、$v$ 方向判断相位所在象限；求振动到达某位置所需最短时间（对应矢量转过的最小角度 $\Delta\varphi$，$t=\Delta\varphi/\omega$）。
+  \item 易错点：旋转矢量本身不是简谐振动，是描述工具；“投影轴”取 $Ox$ 轴；比较相位差时只限同频率振动。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件例题}
+
+\exac{9.1}（课件 9-2 例 1）一质点作周期为 $T$ 的简谐运动，求质点由平衡位置向正方向运动到最大位移一半处（$x=A/2$）所需的最短时间。
+
+\sol 用旋转矢量法。取 $x$ 轴向右为正，旋转矢量逆时针转动。$t=0$ 时质点位于平衡位置 $x=0$ 且向 $+x$ 方向运动，故旋转矢量沿 $-y$ 方向，初相
+\[
+\varphi_0=-\frac{\pi}{2}\quad\left(\text{或 }\frac{3\pi}{2}\right).
+\]
+到达 $x=A/2$ 且仍向 $+x$ 方向运动时，矢量在第四象限，相位
+\[
+\varphi_1=-\frac{\pi}{3}.
+\]
+矢量逆时针转过的角度
+\[
+\Delta\varphi=\varphi_1-\varphi_0=-\frac{\pi}{3}-\left(-\frac{\pi}{2}\right)=\frac{\pi}{6}.
+\]
+由 $\omega=\dfrac{2\pi}{T}$ 得所需最短时间
+\[
+\Delta t=\frac{\Delta\varphi}{\omega}
+=\frac{\pi/6}{2\pi/T}
+=\frac{T}{12}.
+\]
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=1.25]
+  \draw[->] (-1.6,0) -- (1.7,0) node[right] {$x$};
+  \draw[->] (0,-1.6) -- (0,1.4) node[above] {$y$};
+  \draw[dashed,gray] (0,0) circle (1.2);
+  \draw[->,thick,red!70!black] (0,0) -- (-90:1.2);
+  \draw[->,thick,red!70!black] (0,0) -- (-60:1.2);
+  \node[below left] at (-90:1.2) {$\boldsymbol{A}_0$};
+  \node[above right] at (-60:1.2) {$\boldsymbol{A}_1$};
+  \draw[->,blue!70!black] (-90:0.55) arc[start angle=-90,end angle=-60,radius=0.55];
+  \node at (-72:0.78) {\scriptsize $\frac{\pi}{6}$};
+  \draw[dashed] (-60:1.2) -- ({1.2*cos(60)},0);
+  \node[below] at ({1.2*cos(60)},-0.02) {\scriptsize $A/2$};
+\end{tikzpicture}
+\figcaption{课 9-1 的旋转矢量图}
+\end{center}
+
+\subsection*{课件习题}
+
+\xitic{课9-1}（补充习题第 1 题；课件 9-2 课堂单选同题，只收一次）一个质点作简谐运动，振幅为 $A$，在起始时刻质点的位移为 $-\dfrac{A}{2}$，且向 $x$ 轴正方向运动，代表此简谐运动的旋转矢量为（\quad）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=1.0]
+  % A
+  \begin{scope}
+    \draw[->] (-0.85,0) -- (0.95,0) node[right] {\scriptsize $x$};
+    \draw (0,0) circle (0.7);
+    \draw[->,thick,red!70!black] (0,0) -- (60:0.7);
+    \draw[dashed,blue!70!black] (60:0.7) -- ({0.7*cos(60)},0);
+    \node[below] at ({0.7*cos(60)},-0.03) {\scriptsize $\frac{A}{2}$};
+    \draw[->,blue!70!black] (75:0.82) arc[start angle=75,end angle=105,radius=0.82];
+    \node at (90:1.15) {\scriptsize $\omega$};
+    \node at (0,-1.1) {\scriptsize (A)};
+  \end{scope}
+  % B
+  \begin{scope}[xshift=2.3cm]
+    \draw[->] (-1.0,0) -- (0.85,0) node[right] {\scriptsize $x$};
+    \draw (0,0) circle (0.7);
+    \draw[->,thick,red!70!black] (0,0) -- (240:0.7);
+    \draw[dashed,blue!70!black] (240:0.7) -- ({0.7*cos(60)},0);
+    \node[below] at (-0.35,-0.03) {\scriptsize $-\frac{A}{2}$};
+    \draw[->,blue!70!black] (255:0.82) arc[start angle=255,end angle=285,radius=0.82];
+    \node at (270:1.15) {\scriptsize $\omega$};
+    \node at (0,-1.1) {\scriptsize (B)};
+  \end{scope}
+  % C
+  \begin{scope}[xshift=4.7cm]
+    \draw[->] (-0.85,0) -- (0.95,0) node[right] {\scriptsize $x$};
+    \draw (0,0) circle (0.7);
+    \draw[->,thick,red!70!black] (0,0) -- (-60:0.7);
+    \draw[dashed,blue!70!black] (-60:0.7) -- ({0.7*cos(60)},0);
+    \node[above] at ({0.7*cos(60)},0.03) {\scriptsize $\frac{A}{2}$};
+    \draw[->,blue!70!black] (255:0.82) arc[start angle=255,end angle=285,radius=0.82];
+    \node at (270:1.15) {\scriptsize $\omega$};
+    \node at (0,-1.1) {\scriptsize (C)};
+  \end{scope}
+  % D
+  \begin{scope}[xshift=7.1cm]
+    \draw[->] (-1.0,0) -- (0.85,0) node[right] {\scriptsize $x$};
+    \draw (0,0) circle (0.7);
+    \draw[->,thick,red!70!black] (0,0) -- (120:0.7);
+    \draw[dashed,blue!70!black] (120:0.7) -- ({0.7*cos(120)},0);
+    \node[below] at ({0.7*cos(120)},-0.03) {\scriptsize $-\frac{A}{2}$};
+    \draw[->,blue!70!black] (75:0.82) arc[start angle=75,end angle=105,radius=0.82];
+    \node at (90:1.15) {\scriptsize $\omega$};
+    \node at (0,-1.1) {\scriptsize (D)};
+  \end{scope}
+\end{tikzpicture}
+\figcaption{补充习题第 1 题选项}
+\end{center}
+
+\sol 答案：B。由 $x_0=A\cos\varphi=-\dfrac{A}{2}$ 得
+\[
+\varphi=\frac{2\pi}{3}\quad\text{或}\quad\varphi=\frac{4\pi}{3}.
+\]
+由 $v_0=-A\omega\sin\varphi>0$ 得 $\sin\varphi<0$，故取 $\varphi=\dfrac{4\pi}{3}$（即 $-\dfrac{2\pi}{3}$），旋转矢量位于第三象限（下半平面）。四图中 A、C 的投影为 $+A/2$，A 的矢量在上半平面、C 的矢量在下半平面；D 的投影为 $-A/2$ 但矢量在上半平面（$\varphi=2\pi/3$），对应的速度为负；只有 B 的矢量在下半平面（$\varphi=4\pi/3$），且逆时针转动时 $x$ 轴投影由 $-A/2$ 向平衡位置移动，即向 $+x$ 方向运动。故选 B。
+
+\xitic{课9-8}（补充习题第 8 题）某振动质点的 $x$-$t$ 曲线如图所示，试求：（1）运动方程；（2）点 $P$ 对应的相位；（3）到达 $P$ 相应位置所需时间。
+
+\begin{center}
+\includegraphics[width=0.45\linewidth]{figures/ch09/ch09_xiti08_xt.jpg}
+\figcaption{补充习题第 8 题图}
+\end{center}
+
+\sol 由图读出振幅 $A=0.10\,\mathrm{m}$。
+
+（1）$t=0$ 时 $x_0=0.05\,\mathrm{m}=\dfrac{A}{2}$，且曲线上升、质点向 $+x$ 方向运动（$v_0>0$）。由
+\[
+x_0=A\cos\varphi=\frac{A}{2}\Rightarrow\cos\varphi=\frac12\Rightarrow\varphi=\pm\frac{\pi}{3},
+\]
+再由 $v_0=-A\omega\sin\varphi>0\Rightarrow\sin\varphi<0$，取
+\[
+\varphi=-\frac{\pi}{3}.
+\]
+由图，$t=4.0\,\mathrm{s}$ 时 $x=0$ 且曲线下降、质点沿 $x$ 轴负方向运动，故该时刻相位为
+\[
+\varPhi=\frac{\pi}{2}\quad(\text{取 }t=0\text{ 之后第一次到达此状态}).
+\]
+于是
+\[
+\omega\times4.0-\frac{\pi}{3}=\frac{\pi}{2}
+\quad\Longrightarrow\quad
+\omega=\frac{5\pi}{24}\,\mathrm{rad\cdot s^{-1}}\approx0.654\,\mathrm{rad\cdot s^{-1}}.
+\]
+周期 $T=\dfrac{2\pi}{\omega}=\dfrac{48}{5}=9.6\,\mathrm{s}$。运动方程
+\[
+x=0.10\cos\left(\frac{5\pi}{24}t-\frac{\pi}{3}\right)\quad(\mathrm{m}).
+\]
+检验：$t=0$ 时 $x=0.05\,\mathrm{m}$，$v>0$；$t=4.0\,\mathrm{s}$ 时相位为 $\pi/2$，$x=0$，$v<0$，与图相符。
+
+（2）$P$ 点位于正向最大位移处，$x_P=+A$，对应相位
+\[
+\varPhi_P=0\quad(\text{或 }2k\pi).
+\]
+
+（3）由 $t=0$ 到首次到达 $P$ 点，相位变化
+\[
+\Delta\varPhi=0-\left(-\frac{\pi}{3}\right)=\frac{\pi}{3},
+\]
+所需时间
+\[
+t_P=\frac{\Delta\varPhi}{\omega}
+=\frac{\pi/3}{5\pi/24}
+=\frac{8}{5}=1.6\,\mathrm{s}.
+\]
+故首次到达 $P$ 相应位置的时间为 $1.6\,\mathrm{s}$（其后每隔一个周期 $9.6\,\mathrm{s}$ 再到达一次）。
+
+\xitic{课9-9}（补充习题第 9 题）作简谐运动的物体，由平衡位置向 $x$ 轴正方向运动，试问经过下列路程所需的最短时间各为周期的几分之几？（1）由平衡位置到最大位移处；（2）由平衡位置到 $x=A/2$ 处；（3）由 $x=A/2$ 处到最大位移处。
+
+\sol 用旋转矢量法。物体由平衡位置向 $+x$ 方向运动，起始相位为 $-\dfrac{\pi}{2}$（矢量沿 $-y$ 方向）。到达 $x=A/2$ 且向 $+x$ 运动时相位为 $-\dfrac{\pi}{3}$；到达正向最大位移处 $x=A$ 时相位为 $0$。由 $\Delta t=\dfrac{\Delta\varphi}{\omega}=\dfrac{\Delta\varphi}{2\pi}T$：
+
+（1）平衡位置 $\to$ 最大位移：$\Delta\varphi=0-\left(-\dfrac{\pi}{2}\right)=\dfrac{\pi}{2}$，
+\[
+\Delta t_1=\frac{\pi/2}{2\pi}T=\frac{T}{4}.
+\]
+
+（2）平衡位置 $\to x=A/2$：$\Delta\varphi=-\dfrac{\pi}{3}-\left(-\dfrac{\pi}{2}\right)=\dfrac{\pi}{6}$，
+\[
+\Delta t_2=\frac{\pi/6}{2\pi}T=\frac{T}{12}.
+\]
+
+（3）$x=A/2\to$ 最大位移：$\Delta\varphi=0-\left(-\dfrac{\pi}{3}\right)=\dfrac{\pi}{3}$，
+\[
+\Delta t_3=\frac{\pi/3}{2\pi}T=\frac{T}{6}.
+\]
+可见三段路程所需时间并不与路程长短成正比，越靠近最大位移处速度越小、用时越长；$T/12+T/6=T/4$，与（1）一致。
+
+\xitic{课9-10}（补充习题第 10 题）如图为一简谐运动质点的速度与时间的关系曲线，且振幅为 $2\,\mathrm{cm}$，求：（1）振动周期；（2）加速度的最大值；（3）运动方程。
+
+\begin{center}
+\includegraphics[width=0.45\linewidth]{figures/ch09/ch09_xiti10_vt.jpg}
+\figcaption{补充习题第 10 题图}
+\end{center}
+
+\sol 由图读出速度的负向最大值为 $-3\,\mathrm{cm\cdot s^{-1}}$，故速度振幅
+\[
+v_{\max}=\omega A=3\,\mathrm{cm\cdot s^{-1}}.
+\]
+已知 $A=2\,\mathrm{cm}$，得
+\[
+\omega=\frac{v_{\max}}{A}=\frac{3}{2}=1.5\,\mathrm{rad\cdot s^{-1}}.
+\]
+
+（1）周期
+\[
+T=\frac{2\pi}{\omega}=\frac{2\pi}{1.5}=\frac{4\pi}{3}\,\mathrm{s}\approx4.19\,\mathrm{s}.
+\]
+
+（2）加速度最大值
+\[
+a_{\max}=\omega^{2}A=1.5^{2}\times2=4.5\,\mathrm{cm\cdot s^{-2}}
+=4.5\times10^{-2}\,\mathrm{m\cdot s^{-2}}.
+\]
+
+（3）由图，$t=0$ 时 $v_0=1.5\,\mathrm{cm\cdot s^{-1}}=\dfrac{v_{\max}}{2}$，且曲线上升（速度正在增大），故速度可写成
+\[
+v=v_{\max}\cos(\omega t+\alpha),
+\qquad
+\cos\alpha=\frac12,\quad -\sin\alpha>0
+\Rightarrow
+\alpha=-\frac{\pi}{3}.
+\]
+又 $v=-A\omega\sin(\omega t+\varphi)=A\omega\cos\left(\omega t+\varphi+\dfrac{\pi}{2}\right)$，比较得
+\[
+\varphi+\frac{\pi}{2}=-\frac{\pi}{3}
+\quad\Longrightarrow\quad
+\varphi=-\frac{5\pi}{6}.
+\]
+故运动方程
+\[
+x=2\cos\left(1.5t-\frac{5\pi}{6}\right)\quad(\mathrm{cm})
+=0.02\cos\left(1.5t-\frac{5\pi}{6}\right)\quad(\mathrm{m}).
+\]
+检验：$t=0$ 时 $x_0=2\cos(-5\pi/6)=-\sqrt3\approx-1.73\,\mathrm{cm}$，$v_0=-2\times1.5\sin(-5\pi/6)=1.5\,\mathrm{cm\cdot s^{-1}}$，与图相符。
+
+\xitic{课9-S4}（课件 9-2 课堂思考）（1）矢量箭头做什么运动？（2）绿色小球做什么运动？（3）两者有何联系？
+
+\sol （1）矢量箭头（旋转矢量 $\boldsymbol{A}$）的端点作半径为 $A$、角速度为 $\omega$ 的匀速圆周运动，矢量本身绕原点 $O$ 逆时针匀角速转动。（2）绿色小球表示该矢量端点在 $x$ 轴上的投影点，它在 $Ox$ 轴上作简谐运动，$x=A\cos(\omega t+\varphi)$。（3）联系：旋转矢量端点在 $x$ 轴上的投影点的运动就是简谐运动；矢量转一周耗时 $T=2\pi/\omega$，投影点完成一次完整振动。旋转矢量本身不作简谐运动，但它的投影包含简谐运动的全部信息，可用来确定初相、相位差和振动时间。
+
+\xitic{课9-S5}（课件 9-2 课堂思考）这个弹簧驱动装置施予弹簧的外力是什么形式的？
+
+\sol 图中转轮上的销钉在水平槽中滑动，把转轮的匀速圆周运动转换为槽杆（及弹簧上端）的往复运动。若销钉做半径为 $R$、角速度为 $\omega$ 的匀速圆周运动，槽杆的水平位移按 $x=R\cos(\omega t)$ 的规律变化，故弹簧所受的外力是随时间按余弦（或正弦）规律变化的周期性驱动力
+\[
+F=F_0\cos(\omega t),
+\]
+即简谐形式的周期驱动力（简谐驱动力），其角频率 $\omega$ 等于转轮的转动角速度，振幅 $F_0$ 与转轮偏心距和转速有关。这正是受迫振动一章所讨论的周期驱动力模型。
+
+\xitic{课9-S6}（课件 9-2 课堂单选）一质点作简谐振动，周期为 $T$。当由平衡位置向 $x$ 轴正方向运动时，从 $\dfrac12$ 最大位移处运动到最大位移处这段路程所需要的时间为（\quad）。
+\par\noindent （A）$T/12$\qquad（B）$T/8$\qquad（C）$T/6$\qquad（D）$T/4$
+
+\sol 答案：C。由平衡位置向 $+x$ 运动时起始相位为 $-\dfrac{\pi}{2}$。在 $x=\dfrac{A}{2}$ 处向 $+x$ 运动时相位为 $-\dfrac{\pi}{3}$，在最大位移 $x=A$ 处相位为 $0$。相位变化
+\[
+\Delta\varphi=0-\left(-\frac{\pi}{3}\right)=\frac{\pi}{3},
+\qquad
+\Delta t=\frac{\Delta\varphi}{2\pi}T=\frac{T}{6}.
+\]
+选项 A（$T/12$）对应的是从平衡位置到 $A/2$ 的时间，不是从 $A/2$ 到 $A$ 的时间。
+
+\section{知识点 5：单摆}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 单摆：不可伸长、质量不计的细线下端系一质点（摆锤）$m$，上端固定于 $A$，在竖直平面内作小角度摆动。
+  \item 摆线偏离竖直方向角位移 $\theta$（小角，$\theta<5^\circ$）时，重力对悬点 $A$ 的力矩 $M=-mgl\sin\theta\approx-mgl\theta$，负号表示力矩方向与角位移方向相反（恢复力矩）；绳拉力过悬点，力矩为零。
+  \item 由转动定律 $M=J\dfrac{\mathrm{d}^2\theta}{\mathrm{d}t^2}$，摆锤对 $A$ 的转动惯量 $J=ml^2$，得
+  \[
+  \frac{\mathrm{d}^2\theta}{\mathrm{d}t^2}=-\frac gl\theta\qquad(\text{式 }9\text{-}16),
+  \]
+  与简谐振动微分方程形式相同，故小角度单摆作简谐振动。
+  \item 角频率与周期：
+  \[
+  \omega=\sqrt{\frac gl},\qquad T=2\pi\sqrt{\frac lg}\qquad(\text{式 }9\text{-}17).
+  \]
+  \item 单摆周期只取决于摆长 $l$ 和当地重力加速度 $g$，与摆锤质量及小振幅无关（等时性）；可用于测定当地 $g$（$g=\dfrac{4\pi^2l}{T^2}$）。
+  \item 易错点：公式仅适用于小角度（$\sin\theta\approx\theta$）；$l$ 为悬点到摆锤质心的距离；角位移用弧度。
+\end{itemize}
+\end{keypoints}
+
+\section{知识点 6：复摆}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 复摆（物理摆）：任意形状刚体，被支持在无摩擦水平轴 $O$ 上，绕 $O$ 轴在竖直平面内作微小摆动。设刚体质量 $m$、对轴 $O$ 的转动惯量 $J$、质心 $C$ 到轴 $O$ 的距离 $OC=l$。
+  \item 小角摆动时重力矩 $M=-mgl\sin\theta\approx-mgl\theta$，由转动定律
+  \[
+  \frac{\mathrm{d}^2\theta}{\mathrm{d}t^2}=-\frac{mgl}{J}\theta\qquad(\text{式 }9\text{-}18).
+  \]
+  \item 复摆作简谐振动的角频率与周期：
+  \[
+  \omega=\sqrt{\frac{mgl}{J}},\qquad
+  T=2\pi\sqrt{\frac{J}{mgl}}\qquad(\text{式 }9\text{-}19).
+  \]
+  \item $l$ 为转轴到质心的距离（不是刚体的全长）；$J$ 为刚体对转轴 $O$ 的转动惯量，可用平行轴定理 $J=J_C+ml^2$ 换算。
+  \item 应用：已知 $g$、$l$ 测 $T$ 求转动惯量 $J$（如飞轮、不规则刚体）；已知 $J$、$l$ 测 $T$ 求 $g$。
+  \item 易错点：不能把 $J$ 取为对质心的转动惯量而漏掉 $ml^2$；只有小角度才作简谐振动。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件例题}
+
+\exac{9.2}（课件 9-3 例）一半径为 $r$ 的均质球，可沿半径为 $R$ 的固定大球壳的内表面作纯滚动（如图）。试求圆球绕平衡位置作微小运动的动力学方程及其周期。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \coordinate (O) at (0,0);
+  \coordinate (C) at (290:2.4);
+  \coordinate (P) at (290:3.0);
+  \draw[thick,blue!70!black] (240:3) arc[start angle=240,end angle=300,radius=3];
+  \draw[dashed] (O) -- (0,-3.15);
+  \draw (O) -- (233:3);
+  \node[left] at (243:1.7) {$R$};
+  \draw (O) -- (C);
+  \draw (270:0.9) arc[start angle=270,end angle=290,radius=0.9];
+  \node at (279:1.15) {$\theta$};
+  \filldraw[fill=blue!8,draw=black,thick] (C) circle (0.6);
+  \fill (C) circle (1.1pt);
+  \node[above] at (C) {$C$};
+  \draw[->] (C) -- +(40:0.6);
+  \node[right] at (1.30,-1.86) {\scriptsize $r$};
+  \draw[->,thick,red!70!black] (C) -- +(0,-0.80);
+  \node[below] at (0.95,-3.02) {$m\boldsymbol{g}$};
+  \draw[->,thick,green!45!black] (P) -- ++(-0.308,0.846);
+  \node at (-0.12,-1.68) {$\boldsymbol{F}_{\mathrm N}$};
+  \draw[->,thick,magenta!70!black] (P) -- ++(-0.752,-0.274);
+  \node[below] at (0.12,-3.05) {$\boldsymbol{F}$};
+\end{tikzpicture}
+\figcaption{圆球在大球壳内表面上纯滚动}
+\end{center}
+
+\sol 设小球中心 $C$ 相对竖直方向的角位移为 $\theta$（从平衡位置量起，取向右为正）。小球受重力 $m\boldsymbol{g}$、大球壳的法向支持力 $F_{\mathrm N}$ 及接触处的静摩擦力 $F$。设小球中心沿切向的加速度为 $a_t$，小球绕自身质心 $C$ 的角加速度为 $\beta$。
+
+沿切线方向列牛顿第二定律（重力切向分量与摩擦力均指向平衡位置）：
+\begin{equation*}
+-(mg\sin\theta+F)=ma_t . \tag{1}
+\end{equation*}
+小球对质心的转动惯量 $J_C=\dfrac25mr^{2}$，摩擦力对质心的力矩为 $Fr$，由转动定律
+\begin{equation*}
+Fr=\frac25mr^{2}\beta . \tag{2}
+\end{equation*}
+小球中心绕大球壳中心 $O$ 作半径为 $R-r$ 的圆周运动，其切向加速度
+\begin{equation*}
+a_t=(R-r)\frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}} . \tag{3}
+\end{equation*}
+纯滚动条件（小球相对接触点无滑动）给出
+\begin{equation*}
+a_t=r\beta . \tag{4}
+\end{equation*}
+由（2）、（4）得 $F=\dfrac25ma_t$，代入（1）：
+\begin{align*}
+-\left(mg\sin\theta+\frac25ma_t\right)&=ma_t\\
+\Longrightarrow\quad \frac75ma_t&=-mg\sin\theta\\
+\Longrightarrow\quad a_t&=-\frac57g\sin\theta .
+\end{align*}
+再代入（3）：
+\[
+(R-r)\frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+=-\frac57g\sin\theta
+\quad\Longrightarrow\quad
+\frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+=-\frac{5g}{7(R-r)}\sin\theta .
+\]
+当 $\theta<5^\circ$ 时 $\sin\theta\approx\theta$，得微小运动的动力学方程
+\begin{equation*}
+\frac{\mathrm{d}^{2}\theta}{\mathrm{d}t^{2}}
+=-\frac{5g}{7(R-r)}\theta
+=-\omega^{2}\theta ,
+\tag{5}
+\end{equation*}
+其中
+\[
+\omega^{2}=\frac{5g}{7(R-r)},\qquad
+\omega=\sqrt{\frac{5g}{7(R-r)}} .
+\]
+故圆球绕平衡位置作简谐角振动，周期
+\begin{equation*}
+T=\frac{2\pi}{\omega}
+=2\pi\sqrt{\frac{7(R-r)}{5g}} .
+\tag{6}
+\end{equation*}
+说明：静摩擦力不做功（纯滚动接触点瞬时速度为零），机械能守恒；也可用能量法对 $\theta$ 求导得到同一方程。周期与小球质量无关，且要求 $R>r$。
+
+\section{知识点 7：简谐振动的能量}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 弹簧振子的动能：
+  \[
+  E_{\mathrm{k}}=\frac12mv^2
+  =\frac12m\omega^2A^2\sin^2(\omega t+\varphi)\qquad(\text{式 }9\text{-}20).
+  \]
+  \item 弹性势能：
+  \[
+  E_{\mathrm{p}}=\frac12kx^2
+  =\frac12kA^2\cos^2(\omega t+\varphi)\qquad(\text{式 }9\text{-}21).
+  \]
+  \item 总机械能（因 $\omega^2=k/m$）：
+  \[
+  E=E_{\mathrm{k}}+E_{\mathrm{p}}
+  =\frac12m\omega^2A^2=\frac12kA^2\qquad(\text{式 }9\text{-}22),
+  \]
+  与时间无关，是常量，且与振幅的平方成正比。
+  \item 动能、势能均随时间周期性变化，周期为 $T/2$（角频率 $2\omega$，频率 $2\nu$），二者相互转化、此消彼长。
+  \item 位移最大处 $E_{\mathrm{p}}=\dfrac12kA^2=E$、$E_{\mathrm{k}}=0$；平衡位置处 $E_{\mathrm{k}}=\dfrac12m\omega^2A^2=E$、$E_{\mathrm{p}}=0$。
+  \item $E_{\mathrm{k}}=E_{\mathrm{p}}$ 时 $x=\pm\dfrac{A}{\sqrt2}$；一个周期内平均动能与平均势能相等，均为 $E/2$。
+  \item 由初始条件：$E=\dfrac12mv_0^2+\dfrac12kx_0^2=\dfrac12kA^2$，得 $A=\sqrt{x_0^2+\dfrac{v_0^2}{\omega^2}}$。
+  \item 由能量守恒 $\dfrac{\mathrm d}{\mathrm dt}\left(\dfrac12mv^2+\dfrac12kx^2\right)=0$ 可导出 $\dfrac{\mathrm d^2x}{\mathrm dt^2}+\dfrac kmx=0$。
+  \item 易错点：总能量与 $A^2$ 成正比（不是与 $A$ 成正比）；动能变化频率是振动频率的 2 倍；能量守恒条件为只有保守内力做功。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{9.2}（教材 §9-4 例 1）弹簧振子的动能 $E_{\mathrm{k}}$ 与位移 $x$ 的关系如图 9-15 所示，如果其最大动能为 $E_{\mathrm{k,max}}=32\,\mathrm{J}$，弹簧振子质量为 $m=1\,\mathrm{kg}$，则弹簧振子的角频率 $\omega$ 是多少？
+
+\sol 由动能—位移曲线可知，曲线与 $x$ 轴交于 $x=\pm2\,\mathrm{m}$，即振幅
+\[
+A=2\,\mathrm{m}.
+\]
+在平衡位置 $x=0$ 处势能为零，动能最大，且等于系统总能量：
+\[
+E_{\mathrm{k,max}}=\frac12mv_{\max}^2=\frac12m(\omega A)^2.
+\]
+故
+\[
+\omega=\sqrt{\frac{2E_{\mathrm{k,max}}}{mA^2}}
+=\sqrt{\frac{2\times32}{1\times2^2}}
+=\sqrt{16}=4\,\mathrm{rad\cdot s^{-1}}.
+\]
+（曲线方程 $E_{\mathrm{k}}=E-\dfrac12kx^2=32-8x^2$，为开口向下的抛物线。）
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,x=0.95cm,y=0.055cm]
+  \draw[->] (-2.6,0) -- (2.8,0) node[right] {$x/\mathrm{m}$};
+  \draw[->] (0,-2) -- (0,36) node[above] {$E_{\mathrm{k}}/\mathrm{J}$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (-2,0) {$-2$};
+  \node[below] at (2,0) {$2$};
+  \node[left] at (0,10) {$10$};
+  \node[left] at (0,20) {$20$};
+  \node[left] at (0,30) {$30$};
+  \draw[thick,blue!70!black,domain=-2:2,samples=80] plot (\x,{32-8*\x*\x});
+  \draw[dashed] (0,32) -- (2,0);
+\end{tikzpicture}
+\figcaption{图 9-15\quad 弹簧振子的 $E_{\mathrm{k}}$-$x$ 关系}
+\end{center}
+
+\exa{9.3}（教材 §9-4 例 2）如图 9-16 所示，轻质弹簧的弹性系数为 $k$，一端固定在墙上，另一端连接质量为 $m'$ 的容器。容器可在光滑水平面上运动；当弹簧处于原长时容器位于点 $O$。现使容器自点 $O$ 左端 $l$ 处从静止开始运动，每经过点 $O$ 一次时，从上方滴管中滴入一滴质量为 $m$ 的油滴。当容器被滴入 $n$ 滴油滴后，问：（1）容器运动到离点 $O$ 的最远距离 $A$ 是多少？（2）容器运动到被滴入 $n+1$ 滴油滴的时间 $t$ 是多少？
+
+\sol （1）容器、弹簧与油滴系统在水平方向不受外力，水平方向动量守恒。容器第一次到达点 $O$（弹簧原长、弹性势能为零）时，由机械能守恒，其动能等于初始弹性势能：
+\[
+\frac12m'v_0^2=\frac12kl^2.
+\]
+在点 $O$ 滴入油滴时，油滴水平初速度为零，由动量守恒，第 $n$ 滴油滴入后系统（总质量 $m'+nm$）的速度 $v_n$ 满足
+\[
+m'v_0=(m'+nm)v_n
+\quad\Longrightarrow\quad
+v_n=\frac{m'v_0}{m'+nm}.
+\]
+第 $n$ 滴入后系统继续振动，到达最远处时速度为零，动能全部转化为弹性势能：
+\[
+\frac12kA^2=\frac12(m'+nm)v_n^2.
+\]
+将 $v_n$ 代入并用 $v_0=l\sqrt{k/m'}$：
+\[
+A=v_n\sqrt{\frac{m'+nm}{k}}
+=\frac{m'v_0}{\sqrt{k(m'+nm)}}
+=l\sqrt{\frac{m'}{m'+nm}}.
+\]
+
+（2）第 $n$ 滴油滴入容器后（尚未滴入第 $n+1$ 滴），系统质量保持为 $m'+nm$，从点 $O$ 运动到另一侧最远处再回到点 $O$ 恰好经历半个周期；第 $n+1$ 滴是在系统再次经过点 $O$ 时滴入的，故
+\[
+t=\frac T2
+=\frac12\cdot2\pi\sqrt{\frac{m'+nm}{k}}
+=\pi\sqrt{\frac{m'+nm}{k}}.
+\]
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) -- (0,2.8);
+  \draw[thick,blue!70!black,decorate,decoration={zigzag,segment length=4pt,amplitude=2.5pt}] (0.15,1.65) -- (1.45,1.65);
+  \node[above] at (0.8,1.72) {$k$};
+  \draw[thick] (1.45,1.65) -- (2.3,1.65);
+  \fill[gray!20] (2.3,1.3) rectangle (3.5,2.05);
+  \draw[thick] (2.3,1.3) rectangle (3.5,2.05);
+  \node at (2.9,1.67) {$m'$};
+  \node[below] at (1.35,1.25) {$l$};
+  \draw[<->] (0.15,0.65) -- (2.3,0.65);
+  \node[below] at (1.2,0.62) {$l$};
+  \node[below] at (3.5,1.25) {$O$};
+  \draw[dashed] (3.5,1.25) -- (3.5,2.9);
+  \foreach \x in {2.9,3.06,3.22} \draw[thick,blue!60!black] (\x,2.7) -- (\x+0.12,2.7);
+  \foreach \y in {2.55,2.4} \draw[thick,blue!60!black] (3.05,\y) -- (3.18,\y);
+\end{tikzpicture}
+\figcaption{图 9-16\quad 弹簧容器与油滴}
+\end{center}
+
+\subsection*{课件习题}
+
+\xitic{课9-S3}（课件 9-1 课堂单选）当质点以频率 $\nu$ 作简谐振动时，它的动能的变化频率为（\quad）。
+\par\noindent （A）$\nu$\qquad（B）$2\nu$\qquad（C）$\nu/2$\qquad（D）$4\nu$
+
+\sol 答案：B。简谐振动的动能
+\[
+E_{\mathrm k}=\frac12mv^{2}
+=\frac12m\omega^{2}A^{2}\sin^{2}(\omega t+\varphi)
+=\frac14m\omega^{2}A^{2}\left[1-\cos2(\omega t+\varphi)\right].
+\]
+动能随时间变化的部分为 $\cos(2\omega t+2\varphi)$，其角频率为 $2\omega$，频率为
+\[
+\nu_{E_{\mathrm k}}=\frac{2\omega}{2\pi}=2\nu .
+\]
+即动能的变化频率是振动频率的 2 倍，动能的变化周期为振动周期的一半 $T/2$。同理，势能变化频率也为 $2\nu$。选项 A 把动能变化频率与振动频率混同。
+
+\section{知识点 8：两个同方向同频率简谐振动的合成}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 设两同方向、同频率简谐振动 $x_1=A_1\cos(\omega t+\varphi_1)$，$x_2=A_2\cos(\omega t+\varphi_2)$，合位移 $x=x_1+x_2$ 仍是同频率简谐振动 $x=A\cos(\omega t+\varphi)$。
+  \item 合振幅：
+  \[
+  A=\sqrt{A_1^2+A_2^2+2A_1A_2\cos(\varphi_2-\varphi_1)}\qquad(\text{式 }9\text{-}23).
+  \]
+  \item 合振动初相：
+  \[
+  \tan\varphi=\frac{A_1\sin\varphi_1+A_2\sin\varphi_2}{A_1\cos\varphi_1+A_2\cos\varphi_2}\qquad(\text{式 }9\text{-}24),
+  \]
+  象限由分子、分母符号确定。
+  \item 同相（$\varphi_2-\varphi_1=2k\pi$）：$A=A_1+A_2$（式 9-25），振动加强；反相（$\varphi_2-\varphi_1=(2k+1)\pi$）：$A=|A_1-A_2|$（式 9-26），振动减弱。
+  \item 一般 $|A_1-A_2|\le A\le A_1+A_2$；合成用旋转矢量平行四边形法则最直观。
+  \item 易错点：合振幅一般不等于两振幅直接相加；由 $\tan\varphi$ 求初相须结合旋转矢量（或分量符号）判断象限。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件习题}
+
+\xitic{课9-13}（补充习题第 13 题）两个同频率简谐运动 1 和 2 的振动曲线如图所示，求：（1）两简谐运动的运动方程 $x_1$ 和 $x_2$；（2）在同一图中画出两简谐运动的旋转矢量，并比较两振动的相位关系；（3）若两简谐运动叠加，求合振动的运动方程。
+
+\begin{center}
+\includegraphics[width=0.55\linewidth]{figures/ch09/ch09_xiti13_xt.jpg}
+\figcaption{补充习题第 13 题图}
+\end{center}
+
+\sol （1）由图，两振动的振幅均为 $A_1=A_2=10\times10^{-2}\,\mathrm{m}=0.10\,\mathrm{m}$；曲线 1 相邻两次正向过零点（或相邻同相状态）间隔为 $2.0\,\mathrm{s}$，故周期 $T=2.0\,\mathrm{s}$，两振动同频率，
+\[
+\omega=\frac{2\pi}{T}=\frac{2\pi}{2.0}=\pi\,\mathrm{rad\cdot s^{-1}}.
+\]
+曲线 1（实线）：$t=0$ 时 $x_1=0$ 且向 $+x$ 方向运动（上升），故 $\varphi_1=-\dfrac{\pi}{2}$，
+\[
+x_1=0.10\cos\left(\pi t-\frac{\pi}{2}\right)
+=0.10\sin(\pi t)\quad(\mathrm{m}).
+\]
+曲线 2（虚线）：$t=0$ 时 $x_2=5\times10^{-2}\,\mathrm{m}=\dfrac{A_2}{2}$ 且向 $-x$ 方向运动（下降），故 $\cos\varphi_2=\dfrac12$、$\sin\varphi_2>0$，取 $\varphi_2=\dfrac{\pi}{3}$，
+\[
+x_2=0.10\cos\left(\pi t+\frac{\pi}{3}\right)\quad(\mathrm{m}).
+\]
+检验曲线 2：相位 $\pi t+\pi/3=\pi$ 即 $t=2/3\,\mathrm{s}$ 时达负向最大；$t=7/6\approx1.17\,\mathrm{s}$ 时过零上升；$t=5/3\approx1.67\,\mathrm{s}$ 时达正向最大，与图中虚线相符。
+
+（2）$t=0$ 时两旋转矢量如图所示：$\boldsymbol{A}_1$ 沿 $-y$ 方向（$\varphi_1=-\pi/2$），$\boldsymbol{A}_2$ 在第一象限与 $x$ 轴成 $\varphi_2=\pi/3$。相位差
+\[
+\Delta\varphi=\varphi_2-\varphi_1
+=\frac{\pi}{3}-\left(-\frac{\pi}{2}\right)
+=\frac{5\pi}{6}<\pi .
+\]
+故振动 2 比振动 1 超前 $\dfrac{5\pi}{6}$（或振动 1 比振动 2 落后 $\dfrac{5\pi}{6}$，也等价于振动 1 比振动 2 超前 $\dfrac{7\pi}{6}$）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=1.0]
+  \draw[->] (-1.5,0) -- (1.6,0) node[right] {$x$};
+  \draw[->] (0,-1.5) -- (0,1.5) node[above] {$y$};
+  \draw[dashed,gray] (0,0) circle (1.2);
+  \draw[->,thick,blue!70!black] (0,0) -- (-90:1.2) node[below] {$\boldsymbol{A}_1$};
+  \draw[->,thick,red!70!black] (0,0) -- (60:1.2) node[above right] {$\boldsymbol{A}_2$};
+  \draw[->] (-90:0.55) arc[start angle=-90,end angle=60,radius=0.55];
+  \node at (-20:0.82) {\scriptsize $\frac{5\pi}{6}$};
+\end{tikzpicture}
+\figcaption{$t=0$ 时两振动的旋转矢量及相位差}
+\end{center}
+
+（3）两振动同方向、同频率、等振幅，合振幅
+\[
+A=\sqrt{A_1^{2}+A_2^{2}+2A_1A_2\cos\Delta\varphi}
+=\sqrt{0.10^{2}+0.10^{2}+2\times0.10^{2}\cos\frac{5\pi}{6}}
+\]
+\[
+=\sqrt{0.02+0.02\times\left(-\frac{\sqrt3}{2}\right)}
+=\sqrt{0.02-0.01732}
+\approx0.0518\,\mathrm{m}.
+\]
+合振动初相
+\[
+\tan\varphi
+=\frac{A_1\sin\varphi_1+A_2\sin\varphi_2}{A_1\cos\varphi_1+A_2\cos\varphi_2}
+=\frac{0.10\times(-1)+0.10\times\frac{\sqrt3}{2}}{0+0.10\times\frac12}
+=\frac{-1+\frac{\sqrt3}{2}}{\frac12}
+\approx-0.268 .
+\]
+合矢量 $x$ 分量为正、$y$ 分量为负，在第四象限，故
+\[
+\varphi\approx-0.262\,\mathrm{rad}=-\frac{\pi}{12}.
+\]
+合振动方程
+\[
+x=x_1+x_2
+=0.0518\cos\left(\pi t-\frac{\pi}{12}\right)\quad(\mathrm{m}).
+\]
+也可由和差化积直接得到：
+\[
+x_1+x_2
+=0.10\left[\cos\left(\pi t-\frac{\pi}{2}\right)+\cos\left(\pi t+\frac{\pi}{3}\right)\right]
+=0.20\cos\frac{5\pi}{12}\cos\left(\pi t-\frac{\pi}{12}\right),
+\]
+其中 $0.20\cos\dfrac{5\pi}{12}=0.20\times0.2588\approx0.0518\,\mathrm{m}$，结果相同。
+
+\subsection*{作业题}
+
+\xiti{9-31}\hwtag 已知两同方向同频率的简谐振动的运动方程分别为 $x_1=0.05\cos(10t+0.75\pi)$，$x_2=0.06\cos(10t+0.25\pi)$，式中 $x_1$、$x_2$ 的单位为 $\mathrm{m}$，$t$ 的单位为 $\mathrm{s}$。求：（1）合振动的振幅及初相；（2）若有另一同方向同频率的简谐振动 $x_3=0.07\cos(10t+\varphi_3)$，式中 $x_3$ 的单位为 $\mathrm{m}$，$t$ 的单位为 $\mathrm{s}$，则 $\varphi_3$ 为多少时，$x_1+x_3$ 的振幅最大？又 $\varphi_3$ 为多少时，$x_2+x_3$ 的振幅最小？（补充习题第 12 题与此题完全相同，并入本题，不另立课件题号。）
+
+\analysis 本题是“同方向、同频率简谐振动合成”的直接应用。解题路径：先比较两分振动的相位差 $\Delta\varphi=\varphi_2-\varphi_1$，用式（9-23）求合振幅；再用式（9-24）或旋转矢量图求合初相（注意象限）。第（2）问利用合成加强/减弱的条件：同相时合振幅最大，反相时合振幅最小。作业题须特别注意：$\varphi_3$ 的通解要写成 $2k\pi$ 的形式，不能漏掉周期 $2\pi$ 的整数倍。
+
+\sol （1）两分振动的振幅和初相分别为
+\[
+A_1=0.05\,\mathrm{m},\quad \varphi_1=0.75\pi=\frac{3\pi}{4};\qquad
+A_2=0.06\,\mathrm{m},\quad \varphi_2=0.25\pi=\frac{\pi}{4}.
+\]
+相位差
+\[
+\Delta\varphi=\varphi_2-\varphi_1
+=\frac{\pi}{4}-\frac{3\pi}{4}=-\frac{\pi}{2}.
+\]
+合振幅由式（9-23）：
+\begin{align*}
+A&=\sqrt{A_1^2+A_2^2+2A_1A_2\cos\Delta\varphi}
+=\sqrt{0.05^2+0.06^2+0}\\
+&=\sqrt{0.0061}
+\approx0.0781\,\mathrm{m}\approx0.078\,\mathrm{m}.
+\end{align*}
+
+求合初相。计算两分振动在 $t=0$ 时刻的旋转矢量投影分量：
+\begin{align*}
+A_1\cos\varphi_1&=0.05\cos135^\circ=-0.03536\,\mathrm{m},\\
+A_1\sin\varphi_1&=0.05\sin135^\circ=+0.03536\,\mathrm{m},\\
+A_2\cos\varphi_2&=0.06\cos45^\circ=+0.04243\,\mathrm{m},\\
+A_2\sin\varphi_2&=0.06\sin45^\circ=+0.04243\,\mathrm{m}.
+\end{align*}
+合分量
+\[
+A\cos\varphi=0.00707\,\mathrm{m},\qquad
+A\sin\varphi=0.07778\,\mathrm{m}.
+\]
+两者均为正，合矢量在第一象限：
+\[
+\tan\varphi=\frac{0.07778}{0.00707}\approx11.0,
+\qquad
+\varphi\approx1.48\,\mathrm{rad}\ (84.8^\circ).
+\]
+故合振动方程
+\[
+x=0.078\cos(10t+1.48)\quad(\mathrm{m}).
+\]
+
+（2）（i）$x_1+x_3$ 振幅最大：要求两振动同相，即
+\[
+\varphi_3-\varphi_1=2k\pi
+\quad\Longrightarrow\quad
+\varphi_3=\varphi_1+2k\pi=0.75\pi+2k\pi
+\quad(k=0,\pm1,\pm2,\cdots).
+\]
+
+（ii）$x_2+x_3$ 振幅最小：要求两振动反相，即
+\[
+\varphi_3-\varphi_2=(2k+1)\pi
+\]
+\[
+\varphi_3=\varphi_2+(2k+1)\pi=0.25\pi+(2k+1)\pi=1.25\pi+2k\pi
+\quad(k=0,\pm1,\pm2,\cdots).
+\]
+
+关键结论与易错点：合振幅 $A=0.078\,\mathrm{m}$，合初相 $\varphi=1.48\,\mathrm{rad}$；$x_1+x_3$ 振幅最大的条件为 $\varphi_3=0.75\pi+2k\pi$，$x_2+x_3$ 振幅最小的条件为 $\varphi_3=1.25\pi+2k\pi$。易错点：（1）此处 $\Delta\varphi=-\pi/2$，$\cos\Delta\varphi=0$，合振幅为 $\sqrt{A_1^2+A_2^2}$ 而非 $A_1+A_2$；（2）由 $\tan\varphi$ 求初相时不可只写 $\arctan11.0\approx1.48$ 而忽略象限，本题恰在第一象限；（3）第（2）问的相位条件必须写含 $2k\pi$ 的通解，并注意 $1.25\pi+2k\pi$ 与 $-0.75\pi+2k\pi$ 表示同一组相位。
+
+\section{知识点 9：两个相互垂直同频率简谐振动的合成}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 两相互垂直同频率简谐振动：$x=A_1\cos(\omega t+\varphi_1)$，$y=A_2\cos(\omega t+\varphi_2)$（质点同时参与两方向振动）。
+  \item 消去 $t$ 得轨迹方程（一般为斜椭圆）：
+  \[
+  \frac{x^2}{A_1^2}+\frac{y^2}{A_2^2}
+  -\frac{2xy}{A_1A_2}\cos(\varphi_2-\varphi_1)
+  =\sin^2(\varphi_2-\varphi_1)\qquad(\text{式 }9\text{-}27).
+  \]
+  \item $\Delta\varphi=0$ 或 $\pi$：轨迹为过原点的直线 $y=\pm\dfrac{A_2}{A_1}x$；
+  \item $\Delta\varphi=\pm\dfrac{\pi}{2}$：轨迹为正椭圆 $\dfrac{x^2}{A_1^2}+\dfrac{y^2}{A_2^2}=1$；若 $A_1=A_2$ 则为圆 $x^2+y^2=A^2$。
+  \item 其他相位差时为斜椭圆：$0<\Delta\varphi<\pi$ 为右旋（顺时针）椭圆；$\pi<\Delta\varphi<2\pi$ 为左旋（逆时针）椭圆（旋向由 $\sin\Delta\varphi$ 符号决定）。
+  \item 利用旋转矢量或分点作图可描绘合成轨迹（如图 9-19）。
+  \item 易错点：轨迹形状由振幅比与相位差共同决定；消去 $t$ 时注意保留相位差；一般情形下合运动不是简谐振动，而是沿椭圆（或直线、圆）的运动。
+\end{itemize}
+\end{keypoints}
+
+\section{知识点 10：两个同方向不同频率简谐振动的合成\quad 拍}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 两个同方向、频率相近（$|\nu_2-\nu_1|\ll\nu_1+\nu_2$）、振幅相同（$A_1=A_2$）的简谐振动合成：
+  \[
+  x=\left(2A_1\cos2\pi\frac{\nu_2-\nu_1}{2}t\right)
+  \cos2\pi\frac{\nu_2+\nu_1}{2}t\qquad(\text{式 }9\text{-}29).
+  \]
+  \item 合振动可看成频率为平均频率 $\bar\nu=\dfrac{\nu_1+\nu_2}{2}$、振幅按 $\left|2A_1\cos2\pi\dfrac{\nu_2-\nu_1}{2}t\right|$ 缓慢周期性变化的振动；振幅在 $0\sim2A_1$ 间变化，时强时弱，这种现象称为拍。
+  \item 拍频（合振幅变化的频率）：
+  \[
+  \nu=|\nu_2-\nu_1|\qquad(\text{式 }9\text{-}30),
+  \]
+  拍的周期 $T=\dfrac{1}{|\nu_2-\nu_1|}$。
+  \item 旋转矢量解释：$\boldsymbol{A}_1$、$\boldsymbol{A}_2$ 相对角速度为 $|\omega_2-\omega_1|$；方向一致时合振幅最大，反向时最小，相邻两次同向时间间隔为拍周期。
+  \item 应用：已知一音叉频率，由拍频测定另一频率（测声学、无线电频率）。
+  \item 易错点：拍频等于两频率之差，不是差的一半；拍现象只在两频率之差远小于其平均频率时明显；合振幅绝对值变化的周期才是拍周期。
+\end{itemize}
+\end{keypoints}
+
+\section{知识点 11：两个相互垂直不同频率简谐振动的合成\quad 李萨如图形}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 质点同时参与两个相互垂直、频率不同的简谐振动：$x=A_1\cos(\omega_x t+\varphi_x)$，$y=A_2\cos(\omega_y t+\varphi_y)$。
+  \item 当两频率之比 $\dfrac{\omega_x}{\omega_y}$（或 $\dfrac{\nu_x}{\nu_y}$）为有理数时，经过一个公共周期后质点回到初始状态，轨迹稳定而封闭，这种图形称为李萨如图形；若频率比为无理数，轨迹不闭合，经过足够长时间将密集地充满所在矩形区域。
+  \item 图形拓扑特征与频率比有关。若图形上边（或下边）的极值切点数为 $n_x$，左边（或右边）的极值切点数为 $n_y$，则
+  \[
+  \frac{n_x}{n_y}=\frac{\omega_y}{\omega_x}=\frac{\nu_y}{\nu_x}.
+  \]
+  即沿水平方向数的切点数与沿竖直方向数的切点数之比，等于另一方向频率之比（化为最简整数比）。
+  \item 图形形状还与振幅比 $A_1/A_2$ 及初相差 $\varphi_y-\varphi_x$ 有关；频率比相同时，改变初相差会使图形在矩形框内"变形"或改变绕行方向，但切点数之比不变。
+  \item 应用：示波器“李萨如图形法”测频率。将待测信号与已知频率的标准信号分别输入 $x$、$y$ 通道，由稳定图形的切点数比即可求出待测频率。
+  \item 易错点：切点数只数一条边（上边或左边）上的切点，不把上下（或左右）两边相加；要先把 $n_x/n_y$ 化成最简整数比再代入 $\nu_y/\nu_x$。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件习题}
+
+\xitic{课9-S8}（课件 5 振动的合成 课堂单选）双通道示波器的两个通道上分别输入了一定频率的正弦信号，图示为屏幕上显示的李萨如图。已知 $x$ 通道的信号频率为 $100\,\mathrm{Hz}$，则 $y$ 通道的信号频率为（\quad）。
+\par\noindent （A）$133\,\mathrm{Hz}$\qquad（B）$100\,\mathrm{Hz}$\qquad（C）$75\,\mathrm{Hz}$\qquad（D）$33\,\mathrm{Hz}$
+
+\begin{center}
+\includegraphics[width=0.35\linewidth]{figures/ch09/ch09_S8_lissajous.jpg}
+\figcaption{课 9-S8 的李萨如图形}
+\end{center}
+
+\sol 答案：C。由图形数切点：上边（或下边）有 3 个极值切点，左边（或右边）有 4 个极值切点，故
+\[
+\frac{n_x}{n_y}=\frac{3}{4}.
+\]
+由李萨如图形的频率关系
+\[
+\frac{n_x}{n_y}=\frac{\nu_y}{\nu_x}
+\quad\Longrightarrow\quad
+\nu_y=\frac34\nu_x=\frac34\times100\,\mathrm{Hz}=75\,\mathrm{Hz}.
+\]
+即 $y$ 通道频率为 $75\,\mathrm{Hz}$，选 C。（也可由图形沿水平方向有 3 个“波腹”、竖直方向有 4 个“波腹”理解：$\nu_y/\nu_x=3/4$。）
+
+\section{知识点 12：阻尼振动\quad 受迫振动\quad 共振}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item 阻尼振动：在恢复力和阻力共同作用下的振动。阻力随速度较小时取 $F_{\mathrm r}=-\gamma v=-\gamma\dfrac{\mathrm dx}{\mathrm dt}$（$\gamma$ 为阻力系数），运动方程为
+  \[
+  m\frac{\mathrm d^2x}{\mathrm dt^2}=-kx-\gamma\frac{\mathrm dx}{\mathrm dt}
+  \quad\Longrightarrow\quad
+  \frac{\mathrm d^2x}{\mathrm dt^2}+2\beta\frac{\mathrm dx}{\mathrm dt}+\omega_0^2x=0,
+  \]
+  其中 $\beta=\dfrac{\gamma}{2m}$ 为阻尼因子（课件 9-6 记作 $\delta=\dfrac{C}{2m}$），$\omega_0=\sqrt{\dfrac km}$ 为固有角频率。
+  \item 欠阻尼（$\beta<\omega_0$）：
+  \[
+  x=A_0\mathrm e^{-\beta t}\cos(\omega' t+\varphi_0'),\qquad
+  \omega'=\sqrt{\omega_0^2-\beta^2},
+  \]
+  \[
+  T'=\frac{2\pi}{\omega'}=\frac{2\pi}{\sqrt{\omega_0^2-\beta^2}}>\frac{2\pi}{\omega_0}.
+  \]
+  振幅按指数规律衰减，振动变慢，称为准周期减幅振动。
+  \item 临界阻尼（$\beta=\omega_0$）：系统不振动，在最短时间内回到平衡位置并静止。过阻尼（$\beta>\omega_0$）：系统不再振动，位移按两个指数衰减项缓慢趋于零，回到平衡位置所需时间比临界阻尼长。
+  \item 受迫振动：系统在周期性驱动力 $F=F_0\cos\omega t$（$\omega$ 为驱动角频率）持续作用下的振动。方程
+  \[
+  \frac{\mathrm d^2x}{\mathrm dt^2}+2\beta\frac{\mathrm dx}{\mathrm dt}+\omega_0^2x
+  =f_0\cos\omega t,\qquad f_0=\frac{F_0}{m}.
+  \]
+  经过足够长时间后，暂态项 $A_0\mathrm e^{-\beta t}\cos(\omega' t+\varphi_0')$ 衰减，达到稳态
+  \[
+  x=A\cos(\omega t+\psi),\qquad
+  A=\frac{f_0}{\sqrt{(\omega_0^2-\omega^2)^2+4\beta^2\omega^2}},\qquad
+  \tan\psi=\frac{-2\beta\omega}{\omega_0^2-\omega^2}.
+  \]
+  稳态受迫振动的频率等于驱动力频率 $\omega$，与系统固有频率 $\omega_0$ 无关；振幅 $A$ 随驱动频率而变。
+  \item 共振：当驱动角频率等于共振角频率
+  \[
+  \omega_{\mathrm r}=\sqrt{\omega_0^2-2\beta^2}
+  \]
+  时，稳态振幅达到最大值
+  \[
+  A_{\mathrm r}=\frac{f_0}{2\beta\sqrt{\omega_0^2-\beta^2}}.
+  \]
+  阻尼越小，共振曲线越尖锐，$\omega_{\mathrm r}$ 越接近 $\omega_0$，$A_{\mathrm r}$ 越大；$\beta\to0$ 时 $\omega_{\mathrm r}\to\omega_0$，振幅趋于无穷（理想共振）。
+  \item 共振的应用与防止：收音机调谐、乐器共鸣、共振法测固有频率等利用共振；桥梁、机器、建筑设计中应避免驱动力频率接近固有频率，或加大阻尼、改变系统固有频率以防共振破坏（如塔科马海峡大桥风致振动、虎门大桥异常抖动）。
+  \item 易错点：阻尼并非越大越好，过阻尼回到平衡位置反而更慢，临界阻尼最快；受迫振动稳态频率等于驱动频率而不是固有频率；共振时速度与驱动力同相（$\psi=-\pi/2$），位移落后驱动力 $\pi/2$。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{课件例题}
+
+\exac{9.3}（课件 9-6 例）有一单摆在空气（室温为 $20^\circ\mathrm C$）中来回摆动。摆线长 $l=1.0\,\mathrm m$，摆锤是半径 $r=5.0\times10^{-3}\,\mathrm m$ 的铅球。求：（1）摆动周期；（2）振幅减小 $10\%$ 所需的时间；（3）能量减小 $10\%$ 所需的时间；（4）从以上所得结果说明空气的粘性对单摆周期、振幅和能量的影响。（已知铅球密度为 $\rho=2.65\times10^{3}\,\mathrm{kg\cdot m^{-3}}$，$20^\circ\mathrm C$ 时空气的粘度 $\eta=1.78\times10^{-5}\,\mathrm{Pa\cdot s}$。）
+
+\sol （1）无阻尼单摆的固有角频率
+\[
+\omega_0=\sqrt{\frac gl}=\sqrt{\frac{9.8}{1.0}}=3.13\,\mathrm{s^{-1}}.
+\]
+摆锤质量
+\[
+m=\frac43\pi r^{3}\rho
+=\frac43\pi\times(5.0\times10^{-3})^{3}\times2.65\times10^{3}
+\approx1.39\times10^{-3}\,\mathrm{kg}.
+\]
+空气阻力用斯托克斯公式 $F_{\mathrm r}=-6\pi\eta rv=-Cv$，阻力系数
+\[
+C=6\pi\eta r.
+\]
+阻尼因子
+\[
+\delta=\frac{C}{2m}
+=\frac{6\pi\eta r}{2\cdot\frac43\pi r^{3}\rho}
+=\frac{9\eta}{4r^{2}\rho}
+=\frac{9\times1.78\times10^{-5}}
+{4\times(5.0\times10^{-3})^{2}\times2.65\times10^{3}}
+\approx6.04\times10^{-4}\,\mathrm{s^{-1}}.
+\]
+因 $\delta\ll\omega_0$（$\delta^2\approx3.65\times10^{-7}\ll\omega_0^2=9.8$），
+\[
+T=\frac{2\pi}{\sqrt{\omega_0^2-\delta^2}}
+\approx\frac{2\pi}{\omega_0}
+=2\pi\sqrt{\frac lg}
+\approx2.01\,\mathrm s\approx2.0\,\mathrm s .
+\]
+
+（2）有阻尼时振幅 $A'=A\mathrm e^{-\delta t}$。令 $A'=0.9A$：
+\[
+0.9A=A\mathrm e^{-\delta t_1}
+\quad\Longrightarrow\quad
+t_1=\frac{\ln(1/0.9)}{\delta}
+=\frac{0.1054}{6.04\times10^{-4}}
+\approx174\,\mathrm s\approx2.9\,\mathrm{min}\approx3\,\mathrm{min}.
+\]
+
+（3）能量与振幅平方成正比：$E'\propto A'^{2}$，
+\[
+\frac{E'}{E}=\left(\frac{A'}{A}\right)^{2}=\mathrm e^{-2\delta t}.
+\]
+令 $E'=0.9E$：
+\[
+0.9=\mathrm e^{-2\delta t_2}
+\quad\Longrightarrow\quad
+t_2=\frac{\ln(1/0.9)}{2\delta}
+\approx87\,\mathrm s\approx1.5\,\mathrm{min}.
+\]
+
+（4）由以上结果：$\delta/\omega_0\approx1.9\times10^{-4}$，$\delta^2/\omega_0^2\approx3.7\times10^{-8}$，空气粘性对单摆周期的影响微乎其微，周期仍近似为 $2\pi\sqrt{l/g}\approx2.0\,\mathrm s$；但阻尼使振幅按 $\mathrm e^{-\delta t}$ 指数衰减，使能量按 $\mathrm e^{-2\delta t}$ 指数衰减（因 $E\propto A^2$），能量减小的相对速率是振幅减小速率的两倍，故能量减小 $10\%$ 所需时间（约 $87\,\mathrm s$）约为振幅减小 $10\%$ 所需时间（约 $174\,\mathrm s$）的一半。室温下空气粘性很小，单摆可以持续摆动较长时间，但振幅和能量会缓慢衰减。
+
+\subsection*{课件习题}
+
+\xitic{课9-S7}（课件 6 阻尼振动和受迫振动 课堂单选）对一个简谐振子系统施加阻尼，使其停止运动。若想使其尽快停止，则所加阻尼越大越好。这种说法是（\quad）。
+\par\noindent （A）正确的\qquad（B）错误的
+
+\sol 答案：B（错误）。阻尼较小时（欠阻尼），振幅按 $\mathrm e^{-\beta t}$ 衰减，增大阻尼 $\beta$ 可使振幅衰减加快；但当阻尼增大到过阻尼（$\beta>\omega_0$）时，系统不再振动，位移由两个指数衰减项组成，其中衰减较慢的一项时间常数为 $\dfrac{1}{\beta-\sqrt{\beta^2-\omega_0^2}}$，$\beta$ 越大该时间常数越大，回到平衡位置越慢。临界阻尼（$\beta=\omega_0$）时系统在不发生振动的情况下回到平衡位置并静止，所需时间最短。因此并非阻尼越大越好，应使阻尼恰为临界阻尼（或略小于临界阻尼且接近临界阻尼），才能使系统尽快停止。
+
+\section{知识点 13：电磁振荡}
+\begin{keypoints}
+\begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
+  \item LC 电磁振荡电路：由电容 $C$ 与自感 $L$ 组成的无阻尼自由振荡电路；电容充电后与线圈接通，电荷、电流以及电场能、磁场能周期性相互转化。
+  \item 无阻尼自由电磁振荡方程：
+  \[
+  \frac{\mathrm{d}^2q}{\mathrm{d}t^2}=-\frac{1}{LC}q\qquad(\text{式 }9\text{-}40),
+  \]
+  与简谐振动微分方程形式相同。令 $\omega^2=\dfrac{1}{LC}$，解为
+  \[
+  q=Q_0\cos(\omega t+\varphi)\qquad(\text{式 }9\text{-}41),
+  \]
+  其中 $Q_0$ 为电荷振幅，$\varphi$ 为初相，由初始条件决定。
+  \item 振荡频率与周期：
+  \[
+  \nu=\frac{\omega}{2\pi}=\frac{1}{2\pi\sqrt{LC}},\qquad
+  T=2\pi\sqrt{LC}\qquad(\text{式 }9\text{-}42).
+  \]
+  \item 电流：
+  \[
+  i=\frac{\mathrm{d}q}{\mathrm{d}t}
+  =-\omega Q_0\sin(\omega t+\varphi)
+  =I_0\cos\left(\omega t+\varphi+\frac{\pi}{2}\right)\qquad(\text{式 }9\text{-}43),
+  \]
+  其中 $I_0=\omega Q_0$ 为电流振幅；电流相位比电荷超前 $\dfrac{\pi}{2}$（电荷最大时电流为零，电流最大时电荷为零）。
+  \item 能量：
+  \[
+  W_{\mathrm{e}}=\frac{q^2}{2C}
+  =\frac{Q_0^2}{2C}\cos^2(\omega t+\varphi)\qquad(\text{式 }9\text{-}44),
+  \]
+  \[
+  W_{\mathrm{m}}=\frac12Li^2
+  =\frac{Q_0^2}{2C}\sin^2(\omega t+\varphi)\qquad(\text{式 }9\text{-}45),
+  \]
+  \[
+  W_{\text{总}}=W_{\mathrm{e}}+W_{\mathrm{m}}
+  =\frac{Q_0^2}{2C}=\frac12LI_0^2\qquad(\text{式 }9\text{-}46),
+  \]
+  总能量守恒；电场能与磁场能均以 $2\omega$（周期 $T/2$）变化，此消彼长。
+  \item 与弹簧振子类比：$q\leftrightarrow x$，$i\leftrightarrow v$，$L\leftrightarrow m$，$\dfrac1C\leftrightarrow k$，$\dfrac{Q_0^2}{2C}\leftrightarrow\dfrac12kA^2$，$\dfrac12LI_0^2\leftrightarrow\dfrac12mv_{\max}^2$。
+  \item 适用条件：电路电阻为零、无外部电动势、无电磁辐射损耗（理想 LC 电路）。
+  \item 易错点：$I_0=\omega Q_0$ 与 $Q_0=CU_0$、$\omega=1/\sqrt{LC}$ 的联用；电场能最大时磁场能为零，反之亦然；总能量与 $Q_0^2$ 成正比。
+\end{itemize}
+\end{keypoints}
+
+\subsection*{教材例题}
+
+\exa{9.4}（教材 §9-7 例；课件 9-7 例，同一题只收一次）在 $LC$ 电路中，已知 $L=260\,\mu\mathrm{H}$，$C=120\,\mathrm{pF}$，初始时电容器两极板间的电势差 $U_0=1\,\mathrm{V}$，且电流为零。试求：（1）振荡频率；（2）最大电流；（3）电容器两极板间的电场能量随时间变化的关系；（4）自感线圈中的磁场能量随时间变化的关系；（5）试证明在任意时刻电场能量与磁场能量之和总是等于初始时的电场能量。
+
+\sol （1）由式（9-42）得振荡频率
+\[
+\nu=\frac{1}{2\pi\sqrt{LC}}.
+\]
+代入 $L=260\,\mu\mathrm{H}=2.60\times10^{-4}\,\mathrm{H}$，$C=120\,\mathrm{pF}=1.20\times10^{-10}\,\mathrm{F}$：
+\[
+\sqrt{LC}=\sqrt{2.60\times10^{-4}\times1.20\times10^{-10}}
+=\sqrt{3.12\times10^{-14}}
+\approx1.766\times10^{-7}\,\mathrm{s},
+\]
+\[
+\nu=\frac{1}{2\pi\times1.766\times10^{-7}}
+\approx9.01\times10^5\,\mathrm{Hz}.
+\]
+角频率 $\omega=2\pi\nu\approx5.66\times10^6\,\mathrm{rad\cdot s^{-1}}$。
+
+（2）$t=0$ 时 $i_0=0$，$q_0=Q_0=CU_0$，即初相 $\varphi=0$，故 $q=Q_0\cos\omega t$，且
+\[
+Q_0=CU_0=1.20\times10^{-10}\times1=1.20\times10^{-10}\,\mathrm{C}.
+\]
+最大电流
+\[
+I_0=\omega Q_0
+=2\pi\nu\,CU_0
+=U_0\sqrt{\frac CL}
+\]
+\[
+=1\times\sqrt{\frac{1.20\times10^{-10}}{2.60\times10^{-4}}}
+\approx6.79\times10^{-4}\,\mathrm{A}
+=0.679\,\mathrm{mA}.
+\]
+
+（3）电容器极板间的电场能量
+\[
+W_{\mathrm{e}}=\frac12CU^2
+=\frac12CU_0^2\cos^2\omega t
+=\left(6.0\times10^{-11}\,\mathrm{J}\right)\cos^2\omega t.
+\]
+其中 $\dfrac12CU_0^2=\dfrac12\times1.20\times10^{-10}\times1^2=6.0\times10^{-11}\,\mathrm{J}$。
+
+（4）线圈中的磁场能量
+\[
+W_{\mathrm{m}}=\frac12LI^2
+=\frac12LI_0^2\sin^2\omega t
+=\left(6.0\times10^{-11}\,\mathrm{J}\right)\sin^2\omega t.
+\]
+
+（5）由以上两式，任意时刻
+\[
+W_{\mathrm{e}}+W_{\mathrm{m}}
+=6.0\times10^{-11}\left(\cos^2\omega t+\sin^2\omega t\right)
+=6.0\times10^{-11}\,\mathrm{J}.
+\]
+而初始电场能量
+\[
+W_{\mathrm{e0}}=\frac12CU_0^2=6.0\times10^{-11}\,\mathrm{J},
+\qquad W_{\mathrm{m0}}=0.
+\]
+故任意时刻电场能量与磁场能量之和总等于初始电场能量，总能量守恒。
+
+\subsection*{课件习题}
+
+\xitic{课9-14}（补充习题第 14 题）用一个电容可在 $10.0\,\mathrm{pF}$ 到 $360.0\,\mathrm{pF}$ 范围内变化的电容器和一个自感线圈并联组成无线电收音机的调谐电路。（1）求该调谐电路可以接收的最大和最小频率之比是多少？（2）为了使调谐频率能在 $5.0\times10^{5}\,\mathrm{Hz}$ 和 $1.5\times10^{6}\,\mathrm{Hz}$ 的范围内，需在原电容器上并联一个多大电容？此电路选用的自感应为多大？
+
+\sol （1）$LC$ 调谐电路的振荡频率
+\[
+\nu=\frac{1}{2\pi\sqrt{LC}} .
+\]
+自感 $L$ 固定时 $\nu\propto C^{-1/2}$，故
+\[
+\frac{\nu_{\max}}{\nu_{\min}}
+=\sqrt{\frac{C_{\max}}{C_{\min}}}
+=\sqrt{\frac{360.0}{10.0}}
+=\sqrt{36}=6 .
+\]
+即可以接收的最大频率是最小频率的 6 倍。
+
+（2）要求调谐频率范围为 $5.0\times10^{5}\,\mathrm{Hz}$ 到 $1.5\times10^{6}\,\mathrm{Hz}$，频率比
+\[
+\frac{\nu_{\max}'}{\nu_{\min}'}=\frac{1.5\times10^{6}}{5.0\times10^{5}}=3 .
+\]
+由 $\nu\propto C^{-1/2}$，需要的电容比应为 $3^{2}=9$。设在原可变电容器上并联一个固定电容 $C_{\mathrm p}$，则总电容的最大、最小值分别为 $360.0\,\mathrm{pF}+C_{\mathrm p}$ 与 $10.0\,\mathrm{pF}+C_{\mathrm p}$，故
+\begin{align*}
+\frac{360.0+C_{\mathrm p}}{10.0+C_{\mathrm p}}&=9\\
+\Longrightarrow\quad 360.0+C_{\mathrm p}&=90.0+9C_{\mathrm p}\\
+\Longrightarrow\quad C_{\mathrm p}&=33.75\,\mathrm{pF}\approx33.8\,\mathrm{pF}.
+\end{align*}
+此时总电容最大值
+\[
+C_{\max}'=360.0+33.75=393.75\,\mathrm{pF}
+=3.9375\times10^{-10}\,\mathrm{F}.
+\]
+取最低调谐频率 $\nu_{\min}'=5.0\times10^{5}\,\mathrm{Hz}$ 对应 $C_{\max}'$，由 $\nu=\dfrac{1}{2\pi\sqrt{LC}}$ 得
+\begin{align*}
+L&=\frac{1}{(2\pi\nu_{\min}')^{2}C_{\max}'}\\
+&=\frac{1}{(2\pi\times5.0\times10^{5})^{2}\times3.9375\times10^{-10}}\\
+&\approx2.57\times10^{-4}\,\mathrm{H}=0.257\,\mathrm{mH}.
+\end{align*}
+检验：$C_{\min}'=10.0+33.75=43.75\,\mathrm{pF}$ 时
+\[
+\nu_{\max}'=\frac{1}{2\pi\sqrt{2.57\times10^{-4}\times4.375\times10^{-11}}}
+\approx1.5\times10^{6}\,\mathrm{Hz},
+\]
+满足要求。故需并联约 $33.8\,\mathrm{pF}$ 的电容，自感线圈的自感约为 $2.57\times10^{-4}\,\mathrm{H}$（$0.257\,\mathrm{mH}$）。
+
+\subsection*{作业题}
+
+\xiti{9-41}\hwtag 已知一振荡电路 $C=0.025\,\mu\mathrm{F}$，$L=1.015\,\mathrm{H}$，电路中的电阻可忽略不计，电容器上电荷的最大值为 $Q_0=2.5\times10^{-6}\,\mathrm{C}$。（1）写出电路接通后，电容器两极板间的电势差随时间而变化的方程和电路中电流随时间而变化的方程；（2）写出电场能量、磁场能量及总能量随时间而变化的方程；（3）求 $t_1=T/8$ 和 $t_2=T/4$ 时，电容器两极板间的电势差、电路中的电流、电场能、磁场能。
+
+\analysis 本题是 LC 无阻尼自由电磁振荡的综合题，对应机械振动中的“已知振幅、初始条件写运动方程，并求能量与特定位移处的速度、能量分配”。解题主线：由 $L$、$C$ 求 $\omega$ 与 $T$；由 $Q_0$（或 $U_0=Q_0/C$）和初始条件（电荷最大、电流为零）定初相；用电荷方程 $q=Q_0\cos\omega t$ 求导得电流 $i=\dot q$；再由 $W_{\mathrm{e}}=q^2/(2C)$、$W_{\mathrm{m}}=\frac12Li^2$ 计算能量。注意 $q$ 与 $U$ 同相，$i$ 比 $q$ 超前 $\pi/2$。
+
+\sol （1）$LC$ 振荡角频率
+\begin{align*}
+\omega&=\frac{1}{\sqrt{LC}}
+=\frac{1}{\sqrt{1.015\times0.025\times10^{-6}}}\\
+&=\frac{1}{\sqrt{2.5375\times10^{-8}}}
+\approx6.28\times10^3\,\mathrm{rad\cdot s^{-1}}
+\approx2000\pi\,\mathrm{rad\cdot s^{-1}},
+\end{align*}
+周期
+\[
+T=\frac{2\pi}{\omega}\approx1.00\times10^{-3}\,\mathrm{s}.
+\]
+初始时电荷最大、电流为零，取 $q=Q_0\cos\omega t$（$\varphi=0$），则
+\[
+U=\frac qC=\frac{Q_0}{C}\cos\omega t
+=\frac{2.5\times10^{-6}}{0.025\times10^{-6}}\cos\omega t
+=100\cos(2000\pi t)\quad(\mathrm{V}).
+\]
+电流
+\begin{align*}
+i&=\frac{\mathrm{d}q}{\mathrm{d}t}
+=-\omega Q_0\sin\omega t\\
+&=-6.28\times10^3\times2.5\times10^{-6}\sin(2000\pi t)
+\approx-1.57\times10^{-2}\sin(2000\pi t)\quad(\mathrm{A}).
+\end{align*}
+
+（2）电场能量
+\begin{align*}
+W_{\mathrm{e}}&=\frac{q^2}{2C}
+=\frac{Q_0^2}{2C}\cos^2\omega t\\
+&=\frac{(2.5\times10^{-6})^2}{2\times0.025\times10^{-6}}\cos^2\omega t
+=1.25\times10^{-4}\cos^2(2000\pi t)\quad(\mathrm{J}).
+\end{align*}
+磁场能量
+\[
+W_{\mathrm{m}}=\frac12Li^2
+=\frac12LI_0^2\sin^2\omega t
+=1.25\times10^{-4}\sin^2(2000\pi t)\quad(\mathrm{J}).
+\]
+总能量
+\[
+W=W_{\mathrm{e}}+W_{\mathrm{m}}
+=1.25\times10^{-4}\,\mathrm{J}=\text{常量}.
+\]
+
+（3）（i）$t_1=\dfrac T8$ 时，相位 $\omega t_1=\dfrac{2\pi}{T}\cdot\dfrac T8=\dfrac{\pi}{4}$：
+\[
+U_1=100\cos\frac{\pi}{4}\approx70.7\,\mathrm{V},
+\]
+\[
+i_1=-1.57\times10^{-2}\sin\frac{\pi}{4}
+\approx-1.11\times10^{-2}\,\mathrm{A},
+\]
+\[
+W_{\mathrm{e1}}=1.25\times10^{-4}\cos^2\frac{\pi}{4}
+=6.25\times10^{-5}\,\mathrm{J},\qquad
+W_{\mathrm{m1}}=6.25\times10^{-5}\,\mathrm{J}.
+\]
+
+（ii）$t_2=\dfrac T4$ 时，相位 $\omega t_2=\dfrac{\pi}{2}$：
+\[
+U_2=100\cos\frac{\pi}{2}=0,
+\qquad
+i_2=-1.57\times10^{-2}\sin\frac{\pi}{2}
+=-1.57\times10^{-2}\,\mathrm{A},
+\]
+\[
+W_{\mathrm{e2}}=0,\qquad
+W_{\mathrm{m2}}=1.25\times10^{-4}\,\mathrm{J}.
+\]
+
+关键结论与易错点：$U=100\cos(2000\pi t)\,\mathrm{V}$，$i=-1.57\times10^{-2}\sin(2000\pi t)\,\mathrm{A}$；$W_{\mathrm{e}}=1.25\times10^{-4}\cos^2\omega t$ J，$W_{\mathrm{m}}=1.25\times10^{-4}\sin^2\omega t$ J，$W_{\text{总}}=1.25\times10^{-4}\,\mathrm{J}$；$t=T/8$ 时 $U=70.7\,\mathrm{V}$、$i=-1.11\times10^{-2}\,\mathrm{A}$、$W_{\mathrm{e}}=W_{\mathrm{m}}=6.25\times10^{-5}\,\mathrm{J}$；$t=T/4$ 时 $U=0$、$i=-1.57\times10^{-2}\,\mathrm{A}$、$W_{\mathrm{e}}=0$、$W_{\mathrm{m}}=1.25\times10^{-4}\,\mathrm{J}$。易错点：（1）$i=\dot q$ 带负号，电流与电荷相位差 $\pi/2$，$t=T/4$ 时电荷为零而电流负向最大；（2）$W_{\mathrm{e}}$、$W_{\mathrm{m}}$ 均以 $2\omega$ 变化（周期 $T/2$），不是 $T$；（3）注意 $C=0.025\,\mu\mathrm{F}=2.5\times10^{-8}\,\mathrm{F}$ 的单位换算；（4）由原始数据算得 $\omega\approx6.28\times10^3\,\mathrm{rad\cdot s^{-1}}$，题解取 $\omega\approx2000\pi\,\mathrm{rad\cdot s^{-1}}$。
+
