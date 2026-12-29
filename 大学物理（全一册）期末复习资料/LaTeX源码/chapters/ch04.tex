@@ -896,6 +896,49 @@ F=\frac{l_1}{l_2}N=\frac{0.50}{1.25}\times785\,\mathrm{N}\approx314\,\mathrm{N}.
 
 \subsection*{作业题}
 
+\xiti{4-10}\hwtag （与课件补充习题第 2 题同题）如图所示，圆盘的质量为 $m$，半径为 $R$。求：（1）以 $O$ 为中心，将半径为 $R/2$ 的部分挖去，剩余部分对 $OO$ 轴的转动惯量；（2）剩余部分对 $O'O'$ 轴（即通过圆盘边缘且平行于盘中心轴）的转动惯量。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) ellipse (1.6 and 0.55);
+  \draw[dashed] (0,0) ellipse (0.8 and 0.28);
+  \draw[dashed] (0,-1.15) -- (0,1.15);
+  \draw[dashed] (-1.6,-1.15) -- (-1.6,1.15);
+  \node[above] at (0,1.15) {$O$};
+  \node[below] at (0,-1.15) {$O$};
+  \node[above] at (-1.6,1.15) {$O'$};
+  \node[below] at (-1.6,-1.15) {$O'$};
+  \draw[->] (0,0) -- (-1.6,0) node[midway,above] {$R$};
+  \node at (0.9,0.2) {$m$};
+\end{tikzpicture}
+\figcaption{题图 4-10}
+\end{center}
+
+\sol （1）完整圆盘对过盘心 $OO$ 轴的转动惯量为
+\[
+J_0=\frac12mR^2.
+\]
+挖去的部分为半径 $R/2$ 的同心小圆盘，其面积是原圆盘的 $\left(\dfrac{R/2}{R}\right)^2=\dfrac14$，故其质量为 $\dfrac m4$，对 $OO$ 轴的转动惯量为
+\[
+J_{\text{孔}}=\frac12\cdot\frac m4\cdot\left(\frac R2\right)^2=\frac{1}{32}mR^2.
+\]
+剩余部分对 $OO$ 轴的转动惯量为
+\[
+J_1=J_0-J_{\text{孔}}=\frac12mR^2-\frac{1}{32}mR^2=\frac{15}{32}mR^2.
+\]
+（2）$O'O'$ 轴是通过圆盘边缘且平行于 $OO$ 轴的轴。对完整圆盘应用平行轴定理，其对 $O'O'$ 轴的转动惯量为
+\[
+J_{0}'=\frac12mR^2+mR^2=\frac32mR^2.
+\]
+挖去的小圆盘中心在 $O$ 处，$O$ 到 $O'O'$ 轴的距离为 $R$，其对 $O'O'$ 轴的转动惯量为
+\[
+J_{\text{孔}}'=J_{\text{孔}}+\frac m4R^2=\frac{1}{32}mR^2+\frac14mR^2=\frac{9}{32}mR^2.
+\]
+故剩余部分对 $O'O'$ 轴的转动惯量为
+\[
+J_2=J_0'-J_{\text{孔}}'=\frac32mR^2-\frac{9}{32}mR^2=\frac{39}{32}mR^2.
+\]
+
 \xiti{4-12}\hwtag 用落体观察法测定飞轮的转动惯量，是将半径为 $R$ 的飞轮支承在 $O$ 点上，然后在绕过飞轮的绳子的一端挂一质量为 $m$ 的重物，令重物以初速度为零开始下落，并带动飞轮转动，如图所示。记下重物下落的距离和时间，就可算出飞轮的转动惯量。试写出它的计算式。（假设轴承间无摩擦。）
 
 \begin{center}
@@ -947,6 +990,66 @@ J=mR^2\left(\frac{gt^2}{2h}-1\right).
 关键结论：$J=mR^2\left(\dfrac{gt^2}{2h}-1\right)$。实验时测出 $h$、$t$，再结合已知的 $m$、$R$ 即可求出 $J$。
 
 易错点：（1）重物下落的加速度 $a<g$，不是自由落体加速度；（2）绳的张力 $F_{\mathrm T}<mg$，不能写成 $F_{\mathrm T}=mg$；（3）式(3)只在绳与飞轮间无相对滑动时成立；（4）若轴承有摩擦或绳有质量，该计算式需要修正；（5）$h$、$t$ 应取足够大以减小测量相对误差。
+
+\xiti{4-14}\hwtag 质量为 $m_1$ 和 $m_2$ 的两物体 A、B 分别悬挂在如图所示的组合轮两端。设两轮的半径分别为 $R$ 和 $r$，两轮的转动惯量分别为 $J_1$ 和 $J_2$，轮与轴承间的摩擦力略去不计，绳的质量也略去不计。试求两物体的加速度和绳的张力。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \fill[gray!25] (-0.1,3.5) rectangle (3.4,3.65);
+  \draw[thick] (-0.1,3.5) -- (3.4,3.5);
+  \draw[thick] (1.65,3.5) -- (1.65,2.85);
+  \draw[thick,fill=gray!20] (1.65,2.25) circle (0.62);
+  \draw[thick,fill=white] (1.65,2.25) circle (0.36);
+  \fill (1.65,2.25) circle (1.5pt);
+  \node at (1.65,2.25) [below right] {\small$R$};
+  \node at (1.2,2.5) {\small$r$};
+  \draw[thick] (1.29,2.25) -- (1.29,1.45);
+  \draw[thick] (2.27,2.25) -- (2.27,1.15);
+  \draw[thick,fill=gray!25] (0.95,0.9) rectangle (1.63,1.45);
+  \node at (1.29,1.18) {B};
+  \draw[thick,fill=gray!25] (1.85,0.65) rectangle (2.69,1.15);
+  \node at (2.27,0.9) {A};
+\end{tikzpicture}
+\figcaption{题图 4-14}
+\end{center}
+
+\sol 设组合轮的角加速度为 $\alpha$，物体 A 的加速度 $a_1=R\alpha$（向下），物体 B 的加速度 $a_2=r\alpha$（向上）。设绳的张力分别为 $F_{\mathrm{T1}}$（A 侧）和 $F_{\mathrm{T2}}$（B 侧）。由题意 A 下沉、B 上升，故
+
+对 A：$m_1g-F_{\mathrm{T1}}=m_1a_1=m_1R\alpha$；
+
+对 B：$F_{\mathrm{T2}}-m_2g=m_2a_2=m_2r\alpha$；
+
+对组合轮：$F_{\mathrm{T1}}R-F_{\mathrm{T2}}r=(J_1+J_2)\alpha$。
+
+把前两式代入第三式：
+\[
+\left[m_1(g-R\alpha)\right]R-\left[m_2(g+r\alpha)\right]r=(J_1+J_2)\alpha,
+\]
+整理得
+\[
+m_1gR-m_2gr=\left(J_1+J_2+m_1R^2+m_2r^2\right)\alpha,
+\]
+所以
+\[
+\alpha=\frac{(m_1R-m_2r)g}{J_1+J_2+m_1R^2+m_2r^2}.
+\]
+令 $D=J_1+J_2+m_1R^2+m_2r^2$，则两物体的加速度分别为
+\[
+a_1=R\alpha=\frac{m_1R-m_2r}{D}gR,\qquad
+a_2=r\alpha=\frac{m_1R-m_2r}{D}gr.
+\]
+绳的张力分别为
+\[
+F_{\mathrm{T1}}=m_1(g-R\alpha)
+=m_1g\frac{D-(m_1R-m_2r)R}{D}
+=\frac{J_1+J_2+m_2r^2+m_2Rr}{D}m_1g,
+\]
+\[
+F_{\mathrm{T2}}=m_2(g+r\alpha)
+=m_2g\frac{D+(m_1R-m_2r)r}{D}
+=\frac{J_1+J_2+m_1R^2+m_1Rr}{D}m_2g.
+\]
+当 $m_1R>m_2r$ 时，A 加速下降、B 加速上升，与假设一致；若 $m_1R<m_2r$，则二者加速度反向。
 
 \xiti{4-18}\hwtag （补充例题第 3 题、补充习题第 6 题、课件 4-2 课堂主观题同题，合并于此题详解）如图所示，一通风机的转动部分以初角速度 $\omega_0$ 绕其轴转动，空气的阻力矩与角速度成正比，比例系数 $c$ 为一常量。若转动部分对其轴的转动惯量为 $J$，问：（1）经过多少时间后其角速度减少为初角速度的一半？（2）在此时间内共转过多少圈？
 
@@ -1316,6 +1419,26 @@ L=L_0=J\omega_0
 答：选（B）$L$ 不变，$\omega$ 减小。
 
 易错点：（1）两子弹的角动量大小相等、方向相反，合角动量为零，不能只加不减；（2）角动量守恒是因为外力对轴的冲量矩为零：轴的反作用力通过轴、重力沿竖直方向，均不产生冲量矩；（3）射入后系统转动惯量增大（子弹嵌入盘内距轴 $d$ 处），$L$ 不变而 $\omega$ 减小；此过程机械能不守恒。
+
+\subsection*{作业题}
+
+\xiti{4-24}\hwtag （与课件补充习题第 8 题同题）一质量为 $20.0\,\mathrm{kg}$ 的小孩，站在一半径为 $3.00\,\mathrm{m}$、转动惯量为 $450\,\mathrm{kg\cdot m^2}$ 的静止水平转台边缘上，此转台可绕通过转台中心的竖直轴转动，转台与轴间的摩擦不计。如果小孩相对转台以 $1.00\,\mathrm{m\cdot s^{-1}}$ 的速率沿转台边缘行走，求转台的角速度。
+
+\sol 小孩与转台组成的系统对竖直转轴的外力矩为零，角动量守恒；初始静止，总角动量为零。
+
+设小孩相对转台行走的速率为 $u=1.00\,\mathrm{m\cdot s^{-1}}$，转台的角速度为 $\omega$（取小孩行走方向为正）。小孩对地面的速率为 $u+\omega R$，系统总角动量为
+\[
+J\omega+mR(u+\omega R)=0.
+\]
+解得
+\[
+\begin{aligned}
+\omega&=-\frac{mRu}{J+mR^2}
+=-\frac{20.0\times3.00\times1.00}{450+20.0\times3.00^2}\,\mathrm{rad\cdot s^{-1}}\\
+&=-\frac{60}{630}\,\mathrm{rad\cdot s^{-1}}\approx-9.52\times10^{-2}\,\mathrm{rad\cdot s^{-1}}.
+\end{aligned}
+\]
+负号表示转台的转动方向与小孩行走方向相反。即转台的角速度大小为 $9.52\times10^{-2}\,\mathrm{rad\cdot s^{-1}}$，方向与小孩行走方向相反。
 
 \section{知识点 9：力矩做功\quad 力矩的功率}
 \begin{keypoints}

@@ -346,6 +346,56 @@ A 球电势由三个球面上的电荷叠加（各球面上的电荷到 A 球表
 
 \subsection*{作业题}
 
+\xiti{6-8}\hwtag（补充习题第 1 题；与课件习题 课6-1 同题）一个导体球半径为 $R_1$，外罩一个半径为 $R_2$ 的同心薄导体球壳，外球壳所带总电荷为 $Q$，而内球的电势为 $V_0$。求此系统的电势和电场分布。
+
+\sol 设内导体球所带电荷为 $q$。由于同心球对称及静电平衡：
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+  \item $r<R_1$：导体球内部，$E=0$，电势等于内球电势 $V_0$。
+  \item $R_1<r<R_2$：内球与薄球壳之间，电场由内球电荷 $q$ 产生，
+  \[
+    E=\frac{q}{4\pi\varepsilon_0r^2}.
+  \]
+  \item $r>R_2$：薄球壳外部，高斯面包围内球电荷 $q$ 与球壳总电荷 $Q$，总电荷为 $q+Q$，
+  \[
+    E=\frac{q+Q}{4\pi\varepsilon_0r^2}.
+  \]
+\end{itemize}
+薄球壳处于静电平衡，其电势等于其表面处的电势；由球壳外区域电场可得
+\[
+  V(R_2)=\frac{q+Q}{4\pi\varepsilon_0R_2}.
+\]
+内球电势 $V_0$ 等于它相对于球壳的电势差加上球壳电势：
+\[
+  V_0=\frac{q}{4\pi\varepsilon_0}\left(\frac{1}{R_1}-\frac{1}{R_2}\right)+V(R_2)
+  =\frac{q}{4\pi\varepsilon_0}\left(\frac{1}{R_1}-\frac{1}{R_2}\right)
+  +\frac{q+Q}{4\pi\varepsilon_0R_2}.
+\]
+整理得
+\[
+  V_0=\frac{1}{4\pi\varepsilon_0}\left(\frac{q}{R_1}+\frac{Q}{R_2}\right)
+  \;\Longrightarrow\;
+  q=4\pi\varepsilon_0R_1V_0-\frac{R_1}{R_2}Q.
+\]
+于是各区域电场强度为
+\[
+  E(r)=
+  \begin{cases}
+    0, & r<R_1,\\[4pt]
+    \dfrac{R_1V_0}{r^2}-\dfrac{1}{4\pi\varepsilon_0}\dfrac{R_1Q}{R_2r^2}, & R_1<r<R_2,\\[8pt]
+    \dfrac{R_1V_0}{r^2}+\dfrac{1}{4\pi\varepsilon_0}\dfrac{(R_2-R_1)Q}{R_2r^2}, & r>R_2.
+  \end{cases}
+\]
+各区域电势为
+\[
+  V(r)=
+  \begin{cases}
+    V_0, & r<R_1,\\[4pt]
+    \dfrac{R_1V_0}{r}+\dfrac{1}{4\pi\varepsilon_0}\dfrac{(r-R_1)Q}{R_2r}, & R_1<r<R_2,\\[8pt]
+    \dfrac{R_1V_0}{r}+\dfrac{1}{4\pi\varepsilon_0}\dfrac{(R_2-R_1)Q}{R_2r}, & r>R_2.
+  \end{cases}
+\]
+方向均沿径向（$E>0$ 时向外；$E<0$ 时指向球心）。在 $r=R_1$、$r=R_2$ 处电势连续；球壳内表面感应电荷为 $-q$，外表面电荷为 $q+Q$。
+
 \xiti{6-15}\hwtag（补充习题第 3 题）如图所示，球形金属腔带电荷为 $Q$（$Q>0$），内半径为 $a$，外半径为 $b$，腔内距球心 $O$ 为 $r$ 处有一点电荷 $q$，求球心的电势。
 
 \begin{center}
@@ -381,6 +431,41 @@ A 球电势由三个球面上的电荷叠加（各球面上的电荷到 A 球表
   \left(\frac{q}{r}-\frac{q}{a}+\frac{q+Q}{b}\right).
 \]
 （在求球心电势时，只用到各电荷到球心的距离；腔内感应电荷虽分布不均匀，但全在半径 $a$ 的球面上，故其电势贡献只取决于总电荷。）
+
+\xiti{6-16}\hwtag 如图所示，在真空中将半径为 $R$ 的金属球接地，在与球心 $O$ 相距为 $r$（$r>R$）处放置一点电荷 $q$，不计接地导线上电荷的影响，求金属球表面上的感应电荷。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) circle (1.1);
+  \fill (0,0) circle (1pt); \node[below left] at (0,0) {$O$};
+  \fill (2.9,0) circle (1.1pt); \node[above] at (2.9,0) {$q$};
+  \draw[dashed] (0,0)--(2.9,0) node[midway,below]{$r$};
+  \draw[-{Stealth}] (0,0)--(65:1.1) node[midway,above left=-1pt]{$R$};
+  \draw[thick] (-0.78,-0.78)--(-1.45,-0.78)--(-1.45,-1.25);
+  \draw[thick] (-1.75,-1.25)--(-1.15,-1.25);
+  \draw[thick] (-1.65,-1.38)--(-1.25,-1.38);
+  \draw[thick] (-1.55,-1.51)--(-1.35,-1.51);
+\end{tikzpicture}
+\figcaption{题图 6-16\quad 接地的金属球与点电荷}
+\end{center}
+
+\sol 设金属球表面上的感应电荷总量为 $q'$。金属球接地，其电势为零：$V_{\text{球}}=0$。
+
+金属球为等势体，球心 $O$ 的电势也为零。球心电势由点电荷 $q$ 和球面上感应电荷 $q'$ 共同产生：
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+  \item 点电荷 $q$ 在球心产生 $V_q=\dfrac{q}{4\pi\varepsilon_0r}$；
+  \item 感应电荷 $q'$ 分布在半径为 $R$ 的球面上（分布不均匀，但各点到球心距离均为 $R$），在球心产生
+  \[
+    V'=\frac{1}{4\pi\varepsilon_0R}\oint\sigma'\mathrm{d}S=\frac{q'}{4\pi\varepsilon_0R}.
+  \]
+\end{itemize}
+由 $V_O=0$：
+\[
+  \frac{q}{4\pi\varepsilon_0r}+\frac{q'}{4\pi\varepsilon_0R}=0
+  \;\Longrightarrow\;
+  q'=-\frac{R}{r}q.
+\]
+即金属球表面感应电荷为 $q'=-\dfrac{R}{r}q$，负号表示与 $q$ 异号。
 
 \section{知识点 2：静电屏蔽}
 \begin{keypoints}
@@ -711,6 +796,118 @@ E(r)=
 $\boldsymbol{P}$ 与 $\boldsymbol{E}$ 同向（由正极板指向负极板）。介质表面极化电荷面密度大小 $\sigma'=P=2.25\times10^{-5}\,\mathrm{C\cdot m^{-2}}$：靠近正极板的介质表面为负，靠近负极板的介质表面为正。
 
 \subsection*{作业题}
+
+\xiti{6-25}\hwtag 如图所示，半径 $R=0.10\,\mathrm{m}$ 的导体球带有电荷 $Q=1.0\times10^{-8}\,\mathrm{C}$，导体球外有两层均匀介质，一层介质的 $\varepsilon_r=5.0$，厚度 $d=0.10\,\mathrm{m}$，另一层介质为空气，充满其余空间。求：（1）离球心为 $r=5\,\mathrm{cm}$、$15\,\mathrm{cm}$、$25\,\mathrm{cm}$ 处的电位移 $D$ 和电场强度 $E$；（2）离球心为 $r=5\,\mathrm{cm}$、$15\,\mathrm{cm}$、$25\,\mathrm{cm}$ 处的电势；（3）极化电荷面密度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.95]
+  \fill[gray!35,rounded corners=8pt] (-2.35,-1.95) rectangle (2.35,1.95);
+  \fill[gray!12] (0,0) circle (1.68);
+  \fill[white] (0,0) circle (1.02);
+  \draw[thick] (0,0) circle (1.68);
+  \draw[thick] (0,0) circle (1.02);
+  \fill (0,0) circle (1pt); \node[above left=-1pt] at (0,0) {$O$};
+  \draw[-{Stealth}] (0,0)--(-42:1.02) node[pos=0.6,below right=-1pt]{$R$};
+  \draw[<->] (-1.02,0)--(-1.68,0);
+  \node[above] at (-1.35,0.02) {$d$};
+  \node at (1.35,0.30) {$\varepsilon_r$};
+\end{tikzpicture}
+\figcaption{题图 6-25\quad 导体球外有两层电介质}
+\end{center}
+
+\sol 由于电荷分布和介质分布均具有球对称性，电位移、电场强度沿径向，大小只与 $r$ 有关。取半径为 $r$ 的同心球面为高斯面，由
+\[
+  \oint\boldsymbol{D}\cdot\mathrm{d}\boldsymbol{S}=D\cdot4\pi r^2=Q
+  \;\Longrightarrow\;
+  D(r)=\frac{Q}{4\pi r^2}\qquad(r>R).
+\]
+该式与介质是否存在无关（对 $r>R$）。
+
+（1）各点 $D$、$E$：
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+  \item $r=5\,\mathrm{cm}=0.05\,\mathrm{m}<R$：在导体球内部，
+  \[
+    D=0,\qquad E=0.
+  \]
+  \item $r=15\,\mathrm{cm}=0.15\,\mathrm{m}$：位于介质层内（$R<r<R+d=0.20\,\mathrm{m}$），
+  \[
+    D=\frac{1.0\times10^{-8}}{4\pi\times(0.15)^2}\,\mathrm{C\cdot m^{-2}}
+    \approx3.5\times10^{-8}\,\mathrm{C\cdot m^{-2}},
+  \]
+  \[
+    E=\frac{D}{\varepsilon_0\varepsilon_r}
+    =\frac{3.54\times10^{-8}}{8.85\times10^{-12}\times5.0}\,\mathrm{V\cdot m^{-1}}
+    \approx8.0\times10^{2}\,\mathrm{V\cdot m^{-1}}.
+  \]
+  \item $r=25\,\mathrm{cm}=0.25\,\mathrm{m}$：在空气中（$\varepsilon_r=1$），
+  \[
+    D=\frac{1.0\times10^{-8}}{4\pi\times(0.25)^2}\,\mathrm{C\cdot m^{-2}}
+    \approx1.3\times10^{-8}\,\mathrm{C\cdot m^{-2}},
+  \]
+  \[
+    E=\frac{D}{\varepsilon_0}
+    =\frac{1.27\times10^{-8}}{8.85\times10^{-12}}\,\mathrm{V\cdot m^{-1}}
+    \approx1.4\times10^{3}\,\mathrm{V\cdot m^{-1}}.
+  \]
+\end{itemize}
+各点 $E$ 方向均沿径向向外（$Q>0$）。
+
+（2）电势。取无穷远处电势为零，沿径向积分：
+
+$r=25\,\mathrm{cm}$ 处：
+\[
+  V(0.25)=\frac{Q}{4\pi\varepsilon_0\,r}
+  =\frac{1.0\times10^{-8}}{4\pi\times8.85\times10^{-12}\times0.25}\,\mathrm{V}
+  \approx360\,\mathrm{V}.
+\]
+$r=15\,\mathrm{cm}$ 处（位于介质内，外侧到 $R+d=0.20\,\mathrm{m}$ 为介质，再外侧为空气）：
+\[
+\begin{aligned}
+V(0.15)
+&=\int_{0.15}^{0.20}\frac{Q}{4\pi\varepsilon_0\varepsilon_r r^2}\mathrm{d}r
++\int_{0.20}^{\infty}\frac{Q}{4\pi\varepsilon_0r^2}\mathrm{d}r\\
+&=\frac{Q}{4\pi\varepsilon_0}\left[
+    \frac{1}{\varepsilon_r}\left(\frac1{0.15}-\frac1{0.20}\right)+\frac1{0.20}
+  \right].
+\end{aligned}
+\]
+代入数值：
+\[
+  V(0.15)\approx89.9\left[
+    \frac15(6.667-5.000)+5.000
+  \right]\,\mathrm{V}
+  \approx89.9\,(0.333+5.000)\,\mathrm{V}
+  \approx480\,\mathrm{V}.
+\]
+$r=5\,\mathrm{cm}$ 处在导体球内部，导体为等势体，其电势等于球面 $r=R=0.10\,\mathrm{m}$ 处的电势：
+\[
+  V(R)=\frac{Q}{4\pi\varepsilon_0}\left[
+    \frac{1}{\varepsilon_r}\left(\frac{1}{0.10}-\frac{1}{0.20}\right)+\frac{1}{0.20}
+  \right]
+  \approx89.9\,[0.2\times5+5]\,\mathrm{V}
+  \approx540\,\mathrm{V}.
+\]
+故 $V(0.05)=540\,\mathrm{V}$，$V(0.15)=480\,\mathrm{V}$，$V(0.25)=360\,\mathrm{V}$。
+
+（3）极化电荷面密度。电介质内极化强度
+\[
+  P=(\varepsilon_r-1)\varepsilon_0E
+  =(\varepsilon_r-1)\frac{Q}{4\pi\varepsilon_r r^2}
+  \qquad(R<r<R+d).
+\]
+在介质内表面 $r=R=0.10\,\mathrm{m}$ 处，介质外法线指向球心（与径向相反），故
+\[
+  \sigma_1'=-P(R)
+  =-(5-1)\frac{1.0\times10^{-8}}{4\pi\times5\times(0.10)^2}\,\mathrm{C\cdot m^{-2}}
+  \approx-6.4\times10^{-8}\,\mathrm{C\cdot m^{-2}}.
+\]
+在介质外表面 $r=R+d=0.20\,\mathrm{m}$ 处，介质外法线沿径向向外，故
+\[
+  \sigma_2'=P(0.20)
+  =(5-1)\frac{1.0\times10^{-8}}{4\pi\times5\times(0.20)^2}\,\mathrm{C\cdot m^{-2}}
+  \approx+1.6\times10^{-8}\,\mathrm{C\cdot m^{-2}}.
+\]
+故介质内表面极化电荷面密度为 $-6.4\times10^{-8}\,\mathrm{C\cdot m^{-2}}$，外表面为 $+1.6\times10^{-8}\,\mathrm{C\cdot m^{-2}}$。
 
 \xiti{6-28}\hwtag 两块面积为 $S$ 的导体板构成一平板电容器，导体极板间距离为 $d$。将平板电容器两极板接到电压为 $U$ 的电源上，接通电源后在导体极板间的一半插入电容率为 $\varepsilon$ 的电介质，略去边缘效应。（1）试比较 A、B 两点的电场强度各为未插入电介质时的多少倍？（2）假如电容器充满电后，先断开电源，再在导体极板间的一半插入电介质，则结果又将如何？
 
@@ -1134,6 +1331,88 @@ C=\frac{Q}{V}=4\pi\varepsilon_0R.
   \item 影响电容检测的因素：由 $C=\varepsilon_0\varepsilon_rS/d$，电容随介质厚度、极板间距改变。冬天厚绝缘手套使手指与导电薄膜间距离（相当于 $d$）太大，形成的电容太小，电路难以检测；屏幕贴膜很薄，只是增加一层薄介质，仍能保持可检测的电容变化。
 \end{itemize}
 \end{keypoints}
+
+\subsection*{作业题}
+
+\xiti{6-22}\hwtag 如图所示，在点 A 和点 B 之间有 5 个电容器。（1）求 A、B 两点之间的等效电容；（2）若 A、B 之间的电势差为 $12\,\mathrm{V}$，求 $U_{AC}$、$U_{CD}$ 和 $U_{DB}$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \node[left] at (-0.35,0) {$A$};
+  \draw[thick] (-0.25,0)--(0.1,0);
+  \draw[thick] (0.1,0)--(0.1,0.95)--(0.6,0.95);
+  \draw[thick] (0.85,0.95)--(1.35,0.95)--(1.35,0);
+  \draw[thick] (0.1,0)--(0.1,-0.95)--(0.6,-0.95);
+  \draw[thick] (0.85,-0.95)--(1.35,-0.95)--(1.35,0);
+  \draw[thick] (0.7,0.65)--(0.7,1.25);
+  \draw[thick] (0.75,0.65)--(0.75,1.25);
+  \draw[thick] (0.7,-1.25)--(0.7,-0.65);
+  \draw[thick] (0.75,-1.25)--(0.75,-0.65);
+  \node[above] at (0.72,1.3) {$4\,\mu\mathrm{F}$};
+  \node[below] at (0.72,-1.3) {$8\,\mu\mathrm{F}$};
+  \draw[thick] (1.35,0)--(1.85,0);
+  \node[below] at (1.6,0) {$C$};
+  \draw[thick] (1.85,0)--(1.85,0.95)--(2.35,0.95);
+  \draw[thick] (2.6,0.95)--(3.1,0.95)--(3.1,0);
+  \draw[thick] (1.85,0)--(1.85,-0.95)--(2.35,-0.95);
+  \draw[thick] (2.6,-0.95)--(3.1,-0.95)--(3.1,0);
+  \draw[thick] (2.45,0.65)--(2.45,1.25);
+  \draw[thick] (2.5,0.65)--(2.5,1.25);
+  \draw[thick] (2.45,-1.25)--(2.45,-0.65);
+  \draw[thick] (2.5,-1.25)--(2.5,-0.65);
+  \node[above] at (2.47,1.3) {$6\,\mu\mathrm{F}$};
+  \node[below] at (2.47,-1.3) {$2\,\mu\mathrm{F}$};
+  \draw[thick] (3.1,0)--(3.55,0);
+  \node[below] at (3.35,0) {$D$};
+  \draw[thick] (3.75,0.35)--(3.75,-0.35);
+  \draw[thick] (3.85,0.35)--(3.85,-0.35);
+  \node[above] at (3.8,0.45) {$24\,\mu\mathrm{F}$};
+  \draw[thick] (3.85,0)--(4.35,0);
+  \node[right] at (4.35,0) {$B$};
+\end{tikzpicture}
+\figcaption{题图 6-22\quad 五个电容器的混联电路}
+\end{center}
+
+\sol （1）电路结构分析：
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+  \item $A$ 到 $C$ 之间：$4\,\mu\mathrm{F}$ 与 $8\,\mu\mathrm{F}$ 并联，
+  \[
+    C_{AC}=4+8=12\,\mu\mathrm{F}.
+  \]
+  \item $C$ 到 $D$ 之间：$6\,\mu\mathrm{F}$ 与 $2\,\mu\mathrm{F}$ 并联，
+  \[
+    C_{CD}=6+2=8\,\mu\mathrm{F}.
+  \]
+  \item $D$ 到 $B$ 之间：一个 $24\,\mu\mathrm{F}$ 电容。
+\end{itemize}
+上述三部分（$C_{AC}$、$C_{CD}$、$24\,\mu\mathrm{F}$）依次串联，故等效电容满足
+\[
+  \frac{1}{C_{AB}}
+  =\frac{1}{12}+\frac18+\frac{1}{24}
+  =\frac{2+3+1}{24}
+  =\frac{6}{24}
+  =\frac14\,\mu\mathrm{F}^{-1}.
+\]
+所以
+\[
+  C_{AB}=4\,\mu\mathrm{F}.
+\]
+
+（2）$A$、$B$ 间总电压 $U_{AB}=12\,\mathrm{V}$，总电荷
+\[
+  Q=C_{AB}U_{AB}=4\times10^{-6}\times12\,\mathrm{C}=48\,\mu\mathrm{C}.
+\]
+串联三部分所带电荷相同，均为 $Q=48\,\mu\mathrm{C}$。故
+\[
+  U_{AC}=\frac{Q}{C_{AC}}=\frac{48\,\mu\mathrm{C}}{12\,\mu\mathrm{F}}=4\,\mathrm{V},
+\]
+\[
+  U_{CD}=\frac{Q}{C_{CD}}=\frac{48\,\mu\mathrm{C}}{8\,\mu\mathrm{F}}=6\,\mathrm{V},
+\]
+\[
+  U_{DB}=\frac{Q}{C_{DB}}=\frac{48\,\mu\mathrm{C}}{24\,\mu\mathrm{F}}=2\,\mathrm{V}.
+\]
+检验：$4+6+2=12\,\mathrm{V}=U_{AB}$，一致。
 
 \section{知识点 8：静电场的能量\quad 能量密度}
 \begin{keypoints}

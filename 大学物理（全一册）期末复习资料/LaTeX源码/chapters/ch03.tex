@@ -279,6 +279,44 @@ $t_1=0$ 时，$v_1=0$，$p_1=0$；$t_2=\dfrac{\pi}{2\omega}$ 时，$\omega t_2=\
 
 关键结论与易错点：这一冲击力相当于约 $23\,\mathrm{t}$ 重物的重力，足以对飞机（或高速汽车）的前风挡、机体造成严重破坏。可见高速运动中即使质量很小的物体（飞鸟、小石子），因相对速度大、碰撞时间极短，动量变化率极大，产生的冲击力极大，必须高度重视。易错点：（1） 求的是平均冲力而非冲量，必须除以 $\Delta t$；（2） $\Delta t$ 的估算依据是“身长/速率”，数量级正确即可，结果不必理解为精确值；（3） 冲击力是作用力与反作用力，飞鸟对飞机的力与飞机对飞鸟的力大小相等、方向相反。
 
+\xiti{3-14}\hwtag 一棒球投手将 $0.14\,\mathrm{kg}$ 的棒球沿水平方向以 $50\,\mathrm{m\cdot s^{-1}}$ 的速率投向击球手，击球手用棒击球，使球与水平线成 $30^\circ$ 角斜向上飞出，速率为 $80\,\mathrm{m\cdot s^{-1}}$。设棒与球接触时间为 $0.02\,\mathrm{s}$，棒作用在球上的平均力为多少呢？
+
+\analysis 本题是动量定理求平均冲力的矢量问题。球被击打前后速度方向发生偏转，动量增量不能用速率直接相减，必须按矢量（分量）计算 $\Delta\boldsymbol{p}=m(\boldsymbol{v}_2-\boldsymbol{v}_1)$，再由 $\overline{\boldsymbol{F}}=\Delta\boldsymbol{p}/\Delta t$ 求平均力的大小和方向。
+
+\sol 取球被击出后的水平飞行方向为 $+x$、竖直向上为 $+y$。球飞来时沿水平方向，初速度
+\[
+\boldsymbol{v}_1=-50\boldsymbol{i}\ \mathrm{m\cdot s^{-1}},
+\]
+击出后末速度
+\begin{align*}
+\boldsymbol{v}_2&=80\cos30^\circ\,\boldsymbol{i}+80\sin30^\circ\,\boldsymbol{j}\\
+&=(69.28\boldsymbol{i}+40\boldsymbol{j})\,\mathrm{m\cdot s^{-1}}.
+\end{align*}
+球在击打前后的动量增量
+\begin{align*}
+\Delta\boldsymbol{p}
+&=m(\boldsymbol{v}_2-\boldsymbol{v}_1)\\
+&=0.14\left[(69.28+50)\boldsymbol{i}+40\boldsymbol{j}\right]\,\mathrm{kg\cdot m\cdot s^{-1}}\\
+&=(16.70\boldsymbol{i}+5.60\boldsymbol{j})\,\mathrm{N\cdot s}.
+\end{align*}
+由动量定理，棒对球的平均作用力
+\begin{align*}
+\overline{\boldsymbol{F}}&=\frac{\Delta\boldsymbol{p}}{\Delta t}
+=\frac{16.70\boldsymbol{i}+5.60\boldsymbol{j}}{0.02}\,\mathrm{N}\\
+&\approx(835\boldsymbol{i}+280\boldsymbol{j})\,\mathrm{N}.
+\end{align*}
+其大小
+\[
+\overline{F}=\sqrt{835^2+280^2}\,\mathrm{N}\approx881\,\mathrm{N},
+\]
+方向与水平方向（击出方向）的夹角
+\[
+\theta=\arctan\frac{280}{835}\approx18.5^\circ,
+\]
+偏向上方。
+
+结论：棒作用在球上的平均力大小约为 $881\,\mathrm{N}$，方向与水平击出方向成约 $18.5^\circ$ 角斜向上。注意平均力的方向沿动量增量的方向，并不沿击出速度的 $30^\circ$ 方向。
+
 \section{知识点 2：质点系的动量定理}
 \begin{keypoints}
 \begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
@@ -833,6 +871,42 @@ D 对：动量不变即速度矢量不变，速率不变，动能一定不变。
 
 \subsection*{作业题}
 
+\xiti{3-25}\hwtag （与课3-7 同题）一质量为 $m$ 的质点，系在细绳的一端，绳的另一端固定在水平面上。此质点在粗糙水平面上作半径为 $r$ 的圆周运动。设质点的最初速率是 $v_0$，当运动一周时，其速率为 $v_0/2$。求：（1）摩擦力做的功；（2）动摩擦因数；（3）在静止以前质点运动了多少圈？
+
+\analysis 质点沿水平面作圆周运动，绳的张力沿半径指向圆心，与速度垂直，不做功；水平面支持力与重力平衡，$F_{\mathrm{N}}=mg$，滑动摩擦力 $F_{\mathrm{f}}=\mu mg$ 与运动方向相反，其做功与路程成正比。用动能定理把一周内动能的变化与摩擦力做的功联系起来，再由总路程求总圈数。
+
+\sol （1）由动能定理，一周内摩擦力做的功等于动能的增量：
+\[
+W=E_{\mathrm{k2}}-E_{\mathrm{k1}}
+=\frac12m\left(\frac{v_0}{2}\right)^2-\frac12mv_0^2
+=-\frac38mv_0^2.
+\]
+
+（2）质点在水平面内作圆周运动，绳的张力提供向心力，正压力 $F_{\mathrm{N}}=mg$，滑动摩擦力 $F_{\mathrm{f}}=\mu mg$。运动一周的路程 $s=2\pi r$，摩擦力做功
+\[
+W=-F_{\mathrm{f}}s=-\mu mg\cdot2\pi r=-\frac38mv_0^2,
+\]
+故
+\[
+\mu=\frac{3v_0^2}{16\pi rg}.
+\]
+
+（3）从开始到静止，设共运动 $n$ 圈，总路程 $s'=n\cdot2\pi r$。由动能定理
+\[
+-\mu mg\cdot2\pi rn=0-\frac12mv_0^2,
+\]
+故
+\[
+n=\frac{v_0^2}{4\pi\mu rg}.
+\]
+代入 $\mu=\dfrac{3v_0^2}{16\pi rg}$：
+\[
+n=\frac{v_0^2}{4\pi rg}\cdot\frac{16\pi rg}{3v_0^2}=\frac43\ \text{圈}.
+\]
+即质点共运动 $1\frac13$ 圈（第一圈后动能只剩初动能的 $\frac14$，之后还能运动 $\frac13$ 圈）。
+
+结论：（1）$W=-\dfrac38mv_0^2$；（2）$\mu=\dfrac{3v_0^2}{16\pi rg}$；（3）共运动 $\dfrac43$ 圈。
+
 \xiti{3-28}\hwtag 用铁锤把钉子敲入墙面木板。设木板对钉子的阻力与钉子进入木板的深度成正比。若第一次敲击时，能把钉子钉入木板 $1.00\times10^{-2}\,\mathrm{m}$，第二次敲击时，保持第一次敲击钉子的速度，那么第二次能把钉子钉入多深？
 
 \analysis 本题用动能定理处理变力做功。阻力 $f=kx$ 随深度线性增大，属于变力，不能用恒力功公式，须积分求功。两次敲击“钉子的初速度相同”，说明每次敲击锤子传给钉子的初动能相同，钉子克服阻力做功至速度为零。注意区分“第二次总共达到的深度 $x_2$”与“第二次比第一次多钉入的深度 $\Delta x=x_2-x_1$”。
@@ -1023,6 +1097,57 @@ B．$\displaystyle\int\boldsymbol{F}^{\mathrm{ex}}\cdot\mathrm{d}\boldsymbol{r}=
 C．都不对
 
 \sol 选 A。质点系动量定理中，内力冲量成对抵消，合外力的冲量等于系统总动量的增量，A 正确。质点系动能定理必须计入内力功，一般 $\int\boldsymbol{F}^{\mathrm{ex}}\cdot\mathrm{d}\boldsymbol{r}\neq\Delta E_{\mathrm{k}}$，B 漏掉了内力功，故 B 错误。
+
+\subsection*{作业题}
+
+\xiti{3-21}\hwtag 质量为 $m=5.6\,\mathrm{g}$ 的子弹，以 $v_0=501\,\mathrm{m\cdot s^{-1}}$ 的速率水平地射入一静止在水平面上的质量为 $m'=2\,\mathrm{kg}$ 的木块内。子弹射入木块后，它们向前移动了 $s=50\,\mathrm{cm}$ 而停止，求：
+（1）木块与水平面间的摩擦因数；
+（2）木块对子弹所做的功 $W_1$；
+（3）子弹对木块所做的功 $W_2$；
+（4）$W_1$ 与 $W_2$ 的大小是否相等？为什么？
+
+\analysis 本题分两个阶段：子弹射入木块的时间极短，水平方向动量守恒，属于完全非弹性碰撞，子弹与木块获得共同速度；随后二者一起在水平面上滑动，摩擦力做负功使其停止，用动能定理求摩擦因数。第（2）（3）问分别以子弹和木块为研究对象，用动能定理求相互作用力的功；第（4）问考察一对内力做功与各自作用点位移的关系。
+
+\sol （1）子弹射入木块的过程时间极短，水平方向内力远大于外力，系统水平方向动量守恒。设碰后共同速度为 $v$，由完全非弹性碰撞
+\[
+mv_0=(m+m')v
+\quad\Longrightarrow\quad
+v=\frac{mv_0}{m+m'}
+=\frac{0.0056\times501}{2.0056}\,\mathrm{m\cdot s^{-1}}
+\approx1.399\,\mathrm{m\cdot s^{-1}}.
+\]
+碰后子弹与木块一起滑动 $s=50\,\mathrm{cm}=0.50\,\mathrm{m}$，滑动摩擦力 $-\mu(m+m')g$ 做负功，由动能定理
+\[
+-\mu(m+m')gs=0-\frac12(m+m')v^2,
+\]
+故
+\[
+\mu=\frac{v^2}{2gs}
+=\frac{1.399^2}{2\times9.8\times0.50}
+\approx0.200.
+\]
+（若取 $g=10\,\mathrm{m\cdot s^{-2}}$，则 $\mu\approx0.196$。）
+
+（2）以子弹为研究对象。射入过程中木块对子弹的阻力做负功，子弹速度由 $v_0$ 减为共同速度 $v$，由动能定理，木块对子弹所做的功
+\begin{align*}
+W_1&=\frac12mv^2-\frac12mv_0^2\\
+&=\frac12\times0.0056\times(1.399^2-501^2)\,\mathrm{J}
+\approx-703\,\mathrm{J}.
+\end{align*}
+
+（3）以木块为研究对象。木块由静止加速到速度 $v$，子弹对木块的力做正功，由动能定理，子弹对木块所做的功
+\begin{align*}
+W_2&=\frac12m'v^2-0\\
+&=\frac12\times2\times1.399^2\,\mathrm{J}
+\approx1.96\,\mathrm{J}.
+\end{align*}
+
+（4）$W_1$ 与 $W_2$ 的大小不相等，$|W_1|\approx703\,\mathrm{J}\gg W_2\approx1.96\,\mathrm{J}$。木块对子弹的作用力与子弹对木块的作用力是一对作用力与反作用力，大小相等、方向相反；但子弹在木块中穿行过程中，子弹相对地面的位移远大于木块的位移，而功等于力乘以受力质点对地面的位移，所以两个力做功的大小不相等。由质点系动能定理，二者代数和等于系统动能的减少量，其差值转化为系统的内能（热量）：
+\[
+Q=|W_1|-W_2\approx703-1.96\approx701\,\mathrm{J}.
+\]
+
+结论：（1）$\mu\approx0.200$；（2）$W_1\approx-703\,\mathrm{J}$；（3）$W_2\approx1.96\,\mathrm{J}$；（4）$|W_1|\neq W_2$，因为子弹与木块（作用点）的位移不同，差值约 $701\,\mathrm{J}$ 转化为内能。
 
 \section{知识点 10：功能原理}
 \begin{keypoints}

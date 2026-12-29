@@ -788,6 +788,71 @@ D. $0$
 \]
 若 $\boldsymbol{E}$ 由底面穿入半球面，则通过半球面的通量为 $+E\pi R^2$；若 $\boldsymbol{E}$ 由半球面穿出，则为 $-E\pi R^2$。取外法线为正时，半球面通量与底面通量等值异号，总通量为零。
 
+\subsection*{作业题}
+
+\xiti{5-16}\hwtag 如图所示，边长为 $a$ 的立方体的表面分别平行于 $Oxy$、$Oyz$ 和 $Ozx$ 平面，立方体的一个顶点为坐标原点。现将立方体置于电场强度为 $\boldsymbol{E}=(E_1+kx)\boldsymbol{i}+E_2\boldsymbol{j}$ 的非均匀电场中，求立方体各表面及立方体的电场强度通量（$k,E_1,E_2$ 均为常量）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0)--(1.8,0)--(1.8,1.5)--(0,1.5)--cycle;
+  \draw[thick] (0,0)--(-0.65,-0.45)--(1.15,-0.45)--(1.8,0);
+  \draw[thick] (1.15,-0.45)--(1.15,1.05)--(1.8,1.5);
+  \draw[thick] (-0.65,-0.45)--(-0.65,1.05);
+  \draw[thick] (0,1.5)--(-0.65,1.05)--(1.15,1.05);
+  \draw[-{Stealth}] (0,0)--(2.8,0) node[right]{$y$};
+  \draw[-{Stealth}] (0,0)--(-1.1,-0.78) node[below]{$x$};
+  \draw[-{Stealth}] (0,0)--(0,2.3) node[above]{$z$};
+  \node[below right] at (0,0) {$O$};
+  \node at (0.9,-0.85) {边长 $a$};
+\end{tikzpicture}
+\figcaption{题图 5-16\quad 置于非均匀电场中的立方体}
+\end{center}
+
+\sol 立方体位于第一卦限，六个面分别位于 $x=0$、$x=a$、$y=0$、$y=a$、$z=0$、$z=a$，面积均为 $a^2$。各面的外法线及该面上的电场强度如下：
+
+（1）$x=0$ 面：外法线为 $-\boldsymbol{i}$，面上 $x=0$，$\boldsymbol{E}=E_1\boldsymbol{i}+E_2\boldsymbol{j}$，
+\[
+  \Phi_{x=0}=\boldsymbol{E}\cdot(-\boldsymbol{i})a^2=-E_1a^2.
+\]
+（2）$x=a$ 面：外法线为 $+\boldsymbol{i}$，面上 $\boldsymbol{E}=(E_1+ka)\boldsymbol{i}+E_2\boldsymbol{j}$，
+\[
+  \Phi_{x=a}=(E_1+ka)a^2.
+\]
+（3）$y=0$ 面：外法线为 $-\boldsymbol{j}$，$\boldsymbol{E}$ 的 $y$ 分量为 $E_2$，
+\[
+  \Phi_{y=0}=E_2\boldsymbol{j}\cdot(-\boldsymbol{j})a^2=-E_2a^2.
+\]
+（4）$y=a$ 面：外法线为 $+\boldsymbol{j}$，
+\[
+  \Phi_{y=a}=E_2a^2.
+\]
+（5）$z=0$ 面：外法线为 $-\boldsymbol{k}$，而 $\boldsymbol{E}$ 无 $z$ 分量，故 $\boldsymbol{E}\cdot\boldsymbol{n}=0$，
+\[
+  \Phi_{z=0}=0.
+\]
+（6）$z=a$ 面：外法线为 $+\boldsymbol{k}$，同理
+\[
+  \Phi_{z=a}=0.
+\]
+各面通量分别为
+\begin{equation*}
+\begin{aligned}
+  &\Phi_{x=0}=-E_1a^2,\qquad
+  \Phi_{x=a}=(E_1+ka)a^2,\qquad
+  \Phi_{y=0}=-E_2a^2,\\
+  &\Phi_{y=a}=E_2a^2,\qquad
+  \Phi_{z=0}=\Phi_{z=a}=0.
+\end{aligned}
+\end{equation*}
+总通量等于各面通量之代数和：
+\begin{equation*}
+\begin{aligned}
+  \Phi_{\mathrm e}&=\Phi_{x=0}+\Phi_{x=a}+\Phi_{y=0}+\Phi_{y=a}+\Phi_{z=0}+\Phi_{z=a}\\
+  &=-E_1a^2+(E_1+ka)a^2-E_2a^2+E_2a^2=ka^3.
+\end{aligned}
+\end{equation*}
+也可由高斯定理验证：立方体内电荷体密度 $\rho=\varepsilon_0\nabla\cdot\boldsymbol{E}=\varepsilon_0k$，总电荷 $q=\rho a^3=\varepsilon_0ka^3$，故 $\Phi_{\mathrm e}=q/\varepsilon_0=ka^3$，一致。
+
 \section{知识点 5：高斯定理及其应用}
 \begin{keypoints}
 \begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
@@ -1265,6 +1330,71 @@ D. $|x|>a$ 时 $E=\dfrac{\sigma}{\varepsilon_0}$，$|x|<a$ 时 $E=0$
   =+\frac{\sigma}{\varepsilon_0}.
 \]
 所以 $E$-$x$ 曲线在 $|x|<a$ 区间为 $0$，在 $x<-a$ 区间为 $-\sigma/\varepsilon_0$，在 $x>a$ 区间为 $+\sigma/\varepsilon_0$，阶跃变化位于 $x=\pm a$ 处，对应选项 B。
+
+\subsection*{作业题}
+
+\xiti{5-17}\hwtag 地球周围的大气犹如一部大电机，由于雷雨云和大气气流的作用，在晴天区域，大气电离层总是带有大量的正电荷，地球表面必然带有负电荷。晴天大气电场的平均电场强度约为 $120\,\mathrm{V\cdot m^{-1}}$，方向指向地面。试求地球表面单位面积所带的电荷（以每平方厘米的电子数表示）。
+
+\sol 在地球表面附近取一小圆柱形高斯面，一底面在大气中、另一底面在地面内，侧面垂直于地面。设底面积为 $S$，大气中底面处场强 $E=120\,\mathrm{V\cdot m^{-1}}$，方向竖直向下，即指向地面。规定外法线由地面指向大气（向上），则该底面上
+\[
+  \boldsymbol{E}\cdot\boldsymbol{n}=-E,
+  \qquad
+  \Phi_{\mathrm e}=-ES.
+\]
+地面内场强为零（静电平衡的导体内部），侧面法线与 $\boldsymbol{E}$ 垂直，通量为零。设地表电荷面密度为 $\sigma$，高斯面内包含的电荷为 $\sigma S$。由高斯定理
+\[
+  -ES=\frac{\sigma S}{\varepsilon_0},
+\]
+得
+\[
+  \sigma=-\varepsilon_0E
+  =-8.85\times10^{-12}\times120\,\mathrm{C\cdot m^{-2}}
+  =-1.06\times10^{-9}\,\mathrm{C\cdot m^{-2}}.
+\]
+负号表示地球表面带负电，即有多余电子。每平方厘米面积上的电荷量为
+\[
+  |\sigma|=1.06\times10^{-9}\,\mathrm{C\cdot m^{-2}}
+  =1.06\times10^{-13}\,\mathrm{C\cdot cm^{-2}}.
+\]
+每平方厘米对应的电子数
+\[
+  n=\frac{|\sigma|}{e}
+  =\frac{1.06\times10^{-13}}{1.60\times10^{-19}}
+  \approx6.63\times10^{5}\,\mathrm{cm^{-2}}.
+\]
+即地球表面每平方厘米约有多余电子 $6.63\times10^{5}$ 个。
+
+\xiti{5-24}\hwtag（补充习题第 5 题，与课5-5同题）两个带有等量异号电荷的无限长同轴圆柱面，半径分别为 $R_1$ 和 $R_2$（$R_2>R_1$），单位长度所带的电荷为 $\lambda$。求离轴线为 $r$ 处的电场强度：（1）$r<R_1$，（2）$R_1<r<R_2$，（3）$r>R_2$。
+
+\sol 电荷分布具有轴对称性，场强沿径向。取与两圆柱同轴、半径为 $r$、高为 $h$ 的圆柱面为高斯面，由高斯定理
+\[
+  E\cdot2\pi rh=\frac{\sum q^{\mathrm{in}}}{\varepsilon_0}.
+\]
+（1）$r<R_1$：高斯面位于内圆柱内部，面内无电荷，$\sum q^{\mathrm{in}}=0$，故
+\[
+  E=0.
+\]
+（2）$R_1<r<R_2$：高斯面内包围内圆柱面上长度 $h$ 的电荷，$\sum q^{\mathrm{in}}=\lambda h$，故
+\[
+  E\cdot2\pi rh=\frac{\lambda h}{\varepsilon_0}
+  \;\Longrightarrow\;
+  E=\frac{\lambda}{2\pi\varepsilon_0r}.
+\]
+方向沿径向（$\lambda>0$ 时向外）。
+（3）$r>R_2$：高斯面同时包围内、外圆柱面对应的电荷，因两圆柱面带等量异号电荷，$\sum q^{\mathrm{in}}=\lambda h-\lambda h=0$，故
+\[
+  E=0.
+\]
+综上：
+\[
+  E=
+  \begin{cases}
+    0, & r<R_1,\\[4pt]
+    \dfrac{\lambda}{2\pi\varepsilon_0r}, & R_1<r<R_2,\\[6pt]
+    0, & r>R_2.
+  \end{cases}
+\]
+方向沿径向（$R_1<r<R_2$ 内，$\lambda>0$ 时由内向外）。电场仅存在于两圆柱面之间，这与同轴电缆的场分布一致。
 
 \section{知识点 6：静电场的环路定理\quad 电势能}
 \begin{keypoints}
@@ -2019,6 +2149,75 @@ $r>R$ 时
   \approx57\,\mathrm{V}.
 \]
 故原来雨滴表面电势约 $36\,\mathrm{V}$，合并后约 $57\,\mathrm{V}$。
+
+\xiti{5-31}\hwtag（补充习题第 8 题，与课5-8同题）两个同心球面的半径分别为 $R_1$ 和 $R_2$，各自带有电荷 $Q_1$ 和 $Q_2$。求：（1）各区域电势的分布，并画出分布曲线；（2）两球面上的电势差。
+
+\sol 设 $R_1<R_2$。两个均匀带电球面各自产生的电势可利用例 5.10 的结果，再由电势叠加原理叠加。
+
+半径为 $R_1$、电荷 $Q_1$ 的球面产生的电势：
+\[
+  V_1(r)=
+  \begin{cases}
+    \dfrac{Q_1}{4\pi\varepsilon_0R_1}, & r\le R_1,\\[6pt]
+    \dfrac{Q_1}{4\pi\varepsilon_0r}, & r\ge R_1;
+  \end{cases}
+\]
+半径为 $R_2$、电荷 $Q_2$ 的球面产生的电势：
+\[
+  V_2(r)=
+  \begin{cases}
+    \dfrac{Q_2}{4\pi\varepsilon_0R_2}, & r\le R_2,\\[6pt]
+    \dfrac{Q_2}{4\pi\varepsilon_0r}, & r\ge R_2.
+  \end{cases}
+\]
+（1）叠加得各区域电势：
+
+（a）$r\le R_1$（两球面内部）：
+\[
+  V(r)=\frac{1}{4\pi\varepsilon_0}\left(\frac{Q_1}{R_1}+\frac{Q_2}{R_2}\right).
+\]
+（b）$R_1\le r\le R_2$（内球面外、外球面内）：
+\[
+  V(r)=\frac{1}{4\pi\varepsilon_0}\left(\frac{Q_1}{r}+\frac{Q_2}{R_2}\right).
+\]
+（c）$r\ge R_2$（两球面外）：
+\[
+  V(r)=\frac{1}{4\pi\varepsilon_0}\frac{Q_1+Q_2}{r}.
+\]
+分布曲线如图 5-31 所示：$r<R_1$ 段为水平线；$R_1<r<R_2$ 段为 $Q_1/(4\pi\varepsilon_0r)$ 加常数 $Q_2/(4\pi\varepsilon_0R_2)$，随 $r$ 增大而下降；$r>R_2$ 段按 $(Q_1+Q_2)/(4\pi\varepsilon_0r)$ 下降。电势在 $r=R_1$、$r=R_2$ 处均连续（球面上电荷为面分布，电势连续）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[->] (0,0)--(3.4,0) node[right]{$r$};
+  \draw[->] (0,0)--(0,2.2) node[above]{$V$};
+  \draw[very thick] (0,1.55)--(1.0,1.55);
+  \draw[very thick] plot[smooth] coordinates {(1.0,1.55) (1.25,1.15) (1.8,0.75) (2.6,0.5) (3.15,0.38)};
+  \draw[dashed] (0,1.55)--(1.0,1.55);
+  \draw[dashed] (1.0,0)--(1.0,1.55);
+  \node[below] at (1.0,0) {$R_1$};
+  \draw[dashed] (2.1,0)--(2.1,0.6);
+  \node[below] at (2.1,0) {$R_2$};
+  \node[left] at (0,1.55) {\small $\dfrac{Q_1}{4\pi\varepsilon_0R_1}+\dfrac{Q_2}{4\pi\varepsilon_0R_2}$};
+  \node[left] at (0,0.5) {\small $O$};
+\end{tikzpicture}
+\figcaption{题图 5-31\quad 两同心带电球面的电势分布（取 $Q_1,Q_2>0$ 示意）}
+\end{center}
+
+（2）两球面上的电势差，即内球面（$r=R_1$）与外球面（$r=R_2$）的电势差。内球面电势为
+\[
+  V(R_1)=\frac{1}{4\pi\varepsilon_0}\left(\frac{Q_1}{R_1}+\frac{Q_2}{R_2}\right);
+\]
+外球面电势为
+\[
+  V(R_2)=\frac{1}{4\pi\varepsilon_0}\frac{Q_1+Q_2}{R_2}
+  =\frac{1}{4\pi\varepsilon_0}\left(\frac{Q_1}{R_2}+\frac{Q_2}{R_2}\right).
+\]
+故
+\[
+  U=V(R_1)-V(R_2)
+  =\frac{1}{4\pi\varepsilon_0}Q_1\left(\frac{1}{R_1}-\frac{1}{R_2}\right).
+\]
+可见两球面间的电势差只与内球面电荷 $Q_1$ 有关，与外球面电荷 $Q_2$ 无关。
 
 \xiti{5-39}\hwtag 如图所示，在 $Oxy$ 平面上倒扣着半径为 $R$ 的半球面，在半球面上电荷均匀分布，其电荷面密度为 $\sigma$。点 $A$ 的坐标为 $(0,R/2)$，点 $B$ 的坐标为 $(3R/2,0)$，求电势差 $U_{AB}$。
 

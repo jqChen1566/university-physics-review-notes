@@ -364,6 +364,46 @@ v=|\boldsymbol{v}|=\sqrt{\left(\frac{\mathrm{d}x}{\mathrm{d}t}\right)^2+\left(\f
 \]
 A、B 是位矢大小 $r=|\boldsymbol{r}|$ 的变化率，一般不等于速率（仅质点作径向运动时两者相等）；C 为速度矢量本身，不是其大小。故选 D。
 
+\subsection*{作业题}
+
+\xiti{1-8}\hwtag 已知质点的运动方程为 $\boldsymbol{r}=2t\boldsymbol{i}+(2-t^2)\boldsymbol{j}$，式中 $\boldsymbol{r}$ 的单位为 $\mathrm{m}$，$t$ 的单位为 $\mathrm{s}$。求：（1）质点的轨迹；（2）$t=0$ 及 $t=2\,\mathrm{s}$ 时质点的位矢；（3）由 $t=0$ 到 $t=2\,\mathrm{s}$ 时质点的位移 $\Delta\boldsymbol{r}$ 和径向增量 $\Delta r$；（4）$2\,\mathrm{s}$ 内质点所经过的路程 $s$。
+
+\sol （1）由运动方程得分量式
+\[
+x=2t,\qquad y=2-t^2.
+\]
+由 $x=2t$ 得 $t=x/2$，代入 $y$ 的表达式，消去 $t$ 得轨迹方程
+\[
+y=2-\frac{x^2}{4}=2.0-0.25x^2\quad(\mathrm{m}),
+\]
+轨迹为开口向下的抛物线。
+
+（2）$t=0$ 时，$\boldsymbol{r}_0=2\boldsymbol{j}\,\mathrm{m}$；$t=2\,\mathrm{s}$ 时，
+\[
+\boldsymbol{r}_2=4\boldsymbol{i}+(2-4)\boldsymbol{j}=(4\boldsymbol{i}-2\boldsymbol{j})\,\mathrm{m}.
+\]
+
+（3）位移
+\[
+\Delta\boldsymbol{r}=\boldsymbol{r}_2-\boldsymbol{r}_0=(4\boldsymbol{i}-2\boldsymbol{j})-2\boldsymbol{j}=(4\boldsymbol{i}-4\boldsymbol{j})\,\mathrm{m},
+\]
+其大小为 $|\Delta\boldsymbol{r}|=\sqrt{4^2+(-4)^2}=4\sqrt2\approx5.66\,\mathrm{m}$。径向增量（位矢大小的增量）为
+\[
+\Delta r=|\boldsymbol{r}_2|-|\boldsymbol{r}_0|=\sqrt{4^2+(-2)^2}-2=\sqrt{20}-2\approx2.47\,\mathrm{m}.
+\]
+
+（4）速度 $\boldsymbol{v}=\dfrac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}t}=2\boldsymbol{i}-2t\boldsymbol{j}$，速率为
+\[
+v=|\boldsymbol{v}|=\sqrt{2^2+(-2t)^2}=2\sqrt{1+t^2}.
+\]
+注意 $\mathrm{d}s=v\,\mathrm{d}t$，故 $0\sim2\,\mathrm{s}$ 内的路程为
+\begin{align*}
+s&=\int_0^2 2\sqrt{1+t^2}\,\mathrm{d}t
+=\Bigl[t\sqrt{1+t^2}+\ln\bigl(t+\sqrt{1+t^2}\bigr)\Bigr]_0^2\\
+&=2\sqrt5+\ln(2+\sqrt5)\approx4.472+1.444=5.916\approx5.92\,\mathrm{m}.
+\end{align*}
+（教材答案为 $5.91\,\mathrm{m}$，系中间结果截断所致；精确值约 $5.92\,\mathrm{m}$。）
+
 \section{知识点 4：加速度}
 \begin{keypoints}
 \begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
@@ -647,6 +687,44 @@ x(t)=-\frac1{12}t^4+2t^2-t+\frac34\quad(\mathrm{m}).
 （来源中 $v=2\,\mathrm{m\cdot s^{-2}}$ 的单位系 OCR 明显错误，应为 $v=2\,\mathrm{m\cdot s^{-1}}$。）
 
 \subsection*{作业题}
+
+\xiti{1-15}\hwtag 一质点具有恒定加速度 $\boldsymbol{a}=(6\boldsymbol{i}+4\boldsymbol{j})\,\mathrm{m\cdot s^{-2}}$。在 $t=0$ 时，其速度为零，位置矢量 $\boldsymbol{r}_0=10\boldsymbol{i}\,\mathrm{m}$。求：（1）在任意时刻的速度和位置矢量；（2）质点在 $Oxy$ 平面上的轨迹方程，并画出轨迹的示意图。
+
+\sol （1）由 $\boldsymbol{a}=\dfrac{\mathrm{d}\boldsymbol{v}}{\mathrm{d}t}$，积分得
+\[
+\boldsymbol{v}=\int_0^t\boldsymbol{a}\,\mathrm{d}t=(6t\boldsymbol{i}+4t\boldsymbol{j})\,\mathrm{m\cdot s^{-1}}.
+\]
+再由 $\boldsymbol{v}=\dfrac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}t}$，积分得
+\[
+\boldsymbol{r}=\boldsymbol{r}_0+\int_0^t\boldsymbol{v}\,\mathrm{d}t
+=10\boldsymbol{i}+\int_0^t(6t'\boldsymbol{i}+4t'\boldsymbol{j})\,\mathrm{d}t'
+=\bigl[(10+3t^2)\boldsymbol{i}+2t^2\boldsymbol{j}\bigr]\,\mathrm{m}.
+\]
+
+（2）由位置矢量的分量式
+\[
+x=10+3t^2,\qquad y=2t^2,
+\]
+消去 $t$：由 $y=2t^2$ 得 $t^2=y/2$，代入 $x$ 式得
+\[
+x=10+\frac32y,
+\qquad\text{即}\qquad 3y=2x-20\quad(x\ge10\,\mathrm{m}).
+\]
+故轨迹为直线（射线），斜率为 $2/3$，起点为 $(10,0)\,\mathrm{m}$，如图所示。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.45]
+  \draw[->] (0,0) -- (17.5,0) node[right] {$x/\mathrm{m}$};
+  \draw[->] (0,0) -- (0,5.2) node[above] {$y/\mathrm{m}$};
+  \node[below left] at (0,0) {$O$};
+  \foreach \x in {5,10,15} \draw (\x,0.2) -- (\x,-0.2) node[below] {$\x$};
+  \foreach \y in {2,4} \draw (0.2,\y) -- (-0.2,\y) node[left] {$\y$};
+  \draw[thick,blue!70!black] (10,0) -- (16,4);
+  \fill (10,0) circle (3pt);
+  \node[below] at (11.2,0) {$t=0$};
+\end{tikzpicture}
+\figcaption{题图 1-15\quad 质点运动的轨迹示意图}
+\end{center}
 
 \xiti{1-19}\hwtag 如图所示，一小型迫击炮架设在一斜坡的底端 $O$ 处，已知斜坡倾角为 $\alpha$，炮身与斜坡的夹角为 $\beta$，炮弹的出口速度为 $v_0$，忽略空气阻力。求：
 
@@ -974,6 +1052,64 @@ a_{\mathrm{n}}=\sqrt{a^2-a_{\mathrm{t}}^2}=\sqrt{4.0^2-\frac{256}{20}}=\sqrt{3.2
 \]
 （教材答案为 $11.17\,\mathrm{m}$，系取 $a_{\mathrm{n}}\approx1.79\,\mathrm{m\cdot s^{-2}}$ 代入所致；用精确值 $a_{\mathrm{n}}=\sqrt{3.2}$ 计算得 $11.18\,\mathrm{m}$。）
 
+\xiti{1-26}\hwtag 一质点在半径为 $0.10\,\mathrm{m}$ 的圆周上运动，其角位置为 $\theta=2+4t^3$，式中 $\theta$ 的单位为 $\mathrm{rad}$，$t$ 的单位为 $\mathrm{s}$。（1）求在 $t=2.0\,\mathrm{s}$ 时质点的法向加速度和切向加速度；（2）当切向加速度的大小恰等于总加速度大小的一半时，$\theta$ 值为多少？（3）$t$ 为多少时，法向加速度和切向加速度的值相等？
+
+\sol 由 $\theta=2+4t^3$ 得
+\[
+\omega=\frac{\mathrm{d}\theta}{\mathrm{d}t}=12t^2,\qquad
+\alpha=\frac{\mathrm{d}\omega}{\mathrm{d}t}=24t.
+\]
+
+（1）$t=2.0\,\mathrm{s}$ 时
+\[
+\omega=12\times2.0^2=48\,\mathrm{rad\cdot s^{-1}},\qquad
+\alpha=24\times2.0=48\,\mathrm{rad\cdot s^{-2}}.
+\]
+法向加速度
+\[
+a_{\mathrm{n}}=R\omega^2=0.10\times48^2=230.4\approx2.30\times10^2\,\mathrm{m\cdot s^{-2}}.
+\]
+切向加速度
+\[
+a_{\mathrm{t}}=R\alpha=0.10\times48=4.80\,\mathrm{m\cdot s^{-2}}.
+\]
+
+（2）总加速度 $a=\sqrt{a_{\mathrm{t}}^2+a_{\mathrm{n}}^2}$。由 $a_{\mathrm{t}}=\dfrac12a$，得
+\[
+4a_{\mathrm{t}}^2=a_{\mathrm{t}}^2+a_{\mathrm{n}}^2
+\quad\Longrightarrow\quad
+a_{\mathrm{n}}=\sqrt3\,a_{\mathrm{t}}.
+\]
+即
+\[
+R\omega^2=\sqrt3\,R\alpha
+\quad\Longrightarrow\quad
+\omega^2=\sqrt3\,\alpha,
+\]
+代入 $\omega=12t^2$、$\alpha=24t$：
+\[
+(12t^2)^2=\sqrt3\times24t
+\quad\Longrightarrow\quad
+144t^4=24\sqrt3\,t
+\quad\Longrightarrow\quad
+t^3=\frac{\sqrt3}{6}.
+\]
+故 $t=\left(\dfrac{\sqrt3}{6}\right)^{1/3}\approx0.6609\,\mathrm{s}$。此时
+\[
+\theta=2+4t^3=2+4\times\frac{\sqrt3}{6}=2+\frac{2\sqrt3}{3}\approx3.15\,\mathrm{rad}.
+\]
+
+（3）令 $a_{\mathrm{n}}=a_{\mathrm{t}}$，即 $R\omega^2=R\alpha$，$\omega^2=\alpha$：
+\[
+144t^4=24t
+\quad\Longrightarrow\quad
+t^3=\frac16,
+\]
+故
+\[
+t=\left(\frac16\right)^{1/3}\approx0.55\,\mathrm{s}.
+\]
+
 \section{知识点 7：匀速率圆周运动和匀变速率圆周运动}
 \begin{keypoints}
 \begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
@@ -1210,6 +1346,22 @@ D. 是牛顿力学的基础
 \sol 答案：B、C、D（按多选题作答）。伽利略速度变换是在 $S'$ 系相对 $S$ 系作匀速直线平动、且 $v\ll c$ 的条件下导出的，A 错误；质点速度接近光速时须改用洛伦兹变换，B 正确；该变换只在两个惯性系之间成立，对加速参考系不适用，C 正确；绝对时空观与伽利略速度变换是牛顿力学的基石，D 正确。
 
 \subsection*{作业题}
+
+\xiti{1-29}\hwtag 在无风的下雨天，一列火车以 $v_1=20.0\,\mathrm{m\cdot s^{-1}}$ 的速度匀速前进，车内的旅客看见玻璃窗外的雨滴和竖直线成 $75^\circ$ 角下降。求雨滴下落的速度 $v_2$。（设下降的雨滴作匀速运动。）
+
+\sol 取地面为静止参考系 $S$，火车为运动参考系 $S'$，$S'$ 相对 $S$ 以速度 $u=v_1=20.0\,\mathrm{m\cdot s^{-1}}$ 沿 $x$ 轴正向运动。无风时雨滴相对地面的速度 $\boldsymbol{v}_2$ 竖直向下，大小为 $v_2$。
+
+雨滴相对火车的速度为
+\[
+\boldsymbol{v}'=\boldsymbol{v}_2-\boldsymbol{u},
+\]
+其分量：沿 $x$ 轴分量大小为 $v_1$（方向向后），竖直分量大小为 $v_2$（向下）。由题意，$\boldsymbol{v}'$ 与竖直方向的夹角为 $75^\circ$，故
+\[
+\tan75^\circ=\frac{v_1}{v_2},
+\qquad
+v_2=\frac{v_1}{\tan75^\circ}=\frac{20.0}{3.732}\approx5.36\,\mathrm{m\cdot s^{-1}}.
+\]
+即雨滴下落的速度为 $5.36\,\mathrm{m\cdot s^{-1}}$，方向竖直向下。
 
 \xiti{1-31}\hwtag 一人能在静水中以 $1.10\,\mathrm{m\cdot s^{-1}}$ 的速度划船前进，今欲横渡一宽为 $1.00\times10^3\,\mathrm{m}$、水流速度为 $0.55\,\mathrm{m\cdot s^{-1}}$ 的大河。（1）他若要从出发点横渡该河而到达正对岸的一点，应如何确定划行方向？船到达正对岸需多少时间？（2）如果希望用最短的时间过河，应如何确定划行方向？船到达对岸的位置在什么地方？
 

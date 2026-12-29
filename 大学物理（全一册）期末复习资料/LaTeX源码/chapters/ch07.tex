@@ -639,6 +639,48 @@ A.\ $B_R=2B_r$\qquad B.\ $B_R=B_r$\qquad C.\ $2B_R=B_r$\qquad D.\ $B_R=4B_r$
 
 \textbf{关键结论与易错点}\quad 关键结论：$I=\dfrac{4\sqrt2\,RB}{\mu_0}\approx1.73\times10^{9}\,\mathrm{A}$，方向由右手螺旋定则确定。易错点：（1）误用无限长直导线公式 $B=\mu_0I/(2\pi R)$；（2）误把 $x$ 取为 $0$ 或 $2R$，而本题北极到场点到圆电流圆心的轴向距离恰为 $x=R$；（3）忘记圆电流轴线上场强分母为 $2(R^2+x^2)^{3/2}$ 中的因子 2；（4）讨论电流流向时须结合所取地磁场方向，若北极磁场向上则电流绕向相反。
 
+\xiti{7-13}\hwtag（与课件例题 7.9 同题）如图所示，一个半径为 $R$ 的无限长半圆柱面导体，沿长度方向的电流 $I$ 在柱面上均匀分布，求半圆柱面轴线 $OO'$ 上的磁感强度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (1.4,0) arc (0:180:1.4);
+  \draw[dashed] (-1.4,0)--(1.4,0);
+  \fill (0,0) circle (1pt); \node[below] at (0,-0.05) {$O$};
+  \draw[-{Stealth}] (0,0)--(45:1.4) node[midway,above left=-1pt]{$R$};
+  \node at (0.35,0.22) {$\odot\,I$};
+  \node at (0,1.72) {半圆柱面};
+  \draw[-{Stealth},blue!60!black] (0,0)--(1.02,0);
+  \node[above right] at (0.98,0) {$\boldsymbol{B}$};
+\end{tikzpicture}
+\figcaption{题图 7-13\quad 无限长半圆柱面载流导体的横截面}
+\end{center}
+
+\analysis 取垂直于轴线的横截面，半圆弧半径为 $R$，轴线 $OO'$ 过圆心 $O$ 且垂直于横截面。把半圆柱面分成许多平行于轴线的无限长窄条，每条窄条在轴线处产生的磁场按无限长直导线公式计算；由对称性，垂直于直径方向的分量相互抵消，沿直径方向的分量叠加。
+
+\sol 电流 $I$ 均匀分布在半圆弧上，弧长为 $\pi R$，故面电流线密度为
+\[
+  \frac{\mathrm{d}I}{\mathrm{d}l}=\frac{I}{\pi R}.
+\]
+在角 $\theta$ 处取弧元 $\mathrm{d}l=R\,\mathrm{d}\theta$，其电流为
+\[
+  \mathrm{d}I=\frac{I}{\pi R}\cdot R\,\mathrm{d}\theta
+  =\frac{I}{\pi}\mathrm{d}\theta.
+\]
+每条无限长窄条在轴线处产生的磁感强度大小为
+\[
+  \mathrm{d}B=\frac{\mu_0\mathrm{d}I}{2\pi R}
+  =\frac{\mu_0I}{2\pi^2R}\mathrm{d}\theta,
+\]
+方向在横截面内、垂直于该窄条到 $O$ 点的半径。将 $\mathrm{d}\boldsymbol{B}$ 分解：沿半圆弧对称轴（垂直于直径）的分量为 $\mathrm{d}B\cos\theta$，由左右对称相互抵消，$\int_0^\pi\cos\theta\,\mathrm{d}\theta=0$；沿直径方向的分量为 $\mathrm{d}B\sin\theta$，各窄条贡献方向相同。故
+\[
+  B=\int_0^\pi\frac{\mu_0I}{2\pi^2R}\sin\theta\,\mathrm{d}\theta
+  =\frac{\mu_0I}{2\pi^2R}\left[-\cos\theta\right]_0^\pi
+  =\frac{\mu_0I}{\pi^2R}.
+\]
+方向沿横截面内的直径方向（垂直于半圆弧的对称轴）；按图中电流垂直纸面向外，由右手螺旋定则确定其指向 $+x$（向右），电流反向时磁场反向。
+
+\textbf{关键结论与易错点}\quad 关键结论：$B=\dfrac{\mu_0I}{\pi^2R}$，方向沿横截面内的直径方向。易错点：（1）电流只分布在长为 $\pi R$ 的半圆弧上，面电流线密度为 $\dfrac{I}{\pi R}$，不是 $\dfrac{I}{2\pi R}$；（2）分解时保留沿直径方向的分量 $\mathrm{d}B\sin\theta$，垂直于直径的对称轴方向分量相互抵消；（3）不能直接套用无限长直导线公式 $\dfrac{\mu_0I}{2\pi R}$；（4）方向须结合电流绕向由右手螺旋定则确定。
+
 \section{知识点 5：运动电荷的磁场}
 \begin{keypoints}
 \begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
@@ -892,6 +934,76 @@ A.\ $0.25\,\mathrm{Wb}$\qquad B.\ $2.5\times10^{-5}\,\mathrm{Wb}$\qquad C.\ $100
   \oint_S\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{S}=0.
 \]
 条形磁铁外部磁感线从 N 极出发回到 S 极，磁感线为闭合曲线。闭合曲面把整块磁铁包住后，穿入与穿出的磁感线数目相等，代数和为零，故总磁通为零。B 项 $2.5\times10^{-5}\,\mathrm{Wb}$ 是 $B\cdot S=5\times10^{-2}\times5\times10^{-4}$ 的数值，只对应 N 极截面处一小块面积的磁通，并非闭合曲面的总磁通；A、C 量级无依据。
+
+\subsection*{作业题}
+
+\xiti{7-15}\hwtag（与课件习题 课7-1 同题）如图所示，载流长直导线的电流为 $I$，试求通过矩形面积的磁通量。矩形高为 $l$，两竖直边到直导线的距离分别为 $d_1$ 和 $d_2$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,-2.0)--(0,2.0);
+  \draw[-{Stealth}] (0,0.8)--(0,1.4) node[right]{$I$};
+  \draw[thick,blue!60!black] (0.8,-1.0) rectangle (2.2,1.2);
+  \draw[<->] (0,-1.25)--(0.8,-1.25) node[midway,below]{$d_1$};
+  \draw[<->] (0,-1.65)--(2.2,-1.65) node[midway,below]{$d_2$};
+  \draw[<->] (2.45,-1.0)--(2.45,1.2) node[midway,right]{$l$};
+\end{tikzpicture}
+\figcaption{题图 7-15\quad 长直导线旁的矩形平面}
+\end{center}
+
+\analysis 长直导线周围的磁场是非均匀场，距导线 $r$ 处 $B=\mu_0I/(2\pi r)$ 随 $r$ 变化，不能直接用 $\Phi=BS$。在矩形内取距导线 $r$、宽 $\mathrm{d}r$、高 $l$ 的竖直窄条为面积元，写出 $\mathrm{d}\Phi=B\,l\,\mathrm{d}r$，再对 $r$ 从 $d_1$ 积分到 $d_2$。
+
+\sol 以长直导线为轴，距导线垂直距离为 $r$ 处的磁感强度大小为
+\[
+  B(r)=\frac{\mu_0I}{2\pi r},
+\]
+在矩形平面内方向垂直于平面（与矩形平面法线平行）。在矩形内取宽 $\mathrm{d}r$、长 $l$ 的窄条面元 $\mathrm{d}S=l\,\mathrm{d}r$，其磁通量为
+\[
+  \mathrm{d}\Phi=B(r)\,\mathrm{d}S
+  =\frac{\mu_0Il}{2\pi}\frac{\mathrm{d}r}{r}.
+\]
+矩形位于距导线 $d_1$ 到 $d_2$ 之间，总磁通量为
+\[
+  \Phi=\int_{d_1}^{d_2}\frac{\mu_0Il}{2\pi}\frac{\mathrm{d}r}{r}
+  =\frac{\mu_0Il}{2\pi}\ln\frac{d_2}{d_1}.
+\]
+结果单位为 $\mathrm{Wb}$。
+
+\textbf{关键结论与易错点}\quad 关键结论：$\Phi=\dfrac{\mu_0Il}{2\pi}\ln\dfrac{d_2}{d_1}$。易错点：（1）磁场随距离变化，必须用积分 $\Phi=\int B\,\mathrm{d}S$，不能直接用 $\Phi=BS$；（2）积分下限是近边距离 $d_1$，上限是远边距离 $d_2$，若误以为矩形宽为 $d_2$ 会漏掉 $d_1$；（3）面积元取竖直窄条 $\mathrm{d}S=l\,\mathrm{d}r$，窄条各处磁感强度近似相同。
+
+\xiti{7-20}\hwtag 电流 $I$ 均匀地流过半径为 $R$ 的圆形长直导线，试计算单位长度导线中通过图中所示剖面的磁通量。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,0) ellipse (0.42 and 1.15);
+  \draw[thick] (3.3,0) ellipse (0.42 and 1.15);
+  \draw[thick] (0,1.15)--(3.3,1.15);
+  \draw[thick] (0,-1.15)--(3.3,-1.15);
+  \fill[gray!25] (0,0)--(0.21,-1.0)--(3.51,-1.0)--(3.3,0)--cycle;
+  \draw[thick] (0,0)--(0.21,-1.0)--(3.51,-1.0)--(3.3,0);
+  \draw[dash dot] (-0.75,0)--(3.95,0);
+  \node[left] at (0.02,-0.55) {$R$};
+  \draw[-{Stealth},thick] (2.1,0.55)--(1.35,0.55) node[midway,above]{$I$};
+\end{tikzpicture}
+\figcaption{题图 7-20\quad 圆形长直导线与所取纵剖面（阴影）}
+\end{center}
+
+\analysis 先由安培环路定理求导线内部距轴线 $r$ 处的磁感强度 $B(r)=\mu_0Ir/(2\pi R^2)$，该磁场在纵剖面内与剖面垂直。取单位长度、宽 $\mathrm{d}r$ 的窄条面积元 $\mathrm{d}S=1\cdot\mathrm{d}r$，对 $r$ 从 $0$ 到 $R$ 积分。
+
+\sol 电流 $I$ 在圆形长直导线横截面上均匀分布，电流密度 $j=I/(\pi R^2)$。由安培环路定理，导线内部距轴线 $r$（$r\le R$）处的磁感强度为
+\[
+  B(r)=\frac{\mu_0Ir}{2\pi R^2},
+\]
+方向沿以轴线为心的圆周切线，与图中所示纵剖面垂直。单位长度导线中通过该纵剖面的磁通量：取宽 $\mathrm{d}r$、长 $1\,\mathrm{m}$ 的窄条面积元（$r$ 从 $0$ 到 $R$），故
+\[
+  \Phi=\int_0^R B(r)\cdot1\cdot\mathrm{d}r
+  =\int_0^R\frac{\mu_0Ir}{2\pi R^2}\mathrm{d}r
+  =\frac{\mu_0I}{2\pi R^2}\cdot\frac{R^2}{2}
+  =\frac{\mu_0I}{4\pi}.
+\]
+结果与导线半径 $R$ 无关，单位长度磁通量的单位为 $\mathrm{Wb\cdot m^{-1}}$（即 $\mathrm{T\cdot m}$）。
+
+\textbf{关键结论与易错点}\quad 关键结论：单位长度导线中通过该纵剖面的磁通量为 $\Phi=\dfrac{\mu_0I}{4\pi}$。易错点：（1）导线内部磁场 $B\propto r$，须先由安培环路定理求内部磁场，不能误用外部公式 $\mu_0I/(2\pi r)$；（2）图中剖面是从轴线到表面的半直径纵剖面（径向宽度 $R$），积分区间为 $0\le r\le R$，不是整个直径宽度 $2R$；（3）磁场在纵剖面内与剖面垂直，且随 $r$ 变化，必须积分；（4）题求的是单位长度磁通量，面积元中沿轴线长度取 $1\,\mathrm{m}$。
 
 \section{知识点 7：安培环路定理及其应用}
 \begin{keypoints}
@@ -1220,6 +1332,45 @@ D.\ $\displaystyle\oint_{L_1}\boldsymbol{B}\cdot\mathrm{d}\boldsymbol{l}\ne\oint
 \end{keypoints}
 
 \subsection*{作业题}
+
+\xiti{7-29}\hwtag 如图所示，在 $B=0.01\,\mathrm{T}$ 的均匀磁场中，电子以 $v=10^{4}\,\mathrm{m\cdot s^{-1}}$ 的速度在磁场中通过点 A 运动，电子运动速度和磁场 $\boldsymbol{B}$ 的夹角为 $30^\circ$。求电子的轨道半径和旋转频率。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \foreach \y in {0,0.6,1.2,1.8}
+    \draw[-{Stealth}] (-0.3,\y)--(2.8,\y);
+  \node[right] at (2.85,1.8) {$\boldsymbol{B}$};
+  \fill (0.3,0) circle (1.1pt); \node[below] at (0.3,-0.05) {$A$};
+  \draw[-{Stealth},thick,blue!60!black] (0.3,0)--++(30:1.5) node[right]{$\boldsymbol{v}$};
+  \draw (0.75,0) arc (0:30:0.45);
+  \node at (1.0,0.22) {$30^\circ$};
+\end{tikzpicture}
+\figcaption{题图 7-29\quad 电子斜射入均匀磁场}
+\end{center}
+
+\analysis 电子速度与磁场斜交，分解为平行于磁场的分量 $v_\parallel=v\cos\theta$ 与垂直于磁场的分量 $v_\perp=v\sin\theta$。平行分量不受磁场影响，电子沿磁场方向作匀速直线运动；垂直分量使电子在垂直于 $\boldsymbol{B}$ 的平面内作匀速圆周运动，合运动为螺旋运动。轨道半径由 $R=m_ev_\perp/(eB)$ 决定，旋转频率即回旋频率 $f=eB/(2\pi m_e)$，与速度无关。
+
+\sol 电子速度垂直磁场分量
+\[
+  v_\perp=v\sin30^\circ=10^{4}\times0.5=5.0\times10^{3}\,\mathrm{m\cdot s^{-1}}.
+\]
+取电子质量 $m_e=9.11\times10^{-31}\,\mathrm{kg}$、元电荷 $e=1.60\times10^{-19}\,\mathrm{C}$。电子作螺旋运动，轨道半径
+\[
+  R=\frac{m_ev_\perp}{eB}
+  =\frac{9.11\times10^{-31}\times5.0\times10^{3}}
+  {1.60\times10^{-19}\times0.01}\,\mathrm{m}
+  \approx2.84\times10^{-6}\,\mathrm{m}.
+\]
+旋转频率（回旋频率）
+\[
+  f=\frac{eB}{2\pi m_e}
+  =\frac{1.60\times10^{-19}\times0.01}
+  {2\pi\times9.11\times10^{-31}}\,\mathrm{Hz}
+  \approx2.80\times10^{8}\,\mathrm{Hz}.
+\]
+故轨道半径约 $2.84\times10^{-6}\,\mathrm{m}$，旋转频率约 $2.80\times10^{8}\,\mathrm{Hz}$。
+
+\textbf{关键结论与易错点}\quad 关键结论：轨道半径 $R=\dfrac{m_ev\sin30^\circ}{eB}\approx2.84\times10^{-6}\,\mathrm{m}$，旋转频率 $f=\dfrac{eB}{2\pi m_e}\approx2.80\times10^{8}\,\mathrm{Hz}$。易错点：（1）$v$ 与 $\boldsymbol{B}$ 成 $30^\circ$ 时只有垂直分量 $v_\perp=v\sin30^\circ$ 参与圆周运动，误用 $v$ 会使半径偏大；（2）旋转频率只由 $eB/(2\pi m_e)$ 决定，与速度大小和夹角无关；（3）电子虽带负电，回旋半径与频率公式中取电荷量大小 $e$ 即可；（4）注意 $0.01\,\mathrm{T}$ 与 $10^{4}\,\mathrm{m\cdot s^{-1}}$ 的单位统一。
 
 \xiti{7-36}\hwtag 从太阳射来的速度为 $0.80\times10^{7}\,\mathrm{m\cdot s^{-1}}$ 的电子进入地球赤道上空高层范艾仑辐射带中，该处磁场为 $4.0\times10^{-7}\,\mathrm{T}$，此电子回转轨道半径为多少？若电子沿地球磁场的磁感线旋进到地磁北极附近，地磁北极附近磁场为 $2.0\times10^{-5}\,\mathrm{T}$，其轨道半径又为多少？
 
@@ -1664,6 +1815,69 @@ A.\ 向左\qquad B.\ 向右\qquad C.\ 垂直纸面向内\qquad D.\ 垂直纸面�
 \end{center}
 
 \sol 答案 A（向左）。直导线 $I_1$ 在右侧产生的磁场垂直纸面向里，大小 $B=\dfrac{\mu_0I_1}{2\pi x}$（$x$ 为到直导线的距离）。回路四边受力：上、下两条水平边电流方向相反（上边向右、下边向左），所处磁场相同，受力大小相等、方向相反（上边向上、下边向下），互相抵消。左侧边电流向上，与 $I_1$ 同向，受安培力指向直导线（向左）；右侧边电流向下，与 $I_1$ 反向，受安培力向右（排斥）。左侧边离直导线更近，所在处磁场更强，故吸引力大于排斥力，合力向左，指向直导线。
+
+\subsection*{作业题}
+
+\xiti{7-37}\hwtag 如图所示，一根长直导线载有电流 $I_1=30\,\mathrm{A}$，矩形回路载有电流 $I_2=20\,\mathrm{A}$。试计算作用在回路上的合力。已知 $d=1.0\,\mathrm{cm}$，$b=8.0\,\mathrm{cm}$，$l=0.12\,\mathrm{m}$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (0,-1.8)--(0,1.8);
+  \draw[-{Stealth}] (0,0.2)--(0,0.9) node[right]{$I_1$};
+  \draw[thick,blue!60!black] (0.9,-1.1) rectangle (2.4,1.25);
+  \draw[-{Stealth}] (1.02,-0.5)--(1.02,0.5) node[midway,right]{$I_2$};
+  \draw[-{Stealth}] (2.28,0.5)--(2.28,-0.5);
+  \draw[<->] (0,-1.35)--(0.9,-1.35) node[midway,below]{$d$};
+  \draw[<->] (0.9,-1.75)--(2.4,-1.75) node[midway,below]{$b$};
+  \draw[<->] (2.65,-1.1)--(2.65,1.25) node[midway,right]{$l$};
+\end{tikzpicture}
+\figcaption{题图 7-37\quad 长直导线与矩形载流回路}
+\end{center}
+
+\analysis 长直导线在右侧产生垂直纸面向里的非均匀磁场 $B=\mu_0I_1/(2\pi r)$，$r$ 为到直导线的距离。矩形回路的上、下两条水平边电流方向相反、所处磁场分布相同，所受安培力等大反向，互相抵消；左、右两条竖直边与直导线平行，受安培力均沿水平方向但大小不等。左侧近边电流向上、与 $I_1$ 同向，受吸引力指向直导线；右侧远边电流向下、与 $I_1$ 反向，受排斥力背离直导线。求出两边安培力后求合力。
+
+\sol 矩形回路四条边所受安培力：上下两条水平边所受安培力大小相等、方向相反，互相抵消；左右两条竖直边（与直导线平行）受力在同一直线上但大小不等。
+
+近边（距直导线 $d$）处磁感强度
+\[
+  B_1=\frac{\mu_0I_1}{2\pi d}.
+\]
+近边电流 $I_2$ 与 $I_1$ 同向（向上），所受安培力方向指向直导线（吸引），大小
+\[
+  F_1=B_1I_2l=\frac{\mu_0I_1I_2l}{2\pi d}.
+\]
+远边（距直导线 $d+b$）处
+\[
+  B_2=\frac{\mu_0I_1}{2\pi(d+b)},
+\]
+远边电流向下（与 $I_1$ 反向），所受安培力方向背离直导线（排斥），大小
+\[
+  F_2=\frac{\mu_0I_1I_2l}{2\pi(d+b)}.
+\]
+回路所受合力大小为
+\[
+  F=F_1-F_2
+  =\frac{\mu_0I_1I_2l}{2\pi}
+  \left(\frac1d-\frac{1}{d+b}\right).
+\]
+代入数值：$\mu_0/(2\pi)=2.0\times10^{-7}\,\mathrm{N\cdot A^{-2}}$，
+\[
+  \frac{\mu_0I_1I_2l}{2\pi}
+  =2.0\times10^{-7}\times30\times20\times0.12
+  =1.44\times10^{-5}\,\mathrm{N\cdot m}.
+\]
+\[
+  \frac1d-\frac{1}{d+b}
+  =\frac{1}{0.010}-\frac{1}{0.010+0.080}
+  =100-11.11=88.89\,\mathrm{m^{-1}}.
+\]
+\[
+  F=1.44\times10^{-5}\times88.89\,\mathrm{N}
+  \approx1.28\times10^{-3}\,\mathrm{N}.
+\]
+方向指向长直导线（吸引）。故作用在回路上的合力约为 $1.28\times10^{-3}\,\mathrm{N}$，方向向左（靠近直导线）。
+
+\textbf{关键结论与易错点}\quad 关键结论：$F=\dfrac{\mu_0I_1I_2l}{2\pi}\left(\dfrac1d-\dfrac1{d+b}\right)\approx1.28\times10^{-3}\,\mathrm{N}$，方向指向长直导线（向左）。易错点：（1）只有与直导线平行的左、右两边对合力有贡献，上下两边受力互相抵消；（2）远边到直导线的距离是 $d+b$，不是 $b$ 或 $d$；（3）近边电流与 $I_1$ 同向相吸、远边反向相斥，合力为两力之差，方向由较大的近边吸引力决定；（4）代入时长度用 $\mathrm{m}$：$d=0.010\,\mathrm{m}$、$b=0.080\,\mathrm{m}$，中间量 $1.44\times10^{-5}\,\mathrm{N\cdot m}$ 与括号内 $88.89\,\mathrm{m^{-1}}$ 相乘得牛顿。
 
 \section{知识点 10：磁场中的磁介质}
 \begin{keypoints}

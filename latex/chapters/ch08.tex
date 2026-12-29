@@ -219,6 +219,20 @@ D.\ 线圈中感应电流方向无法确定
 
 \subsection*{作业题}
 
+\xiti{8-6}\hwtag 一个铁芯上绕有线圈 100 匝，已知铁芯中磁通量与时间的关系为 $\varPhi=8.0\times10^{-5}\sin100\pi t$，式中 $\varPhi$ 的单位为 $\mathrm{Wb}$，$t$ 的单位为 $\mathrm{s}$。求在 $t=1.0\times10^{-2}\,\mathrm{s}$ 时，线圈中的感应电动势。
+
+\sol 线圈匝数 $N=100$，由电磁感应定律
+\[
+  \mathcal{E}_{\mathrm{i}}=-N\frac{\mathrm{d}\varPhi}{\mathrm{d}t}
+  =-100\times8.0\times10^{-5}\times100\pi\cos100\pi t
+  =-2.51\cos100\pi t\ (\mathrm{V}).
+\]
+当 $t=1.0\times10^{-2}\,\mathrm{s}$ 时，$100\pi t=\pi$，$\cos\pi=-1$，故
+\[
+  \mathcal{E}_{\mathrm{i}}=-2.51\times(-1)\,\mathrm{V}=2.51\,\mathrm{V}.
+\]
+（负号表示感应电动势的方向与磁通量增加的方向对应的正方向相反；此时磁通量正在减少，感应电动势为正。）
+
 \xiti{8-7}\hwtag （补充习题第 1 题同题）两根相距为 $d$ 的无限长平行直导线，通以大小相等流向相反的电流，且电流均以 $\dfrac{\mathrm{d}I}{\mathrm{d}t}$ 的变化率增长。若有一边长为 $d$ 的正方形线圈与两导线处于同一平面内，如图所示，求线圈中的感应电动势。
 
 \begin{center}
@@ -795,6 +809,41 @@ D.\ 有稳定恒电流从 $A$ 点流向 $B$ 点
 
 \subsection*{作业题}
 
+\xiti{8-13}\hwtag 如图所示，长为 $L$ 的导体棒 $OP$ 处于均匀磁场中，并绕 $OO'$ 轴以角速度 $\omega$ 旋转，棒与转轴间的夹角恒为 $\theta$，磁感强度 $\boldsymbol{B}$ 与转轴平行。求 $OP$ 棒在图示位置处的电动势。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[dash dot] (0,-1.9) -- (0,2.1);
+  \node[left] at (0,2.1) {$O'$};
+  \node[left] at (0,0) {$O$};
+  \draw[very thick,blue!60!black] (0,0) -- (58:2.2);
+  \node[right] at (58:2.2) {$P$};
+  \draw (0,0.8) arc (90:58:0.8);
+  \node at (72:1.05) {$\theta$};
+  \draw[-{Stealth},thick] (1.35,1.1) -- (1.35,2.0) node[above] {$\boldsymbol{B}$};
+  \draw[-{Stealth}] (-0.55,1.5) arc (150:390:0.3 and 0.12);
+  \node at (-0.95,1.65) {$\omega$};
+\end{tikzpicture}
+\figcaption{题图 8-13}
+\end{center}
+
+\sol 在棒上距 $O$ 为 $l$ 处取线元 $\mathrm{d}l$，该线元到转轴的距离（旋转半径）为 $\rho=l\sin\theta$，其速度大小为
+\[
+  v=\omega\rho=\omega l\sin\theta.
+\]
+速度 $\boldsymbol{v}$ 垂直于转轴与线元所在的平面；$\boldsymbol{v}\perp\boldsymbol{B}$，故 $\boldsymbol{v}\times\boldsymbol{B}$ 的大小为 $vB$，方向垂直于转轴（沿径向）。线元 $\mathrm{d}\boldsymbol{l}$ 与转轴成 $\theta$ 角，故 $\boldsymbol{v}\times\boldsymbol{B}$ 与 $\mathrm{d}\boldsymbol{l}$ 的夹角为 $90^\circ-\theta$。于是
+\[
+  \mathrm{d}\mathcal{E}_{\mathrm{i}}=(\boldsymbol{v}\times\boldsymbol{B})\cdot\mathrm{d}\boldsymbol{l}
+  =vB\sin\theta\,\mathrm{d}l
+  =B\omega l\sin^{2}\theta\,\mathrm{d}l.
+\]
+沿棒积分（$0\leqslant l\leqslant L$）：
+\[
+  \mathcal{E}_{\mathrm{i}}=\int_{0}^{L}B\omega l\sin^{2}\theta\,\mathrm{d}l
+  =\frac12B\omega L^{2}\sin^{2}\theta
+  =\frac12B\omega(L\sin\theta)^{2}.
+\]
+
 \xiti{8-14}\hwtag 如图所示，金属杆 $AB$ 以匀速率 $v=2.0\,\mathrm{m\cdot s^{-1}}$ 平行于一根长直导线移动，此导线通有电流 $I=40\,\mathrm{A}$。问此杆中的感应电动势为多大？杆的哪一端电势较高？
 
 \begin{center}
@@ -1320,6 +1369,52 @@ D.\ 螺线管中单位长度的匝数越多，螺线管的自感系数越大
 \]
 若螺绕环充有相对磁导率为 $\mu_r$ 的均匀磁介质，则 $\mu=\mu_0\mu_r$。
 
+\subsection*{作业题}
+
+\xiti{8-21}\hwtag 如图所示，螺线管的管心是两个套在一起的同轴圆柱体，其截面积分别为 $S_1$ 和 $S_2$，磁导率分别为 $\mu_1$ 和 $\mu_2$，管长为 $l$，匝数为 $N$，求螺线管的自感（设管的截面积很小）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  % 圆柱体
+  \draw[thick] (-1.2,1.2) ellipse (1.2 and 0.38);
+  \draw[thick] (-1.2,1.2) -- (-1.2,-1.2);
+  \draw[thick] (1.2,1.2) -- (1.2,-1.2);
+  \draw[thick] (-1.2,-1.2) arc (180:360:1.2 and 0.38);
+  \draw[dashed] (-1.2,-1.2) arc (180:0:1.2 and 0.38);
+  % 两种介质
+  \draw[thick] (0,1.2) ellipse (0.55 and 0.17);
+  \node at (0,1.2) {$\mu_1,S_1$};
+  \node at (0.85,0.92) {$\mu_2,S_2$};
+  % 绕组示意
+  \foreach \y in {-0.9,-0.6,-0.3,0,0.3,0.6} {
+    \draw[thin] (-1.2,\y) -- (1.2,\y);
+  }
+  % 尺寸
+  \draw[{Stealth}-{Stealth}] (-1.55,1.2) -- (-1.55,-1.2) node[midway,left] {$l$};
+  \node[right] at (1.35,0) {$N$};
+\end{tikzpicture}
+\figcaption{题图 8-21}
+\end{center}
+
+\sol 设螺线管通有电流 $I$。因管长 $l$ 远大于截面尺寸，管内磁场可视为均匀；对长直螺线管，磁场强度沿轴向，大小为
+\[
+  H=nI=\frac{NI}{l},
+\]
+且两种介质中 $H$ 相同（由安培环路定理 $\oint\boldsymbol{H}\cdot\mathrm{d}\boldsymbol{l}=NI$）。故两介质中的磁感强度分别为
+\[
+  B_1=\mu_1H=\frac{\mu_1NI}{l},\qquad
+  B_2=\mu_2H=\frac{\mu_2NI}{l}.
+\]
+穿过每一匝线圈的磁通量为
+\[
+  \varPhi=B_1S_1+B_2S_2=\frac{NI}{l}(\mu_1S_1+\mu_2S_2).
+\]
+磁链 $N\varPhi=\dfrac{N^2I}{l}(\mu_1S_1+\mu_2S_2)$，故自感为
+\[
+  L=\frac{N\varPhi}{I}
+  =\frac{N^2(\mu_1S_1+\mu_2S_2)}{l}.
+\]
+
 \section{知识点 5：互感电动势\quad 互感}
 \begin{keypoints}
 \begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
@@ -1557,6 +1652,44 @@ D.\ 螺线管中单位长度的匝数越多，螺线管的自感系数越大
 (4) 直导线中电流变化：互感是回路的固有属性，与电流大小及其变化无关，故互感 \textbf{不变}。
 
 综上：(1) 不变；(2) 变；(3) 变；(4) 不变。
+
+\subsection*{作业题}
+
+\xiti{8-25}\hwtag 如图所示，两个同轴单匝圆线圈 A、C 的半径分别为 $R$ 和 $r$，两个线圈相距为 $d$。若 $r$ 很小，则可认为线圈 A 在线圈 C 处所产生的磁场是均匀的。求两个线圈的互感。若线圈 C 的匝数为 $N$ 匝，则互感又为多少？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[dash dot] (-2.1,0) -- (2.9,0);
+  \draw[thick,blue!60!black] (-1.2,0) ellipse (0.32 and 1.25);
+  \draw[thick,blue!60!black] (1.7,0) ellipse (0.13 and 0.42);
+  \draw[-{Stealth}] (-1.2,0) -- (-1.2+0.32*0.5,1.25*0.866) node[above left=-2pt] {$R$};
+  \draw[-{Stealth}] (1.7,0) -- (1.7+0.13*0.5,0.42*0.866) node[above right=-2pt] {$r$};
+  \node[right] at (-0.82,0.12) {$A$};
+  \node[below] at (1.7,-0.48) {$C$};
+  \draw[{Stealth}-{Stealth}] (-1.2,-1.55) -- (1.7,-1.55) node[midway,below] {$d$};
+  \draw[dashed] (-1.2,-1.25) -- (-1.2,-1.65);
+  \draw[dashed] (1.7,-0.45) -- (1.7,-1.65);
+\end{tikzpicture}
+\figcaption{题图 8-25}
+\end{center}
+
+\sol 线圈 A 中通电流 $I$ 时，在线圈 A 轴线上距其中心 $d$ 处的磁感强度为
+\[
+  B=\frac{\mu_0IR^{2}}{2(R^{2}+d^{2})^{3/2}}.
+\]
+由于 $r$ 很小，可认为线圈 C 所在处磁场均匀，穿过单匝线圈 C 的磁通量为
+\[
+  \varPhi=BS_C=\frac{\mu_0IR^{2}\pi r^{2}}{2(R^{2}+d^{2})^{3/2}}.
+\]
+由互感定义得
+\[
+  M=\frac{\varPhi}{I}=\frac{\mu_0\pi R^{2}r^{2}}{2(R^{2}+d^{2})^{3/2}}.
+\]
+若线圈 C 有 $N$ 匝，则磁链为 $N\varPhi$，互感为
+\[
+  M_N=\frac{N\varPhi}{I}=\frac{\mu_0\pi NR^{2}r^{2}}{2(R^{2}+d^{2})^{3/2}},
+\]
+即互感为单匝时的 $N$ 倍。
 
 \section{知识点 6：磁场的能量\quad 磁场能量密度}
 \begin{keypoints}

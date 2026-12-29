@@ -611,6 +611,83 @@ y=A\cos\left(\frac{\pi}{2}+\frac{2\pi x}{\lambda}+\pi\right)=A\cos\left(\frac{2\
 
 \subsection*{作业题}
 
+\xiti{10-11}\hwtag 如图所示，一平面波在介质中以波速 $u=20\,\mathrm{m\cdot s^{-1}}$ 沿 $x$ 轴负方向传播，已知点 A 的振动方程为 $y=3\times10^{-2}\cos(4\pi t+\pi)$，式中 $y$ 的单位为 $\mathrm{m}$，$t$ 的单位为 $\mathrm{s}$。（1）以点 A 为坐标原点写出波的表达式；（2）以距点 A 为 $5\,\mathrm{m}$ 处的点 B 为坐标原点，写出波的表达式。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.85]
+  \draw[->] (0,0) -- (6.0,0) node[below] {$x$};
+  \fill (1.2,0) circle (1.5pt); \node[below] at (1.2,-0.1) {$B$};
+  \fill (4.2,0) circle (1.5pt); \node[below] at (4.2,-0.1) {$A$};
+  \draw[->,thick,blue!70!black] (3.2,0.6) -- (1.2,0.6) node[midway,above] {$u$};
+\end{tikzpicture}
+\figcaption{习题 10-11 图}
+\end{center}
+
+\sol \analysis 波沿 $x$ 轴负方向传播，波函数均应取 $t+\dfrac{x}{u}$ 的形式；点 B 在点 A 上游（左侧），波先传到 B，故 B 的相位比 A 超前 $2\pi\dfrac{\overline{AB}}{\lambda}$。
+
+由点 A 的振动方程可知振幅 $A=3\times10^{-2}\,\mathrm{m}$，角频率 $\omega=4\pi\,\mathrm{rad\cdot s^{-1}}$，初相 $\varphi=\pi$。周期与波长为
+\[
+T=\frac{2\pi}{\omega}=\frac{2\pi}{4\pi}\,\mathrm{s}=0.5\,\mathrm{s},\qquad
+\lambda=uT=20\times0.5\,\mathrm{m}=10\,\mathrm{m}.
+\]
+（1）以点 A 为坐标原点，波沿 $x$ 轴负方向传播，波函数形式为 $y=A\cos\left[\omega\left(t+\dfrac{x}{u}\right)+\varphi\right]$。代入 $\varphi=\pi$ 得
+\[
+y=3\times10^{-2}\cos\left[4\pi\left(t+\frac{x}{20}\right)+\pi\right]\quad(\mathrm{m}).
+\]
+（2）由图，点 B 在点 A 左侧 $5\,\mathrm{m}$ 处，波沿 $-x$ 方向传播先到达 B，B 的相位比 A 超前
+\[
+\Delta\varphi=2\pi\frac{5}{\lambda}=2\pi\times\frac{5}{10}=\pi,
+\]
+所以点 B 的振动方程为
+\[
+y_B=3\times10^{-2}\cos(4\pi t+\pi+\pi)=3\times10^{-2}\cos(4\pi t)\quad(\mathrm{m}).
+\]
+以 B 为坐标原点，波仍沿 $x$ 轴负方向传播，初相为零，故
+\[
+y=3\times10^{-2}\cos\left[4\pi\left(t+\frac{x}{20}\right)\right]\quad(\mathrm{m}).
+\]
+检验：令 $x=5\,\mathrm{m}$（即 A 点相对 B 的坐标），得 $y=3\times10^{-2}\cos\left(4\pi t+\pi\right)$，与点 A 的振动方程一致。
+
+\xiti{10-13}\hwtag 波源作简谐振动，周期为 $0.02\,\mathrm{s}$，该振动以 $100\,\mathrm{m\cdot s^{-1}}$ 的速度沿直线传播。设 $t=0$ 时，波源处的质点经平衡位置向正方向运动。求：（1）距波源 $15.0\,\mathrm{m}$ 和 $5.0\,\mathrm{m}$ 两处质点的运动方程和初相；（2）距波源分别为 $16.0\,\mathrm{m}$ 和 $17.0\,\mathrm{m}$ 的两质点间的相位差。
+
+\sol \analysis 先由周期与波速求角频率 $\omega$ 和波长 $\lambda$；再由 $t=0$ 时波源处质点的位移与运动方向确定波源初相，写出波函数；把给定的 $x$ 代入得各点运动方程与初相；两点相位差由 $\Delta\varphi=\dfrac{2\pi}{\lambda}\Delta x$ 求得。
+
+波源振动的角频率与波长分别为
+\[
+\omega=\frac{2\pi}{T}=\frac{2\pi}{0.02}\,\mathrm{rad\cdot s^{-1}}=100\pi\,\mathrm{rad\cdot s^{-1}},\qquad
+\lambda=uT=100\times0.02\,\mathrm{m}=2.0\,\mathrm{m}.
+\]
+$t=0$ 时波源处质点经平衡位置并向正方向运动：设波源振动为 $y_0=A\cos(\omega t+\varphi_0)$，则 $A\cos\varphi_0=0$，且 $-\omega A\sin\varphi_0>0$，即 $\sin\varphi_0<0$，故 $\varphi_0=-\dfrac{\pi}{2}$，
+\[
+y_0=A\cos\left(100\pi t-\frac{\pi}{2}\right).
+\]
+取波沿 $x$ 轴正向传播，波函数为
+\[
+y=A\cos\left[100\pi\left(t-\frac{x}{100}\right)-\frac{\pi}{2}\right]
+=A\cos\left(100\pi t-\pi x-\frac{\pi}{2}\right).
+\]
+（1）$x=15.0\,\mathrm{m}$ 处：
+\[
+y_1=A\cos\left(100\pi t-15\pi-\frac{\pi}{2}\right)
+=A\cos(100\pi t-15.5\pi)
+=A\cos\left(100\pi t+\frac{\pi}{2}\right),
+\]
+其初相为 $\varphi_{10}=\dfrac{\pi}{2}$（与 $-15.5\pi$ 相差 $16\pi$，同相）。
+
+$x=5.0\,\mathrm{m}$ 处：
+\[
+y_2=A\cos\left(100\pi t-5\pi-\frac{\pi}{2}\right)
+=A\cos(100\pi t-5.5\pi)
+=A\cos\left(100\pi t+\frac{\pi}{2}\right),
+\]
+其初相为 $\varphi_{20}=\dfrac{\pi}{2}$（与 $-5.5\pi$ 相差 $6\pi$，同相）。两点相距 $10\,\mathrm{m}=5\lambda$，故初相相同，均与波源反相。
+
+（2）$x_1=16.0\,\mathrm{m}$ 与 $x_2=17.0\,\mathrm{m}$ 两质点间的相位差为
+\[
+\Delta\varphi=\frac{2\pi}{\lambda}(x_2-x_1)=\frac{2\pi}{2.0}\times(17.0-16.0)=\pi.
+\]
+即两质点振动反相（$17.0\,\mathrm{m}=8.5\lambda$ 处的相位比 $16.0\,\mathrm{m}=8\lambda$ 处落后 $\pi$）。
+
 \xiti{10-14}\hwtag 一平面简谐波在空间传播。已知在波线上某点 B 的运动规律为 $y=A\cos(\omega t+\varphi)$，就图(a)(b)(c)给出的三种坐标取法，分别列出波动方程，并用这三个方程来描述与点 B 相距为 $b$ 的点 P 的运动规律。
 
 \begin{center}

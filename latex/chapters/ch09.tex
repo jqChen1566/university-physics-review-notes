@@ -499,6 +499,36 @@ x=A\cos\left(\omega t+\frac{\pi}{2}\right)=-A\sin(\omega t).
 \]
 从旋转矢量看，$t=0$ 时矢量沿 $+y$ 方向（相位 $\pi/2$），逆时针转动时其 $x$ 轴投影由零向负方向运动，符合 $v_0<0$。若取 $\varphi=-\pi/2$（矢量沿 $-y$ 方向），投影将向 $+x$ 方向运动，与题设不符。
 
+\subsection*{作业题}
+
+\xiti{9-13}\hwtag 一放置在水平桌面上的弹簧振子，振幅 $A=2.0\times10^{-2}\,\mathrm{m}$，周期 $T=0.50\,\mathrm{s}$。当 $t=0$ 时：（1）物体在正方向端点；（2）物体在平衡位置，向负方向运动；（3）物体在 $x=1.0\times10^{-2}\,\mathrm{m}$ 处，向负方向运动；（4）物体在 $x=-1.0\times10^{-2}\,\mathrm{m}$ 处，向正方向运动。求以上各种情况的运动方程。
+
+\sol 角频率
+\[
+\omega=\frac{2\pi}{T}=\frac{2\pi}{0.50}=4\pi\,\mathrm{rad\cdot s^{-1}}.
+\]
+设 $x=A\cos(4\pi t+\varphi)$，$A=2.0\times10^{-2}\,\mathrm{m}$，由初始条件确定初相：
+
+（1）$x_0=+A$：$\cos\varphi=1$，$v_0=0$，得 $\varphi=0$：
+\[
+x=2.0\times10^{-2}\cos(4\pi t)\quad(\mathrm{m}).
+\]
+
+（2）$x_0=0$ 且向负方向运动：$\cos\varphi=0$，$v_0=-\omega A\sin\varphi<0\Rightarrow\sin\varphi>0$，得 $\varphi=\dfrac{\pi}{2}$：
+\[
+x=2.0\times10^{-2}\cos\left(4\pi t+\frac{\pi}{2}\right)\quad(\mathrm{m}).
+\]
+
+（3）$x_0=+1.0\times10^{-2}=\dfrac A2$，向负方向运动：$\cos\varphi=\dfrac12$，$v_0<0\Rightarrow\sin\varphi>0$，得 $\varphi=\dfrac{\pi}{3}$：
+\[
+x=2.0\times10^{-2}\cos\left(4\pi t+\frac{\pi}{3}\right)\quad(\mathrm{m}).
+\]
+
+（4）$x_0=-1.0\times10^{-2}=-\dfrac A2$，向正方向运动：$\cos\varphi=-\dfrac12$，$v_0=-\omega A\sin\varphi>0\Rightarrow\sin\varphi<0$，得 $\varphi=\dfrac{4\pi}{3}$（或 $-\dfrac{2\pi}{3}$）：
+\[
+x=2.0\times10^{-2}\cos\left(4\pi t+\frac{4\pi}{3}\right)\quad(\mathrm{m}).
+\]
+
 % ======================== 知识点 3 习题 ========================
 \section{知识点 4：旋转矢量}
 \begin{keypoints}
@@ -1006,6 +1036,56 @@ E_{\mathrm k}=\frac12mv^{2}
 \]
 即动能的变化频率是振动频率的 2 倍，动能的变化周期为振动周期的一半 $T/2$。同理，势能变化频率也为 $2\nu$。选项 A 把动能变化频率与振动频率混同。
 
+\subsection*{作业题}
+
+\xiti{9-28}\hwtag 质量为 $0.10\,\mathrm{kg}$ 的物体以振幅 $1.0\times10^{-2}\,\mathrm{m}$ 作简谐振动，其最大加速度为 $4.0\,\mathrm{m\cdot s^{-2}}$。求：（1）振动的周期；（2）物体通过平衡位置时的总能量与动能；（3）物体在何处时其动能和势能相等；（4）当物体的位移大小为振幅的一半时，动能、势能各占总能量的多少？
+
+\sol （1）最大加速度 $a_{\max}=\omega^2A$，故
+\[
+\omega=\sqrt{\frac{a_{\max}}{A}}
+=\sqrt{\frac{4.0}{1.0\times10^{-2}}}
+=\sqrt{400}=20\,\mathrm{rad\cdot s^{-1}},
+\]
+\[
+T=\frac{2\pi}{\omega}=\frac{2\pi}{20}=\frac{\pi}{10}\approx0.314\,\mathrm{s}.
+\]
+
+（2）弹簧弹性系数 $k=m\omega^2=0.10\times400=40\,\mathrm{N\cdot m^{-1}}$。总能量
+\[
+E=\frac12kA^2
+=\frac12\times40\times(1.0\times10^{-2})^2
+=2.0\times10^{-3}\,\mathrm{J}.
+\]
+通过平衡位置时势能为零，动能等于总能量：
+\[
+E_{\mathrm{k}}=E=2.0\times10^{-3}\,\mathrm{J}.
+\]
+
+（3）动能与势能相等时
+\[
+\frac12kx^2=\frac12\cdot\frac12kA^2
+\quad\Longrightarrow\quad
+x^2=\frac{A^2}{2},
+\]
+故
+\[
+x=\pm\frac{A}{\sqrt2}
+=\pm\frac{1.0\times10^{-2}}{\sqrt2}
+\approx\pm7.07\times10^{-3}\,\mathrm{m}.
+\]
+
+（4）当 $|x|=\dfrac A2$ 时，势能
+\[
+E_{\mathrm{p}}=\frac12k\left(\frac A2\right)^2
+=\frac14\cdot\frac12kA^2=\frac14E,
+\]
+故
+\[
+\frac{E_{\mathrm{p}}}{E}=\frac14,\qquad
+\frac{E_{\mathrm{k}}}{E}=1-\frac14=\frac34.
+\]
+即动能占 $\dfrac34$，势能占 $\dfrac14$。
+
 \section{知识点 8：两个同方向同频率简谐振动的合成}
 \begin{keypoints}
 \begin{itemize}[leftmargin=1.5em,itemsep=1.5pt]
@@ -1170,6 +1250,79 @@ x=0.078\cos(10t+1.48)\quad(\mathrm{m}).
 \]
 
 关键结论与易错点：合振幅 $A=0.078\,\mathrm{m}$，合初相 $\varphi=1.48\,\mathrm{rad}$；$x_1+x_3$ 振幅最大的条件为 $\varphi_3=0.75\pi+2k\pi$，$x_2+x_3$ 振幅最小的条件为 $\varphi_3=1.25\pi+2k\pi$。易错点：（1）此处 $\Delta\varphi=-\pi/2$，$\cos\Delta\varphi=0$，合振幅为 $\sqrt{A_1^2+A_2^2}$ 而非 $A_1+A_2$；（2）由 $\tan\varphi$ 求初相时不可只写 $\arctan11.0\approx1.48$ 而忽略象限，本题恰在第一象限；（3）第（2）问的相位条件必须写含 $2k\pi$ 的通解，并注意 $1.25\pi+2k\pi$ 与 $-0.75\pi+2k\pi$ 表示同一组相位。
+
+\xiti{9-35}\hwtag 两个同频率简谐振动 1 和 2 的振动曲线如图所示，求：（1）两简谐振动的运动方程 $x_1$ 和 $x_2$；（2）在同一图中画出两简谐振动的旋转矢量，并比较两振动的相位关系；（3）若两简谐振动叠加，求合振动的运动方程。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,x=1.45cm,y=0.14cm]
+  \draw[->] (-0.25,0) -- (2.55,0) node[right] {$t/\mathrm{s}$};
+  \draw[->] (0,-11) -- (0,12) node[above] {$x/(10^{-2}\mathrm{m})$};
+  \node[below left] at (0,0) {$O$};
+  \draw[dashed] (-0.1,10) -- (2.45,10);
+  \draw[dashed] (-0.1,-10) -- (2.45,-10);
+  \node[left] at (0,5) {$5$};
+  \node[below] at (1.0,0) {$1$};
+  \node[below] at (2.0,0) {$2$};
+  \draw[thick,blue!70!black,domain=0:2.35,samples=120] plot (\x,{10*sin(180*\x)});
+  \draw[thick,red!70!black,domain=0:2.35,samples=120] plot (\x,{10*cos(180*\x+60)});
+  \node[above] at (0.5,10) {$x_1$};
+  \node[above] at (1.67,10) {$x_2$};
+\end{tikzpicture}
+\figcaption{习题 9-35 图}
+\end{center}
+
+\sol （1）由图读出两振动振幅 $A_1=A_2=0.10\,\mathrm{m}$，周期 $T=2.0\,\mathrm{s}$，故
+\[
+\omega=\frac{2\pi}{T}=\frac{2\pi}{2.0}=\pi\,\mathrm{rad\cdot s^{-1}}.
+\]
+振动 1：$t=0$ 时 $x_1=0$ 且向 $+x$ 方向运动，故 $\varphi_1=-\dfrac{\pi}{2}$：
+\[
+x_1=0.10\cos\left(\pi t-\frac{\pi}{2}\right)\quad(\mathrm{m}).
+\]
+振动 2：$t=0$ 时 $x_2=+0.05\,\mathrm{m}=\dfrac{A_2}{2}$ 且向 $-x$ 方向运动，$\cos\varphi_2=\dfrac12$，$v_0=-\omega A_2\sin\varphi_2<0\Rightarrow\sin\varphi_2>0$，故 $\varphi_2=\dfrac{\pi}{3}$：
+\[
+x_2=0.10\cos\left(\pi t+\frac{\pi}{3}\right)\quad(\mathrm{m}).
+\]
+
+（2）旋转矢量：$\boldsymbol{A}_1$ 长度为 $0.10$，$t=0$ 时与 $Ox$ 轴成 $-\pi/2$（竖直向下）；$\boldsymbol{A}_2$ 与 $Ox$ 轴成 $\pi/3$（第一象限斜向上）。两矢量以 $\omega=\pi\,\mathrm{rad\cdot s^{-1}}$ 逆时针转动。相位差
+\[
+\Delta\varphi=\varphi_2-\varphi_1=\frac{\pi}{3}-\left(-\frac{\pi}{2}\right)=\frac{5\pi}{6},
+\]
+即 $x_2$ 比 $x_1$ 超前 $\dfrac{5\pi}{6}$（或 $x_1$ 比 $x_2$ 落后 $\dfrac{5\pi}{6}$）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=1.0]
+  \draw[->] (-1.5,0) -- (1.6,0) node[right] {$x$};
+  \draw[->] (0,-1.5) -- (0,1.5) node[above] {$y$};
+  \draw[dashed,gray] (0,0) circle (1.2);
+  \draw[->,thick,blue!70!black] (0,0) -- (-90:1.2) node[below] {$\boldsymbol{A}_1$};
+  \draw[->,thick,red!70!black] (0,0) -- (60:1.2) node[above right] {$\boldsymbol{A}_2$};
+  \draw[->] (-90:0.55) arc[start angle=-90,end angle=60,radius=0.55];
+  \node at (-20:0.82) {\scriptsize $\frac{5\pi}{6}$};
+\end{tikzpicture}
+\figcaption{习题 9-35 解图：$t=0$ 时两振动的旋转矢量及相位差}
+\end{center}
+
+（3）合振幅
+\begin{align*}
+A&=\sqrt{A_1^2+A_2^2+2A_1A_2\cos\Delta\varphi}
+=0.10\sqrt{2+2\cos\frac{5\pi}{6}}\\
+&=0.10\sqrt{2-\sqrt3}
+\approx0.0518\,\mathrm{m}\approx0.052\,\mathrm{m}.
+\end{align*}
+合初相：
+\[
+A\cos\varphi=A_1\cos\left(-\frac{\pi}{2}\right)+A_2\cos\frac{\pi}{3}
+=0+0.10\times\frac12=0.050\,\mathrm{m},
+\]
+\[
+A\sin\varphi=A_1\sin\left(-\frac{\pi}{2}\right)+A_2\sin\frac{\pi}{3}
+=-0.10+0.10\times\frac{\sqrt3}{2}\approx-0.0134\,\mathrm{m}.
+\]
+故 $\tan\varphi=-0.268$，且合矢量在第四象限，$\varphi=-\dfrac{\pi}{12}$。合振动方程
+\[
+x=0.052\cos\left(\pi t-\frac{\pi}{12}\right)\quad(\mathrm{m}).
+\]
 
 \section{知识点 9：两个相互垂直同频率简谐振动的合成}
 \begin{keypoints}

@@ -272,6 +272,21 @@ $k$ 为整数，故 $O$ 点仍为明纹中心（原来下方的第 7 级明纹�
 
 \subsection*{作业题}
 
+\xiti{11-11}\hwtag 在双缝干涉实验中，用波长 $\lambda=546.1\,\mathrm{nm}$ 的单色光照射，双缝与屏的距离 $d'=300\,\mathrm{mm}$。现测得中央明纹两侧的两个第五级明纹的间距为 $12.2\,\mathrm{mm}$，求双缝间的距离。
+
+\sol 第 5 级明纹位置 $x_5=\dfrac{d'}{d}\cdot5\lambda$。中央明纹两侧两个第五级明纹间距
+\[
+  \Delta=2x_5=10\frac{d'}{d}\lambda.
+\]
+故双缝间距
+\[
+  d=\frac{10d'\lambda}{\Delta}
+  =\frac{10\times300\times10^{-3}\times546.1\times10^{-9}}{12.2\times10^{-3}}\,\mathrm{m}
+  \approx1.34\times10^{-4}\,\mathrm{m}
+  =0.134\,\mathrm{mm}.
+\]
+故双缝间距约为 $0.134\,\mathrm{mm}$。
+
 \xiti{11-12}\hwtag 一个微波发射器置于岸上，离水面高度为 $d$，对岸在离水面高度 $h$ 处放置一接收器，水面宽度为 $D$，且 $D\gg d$，$D\gg h$，如图所示。发射器向对面发射波长为 $\lambda$ 的微波，且 $\lambda<d$，问接收器测得极大值时，至少离地多高？
 
 \begin{center}
@@ -507,6 +522,22 @@ $k=1$：$1003\,\mathrm{nm}$（红外）；$k=2$：$502\,\mathrm{nm}$（绿）；
 \end{center}
 
 \sol 选（B）。图 a 的镜片表面呈现明显的紫绿色反光，这是镜片表面镀有减反射（增透）膜后剩余反射光发生干涉所呈现的颜色，其作用是使反射光相消、透射光增强；图 b 镜片透亮、无镀膜反光。故 a 为镀膜镜片，属增透膜。
+
+\subsection*{作业题}
+
+\xiti{11-17}\hwtag 折射率 $n_3=1.52$ 的照相机镜头表面涂有一层折射率 $n_2=1.38$ 的 $\mathrm{MgF}_2$ 增透膜，若此膜仅适用于波长 $\lambda=550\,\mathrm{nm}$ 的光，则此膜的最小厚度为多少？
+
+\sol 光从空气（$n_1=1.00$）射入 $\mathrm{MgF}_2$（$n_2=1.38$）再到底玻璃（$n_3=1.52$）。由于 $1.00<1.38<1.52$，上、下两表面反射均有半波损失，二者抵消，无附加光程差。反射光相消（增透）条件：
+\[
+  2n_2d=(2k+1)\frac{\lambda}{2},\quad k=0,1,2,\cdots
+\]
+最小厚度取 $k=0$：
+\[
+  d_{\min}=\frac{\lambda}{4n_2}
+  =\frac{550}{4\times1.38}\,\mathrm{nm}
+  \approx99.6\,\mathrm{nm}.
+\]
+故膜层最小厚度约为 $99.6\,\mathrm{nm}$。
 
 \section{知识点 4：劈尖\quad 牛顿环\quad 迈克耳孙干涉仪}
 \begin{keypoints}
@@ -794,6 +825,42 @@ B 处 $d=0$ 为 $k=0$ 的暗纹；从 B 到 A 共 11 条暗纹，则 A 处为 $k
 随 $k$ 增大而减小，故条纹内疏外密、间距不等。
 
 \subsection*{作业题}
+
+\xiti{11-18}\hwtag 如图所示，利用空气劈尖测细丝直径，已知 $\lambda=589.3\,\mathrm{nm}$，$L=2.888\times10^{-2}\,\mathrm{m}$，测得 30 条条纹的总宽度为 $4.295\times10^{-3}\,\mathrm{m}$，求细丝直径 $d$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.9]
+  \draw[thick] (-2.2,0.05)--(2.2,0.75);
+  \draw[thick] (-2.2,-0.25)--(2.2,-0.25);
+  \draw[thick,fill=gray!25] (2.2,0.75) circle (0.13);
+  \draw[<->] (-2.2,-0.75)--(2.2,-0.75) node[midway,below]{$L$};
+  \draw[<->] (2.55,-0.25)--(2.55,0.75) node[midway,right]{$d$};
+  \node at (-1.3,0.55) {$\lambda$};
+  \node[above] at (0.5,0.55) {空气劈尖};
+\end{tikzpicture}
+\figcaption{题图 11-18\quad 空气劈尖测细丝直径}
+\end{center}
+
+\sol 设 30 条条纹的总宽度为 $\Delta l=4.295\times10^{-3}\,\mathrm{m}$。相邻条纹间距为
+\[
+  b=\frac{\Delta l}{30-1}
+  \quad(\text{30 条条纹之间有 }29\text{ 个间距}).
+\]
+空气劈尖（$n=1$）条纹间距
+\[
+  b=\frac{\lambda}{2\theta},\qquad
+  \theta\approx\frac{d}{L}
+  \;\Longrightarrow\;
+  d=\frac{\lambda L}{2b}
+  =\frac{\lambda L(30-1)}{2\Delta l}.
+\]
+代入：
+\[
+  d=\frac{589.3\times10^{-9}\times2.888\times10^{-2}\times29}
+  {2\times4.295\times10^{-3}}\,\mathrm{m}
+  \approx5.75\times10^{-5}\,\mathrm{m}.
+\]
+故细丝直径约 $5.75\times10^{-5}\,\mathrm{m}$（约 $57.5\,\mu\mathrm{m}$）。
 
 \xiti{11-20}\hwtag 如图所示，将符合标准的轴承钢珠 a、b 和待测钢珠 c 一起放在两块平板玻璃之间，若入射光的波长 $\lambda=580\,\mathrm{nm}$，问钢珠 c 的直径比标准小多少？如果距离 $d$ 不同，那么对检测结果有何影响？
 
@@ -1089,6 +1156,27 @@ B 处 $d=0$ 为 $k=0$ 的暗纹；从 B 到 A 共 11 条暗纹，则 A 处为 $k
 \sol 选（B）。中央明纹宽度 $\Delta x_0=2\lambda f/b$，$b$、$f$ 一定时 $\Delta x_0\propto\lambda$，波长变短则中央明纹变窄。
 
 \subsection*{作业题}
+
+\xiti{11-29}\hwtag 一单色平行光垂直照射于一单缝，若其第三级明纹位置正好和波长为 $600\,\mathrm{nm}$ 的单色光入射时的第二级明纹位置一样，则求前一种单色光的波长。
+
+\sol 单缝明纹位置满足
+\[
+  b\sin\theta=(2k+1)\frac{\lambda}{2}.
+\]
+同一位置（同一衍射角）有
+\[
+  (2k_1+1)\frac{\lambda_1}{2}
+  =(2k_2+1)\frac{\lambda_2}{2}.
+\]
+第三级明纹 $k_1=3$：$(2k_1+1)=7$；第二级明纹 $k_2=2$：$(2k_2+1)=5$。故
+\[
+  7\lambda_1=5\lambda_2
+  \;\Longrightarrow\;
+  \lambda_1=\frac57\lambda_2
+  =\frac57\times600\,\mathrm{nm}
+  \approx428.6\,\mathrm{nm}.
+\]
+故前一种单色光的波长约为 $428.6\,\mathrm{nm}$。
 
 \xiti{11-30}\hwtag 已知单缝宽度 $b=1.0\times10^{-4}\,\mathrm{m}$，透镜焦距 $f=0.50\,\mathrm{m}$，用 $\lambda_1=400\,\mathrm{nm}$ 和 $\lambda_2=760\,\mathrm{nm}$ 的单色平行光分别垂直照射，求这两种光的第一级明纹离屏中心的距离，以及这两条明纹之间的距离。若用每厘米刻有 1000 条刻线的光栅代替这个单缝，则这两种单色光的第一级明纹分别距屏中心多远？这两条明纹之间的距离又是多少？
 
@@ -1588,6 +1676,37 @@ $P_2$ 与 $P_3$ 的夹角为 $90^\circ-30^\circ=60^\circ$，通过 $P_3$：
 \sol 选（A）。$I_1=\dfrac{I_0}{2}$，$I_2=I_1\cos^245^\circ=\dfrac{I_0}{4}$，$P_2$ 与 $P_3$ 夹角 $45^\circ$，$I_3=I_2\cos^245^\circ=\dfrac{I_0}{8}$。
 
 \subsection*{作业题}
+
+\xiti{11-38}\hwtag 使自然光通过两个偏振化方向相交 $60^{\circ}$ 的偏振片，透射光强为 $I_1$。今在这两个偏振片之间插入另一偏振片，它的偏振化方向与前两个偏振片均成 $30^{\circ}$ 角，则透射光强为多少？
+
+\sol 设自然光光强为 $I_0$。通过第一偏振片后
+\[
+  I'=\frac{I_0}{2}.
+\]
+再通过与之成 $60^{\circ}$ 的第二偏振片，由马吕斯定律
+\[
+  I_1=\frac{I_0}{2}\cos^260^{\circ}
+  =\frac{I_0}{2}\times\frac14
+  =\frac{I_0}{8}.
+\]
+插入第三偏振片（与前后两片均成 $30^{\circ}$）后：
+\[
+  I_2=\frac{I_0}{2}\cos^230^{\circ}
+  =\frac{I_0}{2}\times\frac34
+  =\frac{3I_0}{8},
+\]
+\[
+  I_3=I_2\cos^230^{\circ}
+  =\frac{3I_0}{8}\times\frac34
+  =\frac{9I_0}{32}.
+\]
+与 $I_1$ 比较：
+\[
+  \frac{I_3}{I_1}
+  =\frac{9I_0/32}{I_0/8}
+  =\frac{9}{4}=2.25.
+\]
+故透射光强变为 $I_3=2.25I_1=\dfrac{9}{32}I_0$。
 
 \xiti{11-39}\hwtag 一束光是自然光和平面线偏振光的混合，当它通过一个偏振片时，发现透射光的强度取决于偏振片的取向，其强度可以变化 5 倍。问入射光中两种光的强度各占总入射光强度的几分之几？
 
